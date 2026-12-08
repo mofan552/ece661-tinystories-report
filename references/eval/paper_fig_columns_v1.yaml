@@ -1,0 +1,19 @@
+schema_version: 1
+columns:
+  # Same printed size/layer name; compare the frozen registry checkpoint, not a claimed identical paper artifact.
+  - {header: "1M 8 layers", model: released_1m, mismatch: false, note: "Printed 1M/8 layers; registry TinyStories-1M."}
+  # The released name rounds the paper's 2.5M; flag this correspondence rather than silently equating names.
+  - {header: "2.5M 8 layers", model: released_3m, mismatch: true, note: "Paper 2.5M/8 layers vs released TinyStories-3M; size naming mismatch."}
+  # The released name rounds the paper's 8.3M; checkpoint identity is still not the original printed generation.
+  - {header: "8.3M 8 layers", model: released_8m, mismatch: true, note: "Paper 8.3M/8 layers vs released TinyStories-8M; size naming mismatch."}
+  # Same printed size/layer name as the standard 28M release.
+  - {header: "28M 8 layers", model: released_28m, mismatch: false, note: "Printed 28M/8 layers; registry TinyStories-28M."}
+  # Four-layer model, distinct from the two-layer 33M checkpoint below.
+  - {header: "33M 4 layers", model: released_33m, mismatch: false, note: "Printed 33M/4 layers; registry TinyStories-33M."}
+  # Explicit one-layer release, not an inferred match based solely on parameter count.
+  - {header: "21M 1 layer", model: released_1layer_21m, mismatch: false, note: "Printed 21M/1 layer; registry TinyStories-1Layer-21M."}
+  # Explicit two-layer release, distinct from the four-layer 33M checkpoint above.
+  - {header: "33M 2 layers", model: released_2layers_33m, mismatch: false, note: "Printed 33M/2 layers; registry TinyStories-2Layers-33M."}
+  # Evaluated P005 comparator; not one of the seven TinyStories releases. This is a stated comparator mapping.
+  - {header: "GPT2-XL (1.5B)", model: gpt2_xl, mismatch: false, note: "Printed GPT2-XL (1.5B); registry openai-community/gpt2-xl comparator."}
+# Headers absent from this explicit table, or rows with model: null, remain unmapped.

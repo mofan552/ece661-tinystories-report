@@ -1,0 +1,16 @@
+# P006: prioritize seeds 661-663 across all architectures.
+code/main/configs/main_ref.yaml exp-20261109-ref-s661 --set seed=661
+code/main/configs/main_deep_narrow.yaml exp-20261109-deep_narrow-s661 --set seed=661
+code/main/configs/main_shallow_wide.yaml exp-20261109-shallow_wide-s661 --set seed=661
+code/main/configs/main_ref.yaml exp-20261109-ref-s662 --set seed=662
+code/main/configs/main_deep_narrow.yaml exp-20261109-deep_narrow-s662 --set seed=662
+code/main/configs/main_shallow_wide.yaml exp-20261109-shallow_wide-s662 --set seed=662
+code/main/configs/main_ref.yaml exp-20261109-ref-s663 --set seed=663
+code/main/configs/main_deep_narrow.yaml exp-20261109-deep_narrow-s663 --set seed=663
+code/main/configs/main_shallow_wide.yaml exp-20261109-shallow_wide-s663 --set seed=663
+code/main/configs/main_ref.yaml exp-20261109-ref-s664 --set seed=664
+code/main/configs/main_deep_narrow.yaml exp-20261109-deep_narrow-s664 --set seed=664
+code/main/configs/main_shallow_wide.yaml exp-20261109-shallow_wide-s664 --set seed=664
+code/main/configs/main_ref.yaml exp-20261109-ref-s665 --set seed=665
+code/main/configs/main_deep_narrow.yaml exp-20261109-deep_narrow-s665 --set seed=665
+code/main/configs/main_shallow_wide.yaml exp-20261109-shallow_wide-s665 --set seed=665

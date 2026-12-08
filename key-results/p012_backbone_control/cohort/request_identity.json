@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "pools": {
+    "e1": {
+      "status": "comparable",
+      "reference_matched_count": 270,
+      "sessions": [
+        "runs/eval-20261109-judge_e1_ours",
+        "runs/eval-20261116-judge_e1_p012"
+      ],
+      "judges": [
+        {
+          "judge": "claude-cli/claude-sonnet-5-5",
+          "storage_key": "claude-cli/claude-sonnet-5-5",
+          "status": "comparable",
+          "overlapping_items": 270,
+          "items_compared": 270,
+          "requests_identical": 270,
+          "requests_differing": 0,
+          "items_not_comparable": 0,
+          "reasons": [],
+          "configuration_file_hashes_equal": null,
+          "configuration_hash_comparison": {
+            "status": "not_comparable",
+            "items_compared": 0,
+            "equal": 0,
+            "differing": 0,
+            "unavailable": 270,
+            "reasons": [
+              {
+                "reason": "configuration_file_hashes_not_recorded",
+                "items": 270
+              }
+            ]
+          }
+        },
+        {
+          "judge": "gemini-3.8-flash-high",
+          "storage_key": "gemini-3.8-flash-high",
+          "status": "comparable",
+          "overlapping_items": 270,
+          "items_compared": 270,
+          "requests_identical": 270,
+          "requests_differing": 0,
+          "items_not_comparable": 0,
+          "reasons": [],
+          "configuration_file_hashes_equal": true,
+          "configuration_hash_comparison": {
+            "status": "comparable",
+            "items_compared": 270,
+            "equal": 270,
+            "differing": 0,
+            "unavailable": 0,
+            "reasons": []
+          }
+        },
+        {
+          "judge": "gemini-4-argon-high",
+          "storage_key": "gemini-4-argon-high__dual",
+          "status": "comparable",
+          "overlapping_items": 40,
+          "items_compared": 40,
+          "requests_identical": 40,
+          "requests_differing": 0,
+          "items_not_comparable": 0,
+          "reasons": [],
+          "configuration_file_hashes_equal": true,
+          "configuration_hash_comparison": {
+            "status": "comparable",
+            "items_compared": 40,
+            "equal": 40,
+            "differing": 0,
+            "unavailable": 0,
+            "reasons": []
+          }
+        }
+      ]
+    },
+    "c9": {
+      "status": "not_comparable",
+      "reference_matched_count": 750,
+      "sessions": [
+        "runs/eval-20261109-judge_c9_ours",
+        "runs/eval-20261116-judge_c9_p012"
+      ],
+      "judges": [
+        {
+          "judge": "claude-cli/claude-sonnet-5-5",
+          "storage_key": "claude-cli/claude-sonnet-5-5",
+          "status": "not_comparable",
+          "overlapping_items": 750,
+          "items_compared": 749,
+          "requests_identical": 749,
+          "requests_differing": 0,
+          "items_not_comparable": 1,
+          "reasons": [
+            {
+              "reason": "invalid_json",
+              "items": 1
+            }
+          ],
+          "configuration_file_hashes_equal": null,
+          "configuration_hash_comparison": {
+            "status": "not_comparable",
+            "items_compared": 0,
+            "equal": 0,
+            "differing": 0,
+            "unavailable": 750,
+            "reasons": [
+              {
+                "reason": "configuration_file_hashes_not_recorded",
+                "items": 749
+              },
+              {
+                "reason": "request_evidence_unavailable",
+                "items": 1
+              }
+            ]
+          }
+        },
+        {
+          "judge": "gemini-3.8-flash-high",
+          "storage_key": "gemini-3.8-flash-high",
+          "status": "comparable",
+          "overlapping_items": 750,
+          "items_compared": 750,
+          "requests_identical": 750,
+          "requests_differing": 0,
+          "items_not_comparable": 0,
+          "reasons": [],
+          "configuration_file_hashes_equal": true,
+          "configuration_hash_comparison": {
+            "status": "comparable",
+            "items_compared": 750,
+            "equal": 750,
+            "differing": 0,
+            "unavailable": 0,
+            "reasons": []
+          }
+        },
+        {
+          "judge": "gemini-4-argon-high",
+          "storage_key": "gemini-4-argon-high__dual",
+          "status": "comparable",
+          "overlapping_items": 16,
+          "items_compared": 16,
+          "requests_identical": 16,
+          "requests_differing": 0,
+          "items_not_comparable": 0,
+          "reasons": [],
+          "configuration_file_hashes_equal": true,
+          "configuration_hash_comparison": {
+            "status": "comparable",
+            "items_compared": 16,
+            "equal": 16,
+            "differing": 0,
+            "unavailable": 0,
+            "reasons": []
+          }
+        }
+      ]
+    }
+  },
+  "reference_matched_counts": {
+    "e1": 270,
+    "c9": 750
+  },
+  "matching": "Reference model_key, prompt_id, draw (replicate/sample_index/seed); exact UTF-8 completion and unchanged prompt/category, as in aggregation.",
+  "normalization": "Only the top-level scored item_id JSON value token is replaced; all other user and system text is compared exactly.",
+  "attempt_policy": "Compare all stored attempts only if their normalized text agrees; otherwise not_comparable. Configuration hashes are checked separately.",
+  "configuration_policy": "Compare recorded configuration_files path/SHA-256 maps; absent or ambiguous hashes are unknown, never inferred equal.",
+  "input_evidence": {
+    "files_read": 4252,
+    "sha256": "adfe6cb46301bbe48bfbdf6a86a2386196ce2e17fb736146103c9d737d93da66",
+    "definition": "SHA-256 of compact JSON sorted [relative path, file SHA-256] pairs"
+  }
+}

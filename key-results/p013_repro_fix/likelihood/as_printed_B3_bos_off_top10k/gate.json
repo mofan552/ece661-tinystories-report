@@ -1,0 +1,19 @@
+{
+  "applicable": false,
+  "changed_prompt_cells": [],
+  "checks": {},
+  "editorial_cells": [
+    "f10_r05_c03"
+  ],
+  "expected_strict": null,
+  "failed": [],
+  "n_strict": 0,
+  "status": "not_applicable",
+  "variant": {
+    "bos": false,
+    "boundary_rule": "joint_encoding_v2",
+    "quotes": "as_printed",
+    "separator": "B3",
+    "vocab_mask": "top10k"
+  }
+}

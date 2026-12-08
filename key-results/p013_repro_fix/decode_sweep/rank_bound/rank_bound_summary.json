@@ -1,0 +1,68 @@
+{
+  "above_50_definition": "max rank >50 in all three arms",
+  "arms": [
+    "ascii_B1_bos_off_full",
+    "ascii_B2_bos_off_full",
+    "ascii_B3_bos_off_full"
+  ],
+  "columns": {
+    "1M 8 layers": {
+      "matched": 20,
+      "unmatched": 4,
+      "unmatched_above_50": 1,
+      "unmatched_inside": 3,
+      "unmatched_outside": 1
+    },
+    "2.5M 8 layers": {
+      "matched": 23,
+      "unmatched": 1,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 1,
+      "unmatched_outside": 0
+    },
+    "21M 1 layer": {
+      "matched": 1,
+      "unmatched": 23,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 21,
+      "unmatched_outside": 2
+    },
+    "28M 8 layers": {
+      "matched": 20,
+      "unmatched": 4,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 4,
+      "unmatched_outside": 0
+    },
+    "33M 2 layers": {
+      "matched": 5,
+      "unmatched": 19,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 17,
+      "unmatched_outside": 2
+    },
+    "33M 4 layers": {
+      "matched": 21,
+      "unmatched": 3,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 3,
+      "unmatched_outside": 0
+    },
+    "8.3M 8 layers": {
+      "matched": 19,
+      "unmatched": 5,
+      "unmatched_above_50": 1,
+      "unmatched_inside": 4,
+      "unmatched_outside": 1
+    },
+    "GPT2-XL (1.5B)": {
+      "matched": 4,
+      "unmatched": 20,
+      "unmatched_above_50": 2,
+      "unmatched_inside": 9,
+      "unmatched_outside": 11
+    }
+  },
+  "justification": "With one EOS ID, ordinary five-beam search considers the top 2B = 10 candidates over all parent beams. Ten strictly better siblings in one parent already exclude its target token. The diagnostic flags max registered token rank >10 in each of the three ASCII separator arms. It assumes the scored prefix, tokenization and per-parent score ordering apply, including tie handling. Passing is necessary under those assumptions and does not establish that the sequence survives.",
+  "status": "post hoc, exploratory, not registered"
+}

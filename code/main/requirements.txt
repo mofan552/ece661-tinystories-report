@@ -1,0 +1,7 @@
+torch==2.11.0
+transformers==4.57.6
+huggingface_hub==0.36.2
+numpy==2.5.4
+pyyaml==6.0.3
+rouge_score==0.1.2
+matplotlib==3.11.2

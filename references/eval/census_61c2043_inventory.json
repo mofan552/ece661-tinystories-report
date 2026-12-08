@@ -1,0 +1,33 @@
+{
+  "census_job": "14012980",
+  "commit_sha": "61c20434c2f6a13267eb866506b7b3a14ed4f7c4",
+  "constructed": "2026-12-02, post hoc (no original manifest exists)",
+  "description": "Hash inventory of the first P013 census outputs. The census code at commit 61c2043 wrote no manifest; this inventory was constructed on 2026-12-02 from the Duke archive and checked byte-identical against the local pulled copy before the frozen rerun.",
+  "duke_path": "$TS_ROOT/key-results/p013_repro_fix/61c20434c2f6a13267eb866506b7b3a14ed4f7c4/census/",
+  "files": {
+    "byte_identity.csv": {
+      "bytes": 37419,
+      "sha256": "a2e36010bb43688b8eded7f5c9c47340453ab28437be261e6939833a55f7e4a0"
+    },
+    "census_cells.csv": {
+      "bytes": 108650,
+      "sha256": "0b6c905987a6823bf0699bd1a2e56ee86da9ef9fe049ab466d80339755056afc"
+    },
+    "census_summary.csv": {
+      "bytes": 128524,
+      "sha256": "37ae1fedf843962c1ac8d6d8b734f8e1786e6a9c7f6b49d83f0336ed41bff303"
+    },
+    "consistency_check.json": {
+      "bytes": 167,
+      "sha256": "72244e5e58dcead8afd8c9ca5ea9e47624b9539c56131b41922d353e2a05053f"
+    },
+    "pdf_regeneration.csv": {
+      "bytes": 89758,
+      "sha256": "e41fdd9b431c8f8fb2ad36c953cf249a7d192a5c04ef8a6ec21c2b746fa8610b"
+    },
+    "sign_test.json": {
+      "bytes": 448,
+      "sha256": "9c1bfda07d969627dd688d3db5aed3a1bceb8c8a620bcdc8e40c0d4c32839d34"
+    }
+  }
+}

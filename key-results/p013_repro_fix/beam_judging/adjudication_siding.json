@@ -1,0 +1,17 @@
+{
+ "status": "descriptive, not a registered output",
+ "session": "five-beam judging session (pool runs/eval-20261206-judge_e1_p013_beam)",
+ "adjudicated_items": 257,
+ "carbon_equals_neon": 215,
+ "carbon_equals_sonnet": 31,
+ "carbon_equals_neither": 11,
+ "adjudication_duration_seconds": {
+  "n": 257,
+  "min": 10.7,
+  "median": 112.3,
+  "max": 1337.0,
+  "over_300": 40
+ },
+ "method": "Labels compared item by item from the three verdict files (gemini-4-neon-high, claude-cli/claude-sonnet-5-5, gemini-4-carbon-high__dual); durations are the client-reported duration_seconds of the accepted (only) attempt of each adjudication; counts only, no item text read.",
+ "created_utc": "2026-12-07T04:19:51.878082+00:00"
+}

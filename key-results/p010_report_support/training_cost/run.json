@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/cluster/storage/userid/ece661_tinystories/code/a388ed93a7f33429dd9b57173c3e094b7d82d055/code/main/tinystories/eval/training_cost.py",
+    "--run-id",
+    "eval-20261110-training_cost",
+    "--architecture-parameters",
+    "/cluster/storage/userid/ece661_tinystories/aggregate_inputs/a388ed93a7f33429dd9b57173c3e094b7d82d055/key-results/p005_reproduction/architecture_parameters.csv",
+    "--apply"
+  ],
+  "commit_sha": "a388ed93a7f33429dd9b57173c3e094b7d82d055",
+  "fingerprint": "95c31f38a71ef6f49d30e356172f475e873c39a63ba09248fae30b15ce8e98e9",
+  "remote_dir": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261110-training_cost",
+  "seed": 661,
+  "status": "done"
+}

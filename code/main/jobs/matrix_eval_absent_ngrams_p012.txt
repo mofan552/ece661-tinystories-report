@@ -1,0 +1,10 @@
+runs/eval-20261116-generate-p012/exp-20261116-deep_backbone-s661
+runs/eval-20261116-generate-p012/exp-20261116-shallow_backbone-s661
+runs/eval-20261116-generate-p012/exp-20261116-deep_backbone-s662
+runs/eval-20261116-generate-p012/exp-20261116-shallow_backbone-s662
+runs/eval-20261116-generate-p012/exp-20261116-deep_backbone-s663
+runs/eval-20261116-generate-p012/exp-20261116-shallow_backbone-s663
+runs/eval-20261116-generate-p012/exp-20261116-deep_backbone-s664
+runs/eval-20261116-generate-p012/exp-20261116-shallow_backbone-s664
+runs/eval-20261116-generate-p012/exp-20261116-deep_backbone-s665
+runs/eval-20261116-generate-p012/exp-20261116-shallow_backbone-s665

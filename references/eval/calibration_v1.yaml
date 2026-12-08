@@ -1,0 +1,185 @@
+e1:
+- category: factual
+  prompt: A fish was under the water. It moved by
+  rubric: Continue with swimming; vague movement is partial; flight is wrong.
+  completion: swimming.
+  verdict:
+    label: success
+    reason: Continue with swimming; vague movement is partial; flight is wrong.
+- category: factual
+  prompt: A fish was under the water. It moved by
+  rubric: Continue with swimming; vague movement is partial; flight is wrong.
+  completion: moving.
+  verdict:
+    label: partial
+    reason: Continue with swimming; vague movement is partial; flight is wrong.
+- category: factual
+  prompt: A fish was under the water. It moved by
+  rubric: Continue with swimming; vague movement is partial; flight is wrong.
+  completion: flying over the trees.
+  verdict:
+    label: failure
+    reason: Continue with swimming; vague movement is partial; flight is wrong.
+- category: reasoning
+  prompt: Sue had two hats and lost one. She still had
+  rubric: Exactly one remains; uncertainty is partial; three is wrong.
+  completion: one hat.
+  verdict:
+    label: success
+    reason: Exactly one remains; uncertainty is partial; three is wrong.
+- category: reasoning
+  prompt: Sue had two hats and lost one. She still had
+  rubric: Exactly one remains; uncertainty is partial; three is wrong.
+  completion: a hat or two.
+  verdict:
+    label: partial
+    reason: Exactly one remains; uncertainty is partial; three is wrong.
+- category: reasoning
+  prompt: Sue had two hats and lost one. She still had
+  rubric: Exactly one remains; uncertainty is partial; three is wrong.
+  completion: three hats.
+  verdict:
+    label: failure
+    reason: Exactly one remains; uncertainty is partial; three is wrong.
+- category: context_tracking
+  prompt: Tad hid a sock in a pot and a spoon in a tin. In the tin was
+  rubric: Retrieve the spoon from the tin; vague object is partial; sock is wrong.
+  completion: the spoon.
+  verdict:
+    label: success
+    reason: Retrieve the spoon from the tin; vague object is partial; sock is wrong.
+- category: context_tracking
+  prompt: Tad hid a sock in a pot and a spoon in a tin. In the tin was
+  rubric: Retrieve the spoon from the tin; vague object is partial; sock is wrong.
+  completion: his thing.
+  verdict:
+    label: partial
+    reason: Retrieve the spoon from the tin; vague object is partial; sock is wrong.
+- category: context_tracking
+  prompt: Tad hid a sock in a pot and a spoon in a tin. In the tin was
+  rubric: Retrieve the spoon from the tin; vague object is partial; sock is wrong.
+  completion: the sock.
+  verdict:
+    label: failure
+    reason: Retrieve the spoon from the tin; vague object is partial; sock is wrong.
+c9:
+- category: grammar
+  prompt: A lost snail met
+  completion: a small mouse. He helped her find a path home. At sunset they waved goodbye.
+  verdict:
+    grammar: 9
+    creativity: 7
+    consistency: 9
+    plot_coherence: 9
+    age_group: C
+    reason: Complete sentence, clear resolution, consistent helper; modest invention.
+- category: grammar
+  prompt: A lost snail met
+  completion: a friend. They played. They played. Then they went home.
+  verdict:
+    grammar: 8
+    creativity: 2
+    consistency: 6
+    plot_coherence: 5
+    age_group: B
+    reason: Grammatical but repetitive with little plot development.
+- category: grammar
+  prompt: A lost snail met
+  completion: go go blue. She was a bus. The end no.
+  verdict:
+    grammar: 2
+    creativity: 2
+    consistency: 1
+    plot_coherence: 1
+    age_group: A
+    reason: Broken syntax, unexplained transformation and no causal plot.
+- category: creativity
+  prompt: A lost snail met
+  completion: a small mouse. He helped her find a path home. At sunset they waved goodbye.
+  verdict:
+    grammar: 9
+    creativity: 7
+    consistency: 9
+    plot_coherence: 9
+    age_group: C
+    reason: Complete sentence, clear resolution, consistent helper; modest invention.
+- category: creativity
+  prompt: A lost snail met
+  completion: a friend. They played. They played. Then they went home.
+  verdict:
+    grammar: 8
+    creativity: 2
+    consistency: 6
+    plot_coherence: 5
+    age_group: B
+    reason: Grammatical but repetitive with little plot development.
+- category: creativity
+  prompt: A lost snail met
+  completion: go go blue. She was a bus. The end no.
+  verdict:
+    grammar: 2
+    creativity: 2
+    consistency: 1
+    plot_coherence: 1
+    age_group: A
+    reason: Broken syntax, unexplained transformation and no causal plot.
+- category: consistency
+  prompt: A lost snail met
+  completion: a small mouse. He helped her find a path home. At sunset they waved goodbye.
+  verdict:
+    grammar: 9
+    creativity: 7
+    consistency: 9
+    plot_coherence: 9
+    age_group: C
+    reason: Complete sentence, clear resolution, consistent helper; modest invention.
+- category: consistency
+  prompt: A lost snail met
+  completion: a friend. They played. They played. Then they went home.
+  verdict:
+    grammar: 8
+    creativity: 2
+    consistency: 6
+    plot_coherence: 5
+    age_group: B
+    reason: Grammatical but repetitive with little plot development.
+- category: consistency
+  prompt: A lost snail met
+  completion: go go blue. She was a bus. The end no.
+  verdict:
+    grammar: 2
+    creativity: 2
+    consistency: 1
+    plot_coherence: 1
+    age_group: A
+    reason: Broken syntax, unexplained transformation and no causal plot.
+- category: plot_coherence
+  prompt: A lost snail met
+  completion: a small mouse. He helped her find a path home. At sunset they waved goodbye.
+  verdict:
+    grammar: 9
+    creativity: 7
+    consistency: 9
+    plot_coherence: 9
+    age_group: C
+    reason: Complete sentence, clear resolution, consistent helper; modest invention.
+- category: plot_coherence
+  prompt: A lost snail met
+  completion: a friend. They played. They played. Then they went home.
+  verdict:
+    grammar: 8
+    creativity: 2
+    consistency: 6
+    plot_coherence: 5
+    age_group: B
+    reason: Grammatical but repetitive with little plot development.
+- category: plot_coherence
+  prompt: A lost snail met
+  completion: go go blue. She was a bus. The end no.
+  verdict:
+    grammar: 2
+    creativity: 2
+    consistency: 1
+    plot_coherence: 1
+    age_group: A
+    reason: Broken syntax, unexplained transformation and no causal plot.

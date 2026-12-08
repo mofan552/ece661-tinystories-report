@@ -1,0 +1,13 @@
+component,reconstruction
+E1,"Greedy, 64 new tokens, EOS only; 7 TinyStories releases plus GPT2-XL; 35 ours"
+E2 prefix/context,floor(.4 * whitespace words); 512-token ceiling; no prefix clipping; exclusions recorded
+E2 decoding,"Greedy primary; temp1, top_k=0/top_p=1 sensitivity; fixed per-prompt seed"
+E2 corpus,Original V1 paper reproduction separate from cleaned train/val and own-subset comparisons
+Overlap,Membership sets and clipped counts; undefined and zero-filled forms separate; exact Fig17
+C9,"50 beginnings x 3 draws, not 10; cap min(400,512-prefix); explicit plot score"
+Judge amendment,Full Flash plus CLI Sonnet dual primary; Argon on disagreements; standalone judges and agy harness sensitivity
+Refusals,One refusal: use the other judge and flag; both refused: exclude with counts; adjudicator refusal separate
+Human validation,No human audit completed; inter-judge reliability is not human validity
+Contamination,"Lexical screen: single-story >=12 words or >=30% six-word positions, or full normalized match"
+Missing panels,Instruct models omitted; released shallow family separate; GPT2-XL E1 only
+Statistics timing,Holm families amended after losses and some E3 values were seen; remaining analyses exploratory

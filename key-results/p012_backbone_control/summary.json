@@ -1,0 +1,2113 @@
+{
+  "attempts": [
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 11026,
+      "end": "2026-11-09T08:55:34",
+      "job_id": "13486347",
+      "resolved": true,
+      "run_id": "exp-20261109-ref-s661",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 11043,
+      "end": "2026-11-09T08:55:51",
+      "job_id": "13486350",
+      "resolved": true,
+      "run_id": "exp-20261109-ref-s662",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 10824,
+      "end": "2026-11-09T08:52:12",
+      "job_id": "13486353",
+      "resolved": true,
+      "run_id": "exp-20261109-ref-s663",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 10989,
+      "end": "2026-11-09T08:54:57",
+      "job_id": "13486356",
+      "resolved": true,
+      "run_id": "exp-20261109-ref-s664",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 10921,
+      "end": "2026-11-09T08:53:49",
+      "job_id": "13486359",
+      "resolved": true,
+      "run_id": "exp-20261109-ref-s665",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15597,
+      "end": "2026-11-09T10:11:45",
+      "job_id": "13486348",
+      "resolved": true,
+      "run_id": "exp-20261109-deep_narrow-s661",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15436,
+      "end": "2026-11-09T10:09:04",
+      "job_id": "13486351",
+      "resolved": true,
+      "run_id": "exp-20261109-deep_narrow-s662",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15490,
+      "end": "2026-11-09T10:09:58",
+      "job_id": "13486354",
+      "resolved": true,
+      "run_id": "exp-20261109-deep_narrow-s663",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15381,
+      "end": "2026-11-09T10:08:09",
+      "job_id": "13486357",
+      "resolved": true,
+      "run_id": "exp-20261109-deep_narrow-s664",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15445,
+      "end": "2026-11-09T10:09:13",
+      "job_id": "13486360",
+      "resolved": true,
+      "run_id": "exp-20261109-deep_narrow-s665",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9351,
+      "end": "2026-11-09T08:27:39",
+      "job_id": "13486349",
+      "resolved": true,
+      "run_id": "exp-20261109-shallow_wide-s661",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9351,
+      "end": "2026-11-09T08:27:39",
+      "job_id": "13486352",
+      "resolved": true,
+      "run_id": "exp-20261109-shallow_wide-s662",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9342,
+      "end": "2026-11-09T08:27:30",
+      "job_id": "13486355",
+      "resolved": true,
+      "run_id": "exp-20261109-shallow_wide-s663",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9277,
+      "end": "2026-11-09T08:26:25",
+      "job_id": "13486358",
+      "resolved": true,
+      "run_id": "exp-20261109-shallow_wide-s664",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9314,
+      "end": "2026-11-09T08:27:02",
+      "job_id": "13486361",
+      "resolved": true,
+      "run_id": "exp-20261109-shallow_wide-s665",
+      "start": "2026-11-09T05:51:48",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 14873,
+      "end": "2026-11-16T22:56:17+0000",
+      "job_id": "13809568",
+      "resolved": true,
+      "run_id": "exp-20261116-deep_backbone-s661",
+      "start": "2026-11-16T18:48:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15140,
+      "end": "2026-11-16T23:05:44+0000",
+      "job_id": "13809704",
+      "resolved": true,
+      "run_id": "exp-20261116-deep_backbone-s662",
+      "start": "2026-11-16T18:53:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15199,
+      "end": "2026-11-16T23:06:43+0000",
+      "job_id": "13809706",
+      "resolved": true,
+      "run_id": "exp-20261116-deep_backbone-s663",
+      "start": "2026-11-16T18:53:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15112,
+      "end": "2026-11-16T23:05:16+0000",
+      "job_id": "13809708",
+      "resolved": true,
+      "run_id": "exp-20261116-deep_backbone-s664",
+      "start": "2026-11-16T18:53:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 15309,
+      "end": "2026-11-16T23:08:33+0000",
+      "job_id": "13809710",
+      "resolved": true,
+      "run_id": "exp-20261116-deep_backbone-s665",
+      "start": "2026-11-16T18:53:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 10810,
+      "end": "2026-11-16T21:48:34+0000",
+      "job_id": "13809569",
+      "resolved": true,
+      "run_id": "exp-20261116-shallow_backbone-s661",
+      "start": "2026-11-16T18:48:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9775,
+      "end": "2026-11-16T21:36:19+0000",
+      "job_id": "13809705",
+      "resolved": true,
+      "run_id": "exp-20261116-shallow_backbone-s662",
+      "start": "2026-11-16T18:53:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9807,
+      "end": "2026-11-16T21:36:51+0000",
+      "job_id": "13809707",
+      "resolved": true,
+      "run_id": "exp-20261116-shallow_backbone-s663",
+      "start": "2026-11-16T18:53:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9780,
+      "end": "2026-11-16T21:36:24+0000",
+      "job_id": "13809709",
+      "resolved": true,
+      "run_id": "exp-20261116-shallow_backbone-s664",
+      "start": "2026-11-16T18:53:24+0000",
+      "state": "COMPLETED"
+    },
+    {
+      "attempt_class": "completed",
+      "attempt_index": 1,
+      "elapsed_seconds": 9710,
+      "end": "2026-11-16T21:35:14+0000",
+      "job_id": "13809711",
+      "resolved": true,
+      "run_id": "exp-20261116-shallow_backbone-s665",
+      "start": "2026-11-16T18:53:24+0000",
+      "state": "COMPLETED"
+    }
+  ],
+  "commit_sha": "263a6235eab95bff8daee32226e728613ae5bf29",
+  "contrasts": [
+    {
+      "analysis": "published historical comparison",
+      "ci90_high": -0.011184548190649976,
+      "ci90_low": -0.0158532918823521,
+      "ci95_high": -0.01047871314795044,
+      "ci95_low": -0.016559126925051633,
+      "ci97_5_high": -0.009691451171936533,
+      "ci97_5_low": -0.017346388901065542,
+      "classification": "equivalent",
+      "classification_rule": "published: 90% CI strictly inside +/-0.03; 95% CI wholly beyond a margin",
+      "configuration": "deep_narrow",
+      "contrast": "deep_narrow - ref",
+      "decision_confidence": null,
+      "df": 4,
+      "expected_n": 5,
+      "interval": "95% pointwise, unadjusted",
+      "mean": -0.013518920036501037,
+      "method": "paired t",
+      "n": 5,
+      "p": 0.00024733146344213617,
+      "point_estimate_class": "within +/-0.03",
+      "practical": "practically equivalent",
+      "practical_scope": "pointwise (TOST not multiplicity-adjusted)",
+      "sd": 0.0024484940313552325,
+      "seed_661": -0.010931155682614158,
+      "seed_662": -0.015516302612336608,
+      "seed_663": -0.011150681580283317,
+      "seed_664": -0.01628453500669491,
+      "seed_665": -0.013711925300576189,
+      "status": "complete",
+      "threshold_nats": 0.03
+    },
+    {
+      "analysis": "published historical comparison",
+      "ci90_high": 0.0438350017524525,
+      "ci90_low": 0.038844210075966557,
+      "ci95_high": 0.04458952500082398,
+      "ci95_low": 0.03808968682759508,
+      "ci97_5_high": 0.04543109197827175,
+      "ci97_5_low": 0.03724811985014731,
+      "classification": "worse",
+      "classification_rule": "published: 90% CI strictly inside +/-0.03; 95% CI wholly beyond a margin",
+      "configuration": "shallow_wide",
+      "contrast": "shallow_wide - ref",
+      "decision_confidence": null,
+      "df": 4,
+      "expected_n": 5,
+      "interval": "95% pointwise, unadjusted",
+      "mean": 0.04133960591420953,
+      "method": "paired t",
+      "n": 5,
+      "p": 3.836206981268347e-06,
+      "point_estimate_class": "increase",
+      "practical": "meaningful increase",
+      "practical_scope": "pointwise (TOST not multiplicity-adjusted)",
+      "sd": 0.002617390124313739,
+      "seed_661": 0.04444003035259447,
+      "seed_662": 0.03888996534998035,
+      "seed_663": 0.039689156524779445,
+      "seed_664": 0.039769909147886695,
+      "seed_665": 0.0439089681958067,
+      "status": "complete",
+      "threshold_nats": 0.03
+    },
+    {
+      "analysis": "primary follow-up",
+      "ci90_high": 0.0729589175469339,
+      "ci90_low": 0.056700654940452594,
+      "ci95_high": 0.07541689173417875,
+      "ci95_low": 0.05424268075320775,
+      "ci97_5_high": 0.0781584241016292,
+      "ci97_5_low": 0.0515011483857573,
+      "classification": "worse",
+      "classification_rule": "97.5% paired-t CI strictly inside, below, or above +/-0.03 nats",
+      "configuration": "deep_backbone",
+      "contrast": "deep_backbone - ref",
+      "decision_confidence": 0.975,
+      "df": 4,
+      "expected_n": 5,
+      "interval": "90%/95% pointwise; 97.5% primary two-contrast family",
+      "mean": 0.06482978624369325,
+      "method": "paired t",
+      "n": 5,
+      "p": 7.018668272239114e-05,
+      "sd": 0.008526546236180772,
+      "seed_661": 0.06430495914198708,
+      "seed_662": 0.052810483552335974,
+      "seed_663": 0.06674442444271489,
+      "seed_664": 0.07669853833422291,
+      "seed_665": 0.06359052574720536,
+      "status": "complete",
+      "threshold_nats": 0.03
+    },
+    {
+      "analysis": "primary follow-up",
+      "ci90_high": -0.030462422343874453,
+      "ci90_low": -0.0361901865828626,
+      "ci95_high": -0.02959648131494529,
+      "ci95_low": -0.03705612761179176,
+      "ci97_5_high": -0.028630643117200143,
+      "ci97_5_low": -0.03802196580953691,
+      "classification": "unresolved",
+      "classification_rule": "97.5% paired-t CI strictly inside, below, or above +/-0.03 nats",
+      "configuration": "shallow_backbone",
+      "contrast": "shallow_backbone - ref",
+      "decision_confidence": 0.975,
+      "df": 4,
+      "expected_n": 5,
+      "interval": "90%/95% pointwise; 97.5% primary two-contrast family",
+      "mean": -0.033326304463368525,
+      "method": "paired t",
+      "n": 5,
+      "p": 1.567145305755122e-05,
+      "sd": 0.0030038908704922785,
+      "seed_661": -0.03291275577527397,
+      "seed_662": -0.03795925348205098,
+      "seed_663": -0.031213919760469944,
+      "seed_664": -0.03030096047992603,
+      "seed_665": -0.03424463281912171,
+      "status": "complete",
+      "threshold_nats": 0.03
+    }
+  ],
+  "design": "2026-11-16 follow-up after analysis of the first 35 runs",
+  "evaluation_contract": {
+    "context": 512,
+    "counts": {
+      "eos_targets": 21437,
+      "eos_truncated": 553,
+      "first_tokens_excluded": 21990,
+      "stories": 21990,
+      "targets": 4619045,
+      "tokens_truncated": 61482,
+      "truncated_stories": 553
+    },
+    "counts_sha256": "c90d444afbf3a2957cb40daf9fbbbec8d87d6b79c3e7b487a3608ee36a5d72b5",
+    "data_sha256": "2fdbda14c1774aba51a6f99eba773b9ecfd53271cf358f84b994a44ad0ed5c3a",
+    "eos": 50256,
+    "groups": {
+      "fingerprint": "b600e5a184a6a3543ff65d95c27c175b115c9623ee59aa7f70907bf71db5559d",
+      "length_edges": [
+        137.0,
+        168.0
+      ],
+      "length_rule": "whitespace words; np.quantile linear; edge ties right",
+      "policy": {
+        "cache": {
+          "accumulation": "float32",
+          "new_token_groupings": "use cached IDs and float16 NLL; quantization applies, no GPU pass needed",
+          "per_target_nll": "float16, natural log",
+          "sufficient_statistics": "float32 per-story per-target-group sums and int64 counts",
+          "summary": "uses sufficient statistics for exact cache round trip, not rounded float16 losses"
+        },
+        "context_policy": "independent stories; first 512 tokens including existing terminal EOS if within cap",
+        "context_tokens": 512,
+        "eos": 50256,
+        "first_token_policy": "excluded and counted; no invented BOS context or EOS after truncation",
+        "k": 5598,
+        "length_terciles": {
+          "labels": [
+            "short",
+            "middle",
+            "long"
+          ],
+          "measure": "full val story whitespace word count before token truncation",
+          "method": "numpy quantile linear",
+          "quantiles": [
+            0.3333333333333333,
+            0.6666666666666666
+          ],
+          "ties": "right; duplicate edges allowed, empty strata retained"
+        },
+        "ranks": "P007 zero-based (-train occurrence count, token_id); EOS -1; cleaned train only",
+        "runtime_freeze": {
+          "binding": "freeze actual source hashes, policy hash and val tercile edges once before any model scoring",
+          "path": "runs/e3_groups_v1.json",
+          "required_p007_assets": [
+            "token_rank.npy",
+            "token_counts.npy",
+            "story_max_rank.npy",
+            "filter_report.json"
+          ],
+          "status": "actual P007 hashes and numeric val edges unresolved locally; no data or cluster access in 5c",
+          "validation": "actual SHA256 equals both manifest.outputs and derived_splits.p007.outputs"
+        },
+        "schema_version": 1,
+        "source_hash_origin": "local data/tinystories/manifest.json; actual Duke assets must verify before use",
+        "source_hashes": {
+          "stories_train.jsonl": "cd9d0b2a768125087d38dc327bcab03d19f78abf001b009da6a774089fde9a69",
+          "stories_val.jsonl": "b4b2caae05a25c6b51e697a8cc37f4c40e05c7730d254d9c6943445f68b71bcd",
+          "train.bin": "c9ba72f44f699922e61d34ebb1178b2f2600090f654584cc84d26fc749b5ab5d",
+          "train_offsets.npy": "c06de13a46fb1bf81ffcb1e468c5e2643ddd504124e32bd7da9b00184ee1994f",
+          "val.bin": "cf8e7d27c55a2dc49009cb8d14ec14ef26b4d6045d8387d55fe7cf10169cd211",
+          "val_offsets.npy": "10b14a5f83db18f93ff0048db72c9dd65af201fc5fcd3c7d83ca1082a88e0d74"
+        },
+        "story_groups": {
+          "common_only": "full untruncated val story maximum non-EOS rank < K",
+          "rare_containing": "full untruncated val story maximum non-EOS rank >= K"
+        },
+        "summary": {
+          "cells_and_marginals": "Cartesian product of story groups plus all, targets plus all, terciles plus all",
+          "empty_mean": "blank; no fabricated zero NLL",
+          "story_count": "unique stories contributing at least one target to the cell"
+        },
+        "target_groups": {
+          "common": "count > 0 and rank < K, excluding EOS",
+          "eos": "token ID 50256, regardless of structural count zero",
+          "rare_observed": "count > 0 and rank >= K, excluding EOS",
+          "unseen_in_train": "count == 0, excluding EOS"
+        },
+        "val_stories": 21990
+      },
+      "schema_version": 1,
+      "sources": {
+        "dataset": {
+          "name": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+        },
+        "outputs": {
+          "filter_report.json": {
+            "bytes": 25316,
+            "sha256": "3d5cbfb4268ac49488f5dd91d700cc419ffeda9237da89b6630875bf7dd7301e"
+          },
+          "stories_val.jsonl": {
+            "bytes": 22392688,
+            "sha256": "b4b2caae05a25c6b51e697a8cc37f4c40e05c7730d254d9c6943445f68b71bcd"
+          },
+          "story_max_rank.npy": {
+            "bytes": 8366372,
+            "sha256": "69122b234331b66d73c7cb6d8502496371caa0c2c8797826e2491e9e918fc72b"
+          },
+          "token_counts.npy": {
+            "bytes": 402184,
+            "sha256": "7f7b35e20880340d40fda905e35ad8c4f1c0229c8d7f2628c00e92ee9731d561"
+          },
+          "token_rank.npy": {
+            "bytes": 201156,
+            "sha256": "db91e79d3f382d4754353ccc7c21c3e9e1aa09ceeaabc591b235848a6f1994f7"
+          },
+          "val.bin": {
+            "bytes": 9405034,
+            "sha256": "cf8e7d27c55a2dc49009cb8d14ec14ef26b4d6045d8387d55fe7cf10169cd211"
+          },
+          "val_offsets.npy": {
+            "bytes": 176056,
+            "sha256": "10b14a5f83db18f93ff0048db72c9dd65af201fc5fcd3c7d83ca1082a88e0d74"
+          }
+        },
+        "p007_fingerprint": "04d023634abcc4b692bae448f5824efd3b73eb90e3565f037278b7a2735af577",
+        "policy": {
+          "bytes": 2649,
+          "sha256": "808fd5c12d44cb7a858645f5e3d9a6ab7a7155d43301530ddf221a4fe40d1b18"
+        },
+        "tokenizer": {
+          "name": "EleutherAI/gpt-neo-125M",
+          "revision": "21def0189f5705e2521767faed922f1f15e7d7db",
+          "vocab_size": 50257
+        },
+        "train_assets": {
+          "stories_train.jsonl": {
+            "bytes": 2188788576,
+            "sha256": "cd9d0b2a768125087d38dc327bcab03d19f78abf001b009da6a774089fde9a69"
+          },
+          "train.bin": {
+            "bytes": 922170866,
+            "sha256": "c9ba72f44f699922e61d34ebb1178b2f2600090f654584cc84d26fc749b5ab5d"
+          },
+          "train_offsets.npy": {
+            "bytes": 16732624,
+            "sha256": "c06de13a46fb1bf81ffcb1e468c5e2643ddd504124e32bd7da9b00184ee1994f"
+          }
+        }
+      },
+      "val_stories": 21990,
+      "word_counts_sha256": "d88ec0c98736f0f5bc06541d51ea6004b12a271ab1b97a43c2c5120c9c9ffedc"
+    },
+    "k": 5598,
+    "marginal_counts": {
+      "common_only": {
+        "story_count": 11448,
+        "target_count": 2194114
+      },
+      "overall": {
+        "story_count": 21990,
+        "target_count": 4619045
+      },
+      "rare_containing": {
+        "story_count": 10542,
+        "target_count": 2424931
+      }
+    },
+    "rank_sha256": "77d67b731c842437a6b622fb8bf02e51eeb4bbb1eebdc173b002216311d564d2"
+  },
+  "evaluation_partition_k": 5598,
+  "exploratory_interaction": {
+    "analysis": "exploratory",
+    "ci90_high": 0.1595185326088418,
+    "ci90_low": 0.14651070070670286,
+    "ci95_high": 0.16148509667668576,
+    "ci95_low": 0.1445441366388589,
+    "contrast": "(delta_deep_backbone - delta_shallow_backbone) - (delta_deep_narrow - delta_shallow_wide)",
+    "df": 4,
+    "expected_n": 5,
+    "interval": "90% descriptive paired-t CI",
+    "mean": 0.15301461665777233,
+    "method": "paired t",
+    "n": 5,
+    "p": 9.456821762982128e-07,
+    "sd": 0.006821877763362008,
+    "seed_661": 0.15258890095246969,
+    "seed_662": 0.1451760049967039,
+    "seed_663": 0.1487981823082476,
+    "seed_664": 0.16305394296873055,
+    "seed_665": 0.15545605206270996,
+    "status": "complete"
+  },
+  "historical_rule": "published: 90% CI strictly inside +/-0.03; 95% CI wholly beyond a margin",
+  "metric": "E3 independent-story validation NLL, all/all/all marginal, nats/token",
+  "per_run": [
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 3.062777777777778,
+      "config": "code/main/configs/main_ref.yaml",
+      "config_hash": "ae3677a874f1903ac5231e70cdeff12f02037738404208195bdfa40d0c059b61",
+      "configuration": "ref",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486347",
+      "overall_nll": 1.5348184527321125,
+      "reason": "",
+      "run_id": "exp-20261109-ref-s661",
+      "seed": 661,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 3.062777777777778,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 3.0675,
+      "config": "code/main/configs/main_ref.yaml",
+      "config_hash": "7338c0fd9a8f631241994b3be0e6a1b68c0c828b9133682f01cec2bd324a62e9",
+      "configuration": "ref",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486350",
+      "overall_nll": 1.5414455802011022,
+      "reason": "",
+      "run_id": "exp-20261109-ref-s662",
+      "seed": 662,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 3.0675,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 3.006666666666667,
+      "config": "code/main/configs/main_ref.yaml",
+      "config_hash": "644ce939cf819e8df63918a3891bd26e9f4de4776fbbb14e1a870a31322611a2",
+      "configuration": "ref",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486353",
+      "overall_nll": 1.5364036288886556,
+      "reason": "",
+      "run_id": "exp-20261109-ref-s663",
+      "seed": 663,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 3.006666666666667,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 3.0525,
+      "config": "code/main/configs/main_ref.yaml",
+      "config_hash": "b3085a58a652a9989ff6605016654cbf4279170e4e9473011b3b6e1a66194d53",
+      "configuration": "ref",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486356",
+      "overall_nll": 1.535616994422007,
+      "reason": "",
+      "run_id": "exp-20261109-ref-s664",
+      "seed": 664,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 3.0525,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 3.033611111111111,
+      "config": "code/main/configs/main_ref.yaml",
+      "config_hash": "de930183525f5848f895e4b7f3a8fcaf2e8dfb62eb525a02e43cf90674ee81ac",
+      "configuration": "ref",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486359",
+      "overall_nll": 1.5336805551796961,
+      "reason": "",
+      "run_id": "exp-20261109-ref-s665",
+      "seed": 665,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 3.033611111111111,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.3325,
+      "config": "code/main/configs/main_deep_narrow.yaml",
+      "config_hash": "3e0e611052cbd3386b6e6a7896df5ae1d13a0f94ee49da6e64647e461b5c26c7",
+      "configuration": "deep_narrow",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486348",
+      "overall_nll": 1.5238872970494983,
+      "reason": "",
+      "run_id": "exp-20261109-deep_narrow-s661",
+      "seed": 661,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 4.3325,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.2877777777777775,
+      "config": "code/main/configs/main_deep_narrow.yaml",
+      "config_hash": "d11c50f4ab23ed0a09fd18f2a2cfdde2de5d56fb840aa2a5de7f5f31f8a29d1e",
+      "configuration": "deep_narrow",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486351",
+      "overall_nll": 1.5259292775887656,
+      "reason": "",
+      "run_id": "exp-20261109-deep_narrow-s662",
+      "seed": 662,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 4.2877777777777775,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.302777777777778,
+      "config": "code/main/configs/main_deep_narrow.yaml",
+      "config_hash": "e6c2334bf95406260c19389cf3ee590414283854f9efe92be4a6cf3b78f4bd24",
+      "configuration": "deep_narrow",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486354",
+      "overall_nll": 1.5252529473083722,
+      "reason": "",
+      "run_id": "exp-20261109-deep_narrow-s663",
+      "seed": 663,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 4.302777777777778,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.2725,
+      "config": "code/main/configs/main_deep_narrow.yaml",
+      "config_hash": "26460a6946aedb3822924d6d1f9ce154d4a6b6611c4c6415328c400104f28202",
+      "configuration": "deep_narrow",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486357",
+      "overall_nll": 1.5193324594153121,
+      "reason": "",
+      "run_id": "exp-20261109-deep_narrow-s664",
+      "seed": 664,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 4.2725,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.290277777777778,
+      "config": "code/main/configs/main_deep_narrow.yaml",
+      "config_hash": "0b9c4dd1274aca8b3484308aef3dd010f42fab1f1e6f38804fb7a7037dba086c",
+      "configuration": "deep_narrow",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486360",
+      "overall_nll": 1.51996862987912,
+      "reason": "",
+      "run_id": "exp-20261109-deep_narrow-s665",
+      "seed": 665,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 4.290277777777778,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.5975,
+      "config": "code/main/configs/main_shallow_wide.yaml",
+      "config_hash": "28d7bc6aa6782d902c53b9e1db759e3b64fd5acedf04bb47a324fff6ca31193b",
+      "configuration": "shallow_wide",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486349",
+      "overall_nll": 1.579258483084707,
+      "reason": "",
+      "run_id": "exp-20261109-shallow_wide-s661",
+      "seed": 661,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 2.5975,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.5975,
+      "config": "code/main/configs/main_shallow_wide.yaml",
+      "config_hash": "7561b696c914494f226a943271fe7f11825026043cfce3cdc5f6394b63aeb846",
+      "configuration": "shallow_wide",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486352",
+      "overall_nll": 1.5803355455510826,
+      "reason": "",
+      "run_id": "exp-20261109-shallow_wide-s662",
+      "seed": 662,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 2.5975,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.595,
+      "config": "code/main/configs/main_shallow_wide.yaml",
+      "config_hash": "fd6330fae944eef41fe7d2cf5c1a0d6cc570b8bbe32d0abce3c3668aa1670fb6",
+      "configuration": "shallow_wide",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486355",
+      "overall_nll": 1.576092785413435,
+      "reason": "",
+      "run_id": "exp-20261109-shallow_wide-s663",
+      "seed": 663,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 2.595,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.5769444444444445,
+      "config": "code/main/configs/main_shallow_wide.yaml",
+      "config_hash": "808ab018a0402c730cbea5aaadfbf82370cc67e32d3d517c689e3835a93b3429",
+      "configuration": "shallow_wide",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486358",
+      "overall_nll": 1.5753869035698937,
+      "reason": "",
+      "run_id": "exp-20261109-shallow_wide-s664",
+      "seed": 664,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 2.5769444444444445,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "accounting_status": "complete",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.587222222222222,
+      "config": "code/main/configs/main_shallow_wide.yaml",
+      "config_hash": "c0eeaca3473b0efe5b30b810ecd21a2a9538053422be6ae035fb5a020fb2acd8",
+      "configuration": "shallow_wide",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13486361",
+      "overall_nll": 1.5775895233755028,
+      "reason": "",
+      "run_id": "exp-20261109-shallow_wide-s665",
+      "seed": 665,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "c750438ee65524579dfe29a02211e77d88b79dc7",
+      "training_status": "done",
+      "wall_clock_hours": 2.587222222222222,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.131388888888889,
+      "config": "code/main/configs/main_deep_backbone.yaml",
+      "config_hash": "a177a1496a7b803cba44592db7bb335ad4f9d1d711491f3b9a501cb99c96c0e6",
+      "configuration": "deep_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809568",
+      "overall_nll": 1.5991234118740996,
+      "reason": "",
+      "run_id": "exp-20261116-deep_backbone-s661",
+      "seed": 661,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 4.131388888888889,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.205555555555556,
+      "config": "code/main/configs/main_deep_backbone.yaml",
+      "config_hash": "cb70ea76f0d499a3b442d99010b9efc12ec62fe9485bbee1fc13a073104b41de",
+      "configuration": "deep_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809704",
+      "overall_nll": 1.5942560637534382,
+      "reason": "",
+      "run_id": "exp-20261116-deep_backbone-s662",
+      "seed": 662,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 4.205555555555556,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.2219444444444445,
+      "config": "code/main/configs/main_deep_backbone.yaml",
+      "config_hash": "d893d3c78dae024bc694aede602c0513bfddfc6b39195af57f563f4fa628c9bd",
+      "configuration": "deep_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809706",
+      "overall_nll": 1.6031480533313704,
+      "reason": "",
+      "run_id": "exp-20261116-deep_backbone-s663",
+      "seed": 663,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 4.2219444444444445,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.197777777777778,
+      "config": "code/main/configs/main_deep_backbone.yaml",
+      "config_hash": "bc2afe34b1e8fa4e0f0360774cc0261b9f1a9a155476bc6a60e2272172d06f34",
+      "configuration": "deep_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809708",
+      "overall_nll": 1.61231553275623,
+      "reason": "",
+      "run_id": "exp-20261116-deep_backbone-s664",
+      "seed": 664,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 4.197777777777778,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 4.2525,
+      "config": "code/main/configs/main_deep_backbone.yaml",
+      "config_hash": "2548f81b991deaa3c60ea5853d9e5558ee860fa95f94c4bf2f70a1eed855b397",
+      "configuration": "deep_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809710",
+      "overall_nll": 1.5972710809269015,
+      "reason": "",
+      "run_id": "exp-20261116-deep_backbone-s665",
+      "seed": 665,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 4.2525,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 3.0027777777777778,
+      "config": "code/main/configs/main_shallow_backbone.yaml",
+      "config_hash": "899a44b65b1b876d51d91532429f76e29dd67286a92a66c07fbd227e37fe427d",
+      "configuration": "shallow_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809569",
+      "overall_nll": 1.5019056969568385,
+      "reason": "",
+      "run_id": "exp-20261116-shallow_backbone-s661",
+      "seed": 661,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 3.0027777777777778,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.7152777777777777,
+      "config": "code/main/configs/main_shallow_backbone.yaml",
+      "config_hash": "8990eb74cf8ce177967c68ad44e4d4ec101beaa235a5023bbcda8ef17f2b8d4b",
+      "configuration": "shallow_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809705",
+      "overall_nll": 1.5034863267190512,
+      "reason": "",
+      "run_id": "exp-20261116-shallow_backbone-s662",
+      "seed": 662,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 2.7152777777777777,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.7241666666666666,
+      "config": "code/main/configs/main_shallow_backbone.yaml",
+      "config_hash": "5bc8be8f171f32a4d12fd945e0fa4a704cbccc3c7b11a5f2eb9bf952deb918d9",
+      "configuration": "shallow_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809707",
+      "overall_nll": 1.5051897091281856,
+      "reason": "",
+      "run_id": "exp-20261116-shallow_backbone-s663",
+      "seed": 663,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 2.7241666666666666,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.716666666666667,
+      "config": "code/main/configs/main_shallow_backbone.yaml",
+      "config_hash": "01bb6d3aca4e355d856ccff9e39861173106711028a544cd6173d25673e967ed",
+      "configuration": "shallow_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809709",
+      "overall_nll": 1.505316033942081,
+      "reason": "",
+      "run_id": "exp-20261116-shallow_backbone-s664",
+      "seed": 664,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 2.716666666666667,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    },
+    {
+      "accounting_source": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "accounting_status": "complete",
+      "attempt_binding": "run_id_and_completion_window",
+      "attempt_count": 1,
+      "completed_attempt_hours": 2.6972222222222224,
+      "config": "code/main/configs/main_shallow_backbone.yaml",
+      "config_hash": "11f6a4e21a72a97424959b9d004c8813cec64ceb65431fe4e2772d4ea5914710",
+      "configuration": "shallow_backbone",
+      "evaluation_status": "complete",
+      "failed_attempt_count": 0,
+      "job_ids": "13809711",
+      "overall_nll": 1.4994359223605744,
+      "reason": "",
+      "run_id": "exp-20261116-shallow_backbone-s665",
+      "seed": 665,
+      "status": "complete",
+      "terminal_tokens": 1000079360,
+      "train_split": "train",
+      "training_commit": "209c283c378440b084fc520364cb9332f3a995d0",
+      "training_status": "done",
+      "wall_clock_hours": 2.6972222222222224,
+      "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+    }
+  ],
+  "policy_file": {
+    "bytes": 2649,
+    "sha256": "808fd5c12d44cb7a858645f5e3d9a6ab7a7155d43301530ddf221a4fe40d1b18"
+  },
+  "preregistration": {
+    "bytes": 5037,
+    "sha256": "59ab99bb6b2c566819c61e346e1caa95838959fa876bb8799be27fe54e649333"
+  },
+  "primary_family": [
+    "deep_backbone",
+    "shallow_backbone"
+  ],
+  "primary_rule": "97.5% paired-t CI strictly inside, below, or above +/-0.03 nats",
+  "provenance": [
+    {
+      "bytes": 91718,
+      "path": "/cluster/storage/userid/ece661_tinystories/data/processed/manifest.json",
+      "sha256": "f3fb5585b52907d5f60be1c02346dcc6308d4183bb3e3c132b5d4147f02484ca"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/e3_groups_v1.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 176056,
+      "path": "/cluster/storage/userid/ece661_tinystories/data/processed/val_offsets.npy",
+      "sha256": "10b14a5f83db18f93ff0048db72c9dd65af201fc5fcd3c7d83ca1082a88e0d74"
+    },
+    {
+      "bytes": 5580,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/verify/P010/slurm_training_accounting.md",
+      "sha256": "8d2e6b969bd67c2c900602088d1a1e1421edc38ba7d1e9fbc3ca5c452889ef9d"
+    },
+    {
+      "bytes": 425,
+      "path": "/cluster/storage/userid/ece661_tinystories/slurm/p012_training_209c283c378440b084fc520364cb9332f3a995d0.txt",
+      "sha256": "4fe65a62d23b44857aabf6ce345df2593956d175c816b219704e9659fab5c838"
+    },
+    {
+      "bytes": 4367,
+      "path": "/cluster/storage/userid/ece661_tinystories/accounting/p012_training.psv",
+      "sha256": "c0c77eceb3a05e91e2d24406263d1d4b49280c20a1ec7c0ffda19231be434327"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_ref.yaml",
+      "sha256": "2a5e2be08c304faa7752650d5c469296c046ac0d3990fd501bfd2382e37a3232"
+    },
+    {
+      "bytes": 928,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s661/run.json",
+      "sha256": "983243dc4c0672e040fa1cd83ea416b4f348567487463092f3af9708334e7ee9"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s661/config.yaml",
+      "sha256": "8e8bfae028b5bd0f4ceca0454d540a12740977fc4bb7ec77a191005bbc2e1dce"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s661/final_metrics.json",
+      "sha256": "df635c370a612045c307eaaf9f62ceafe9430792c365429f3e39d98a34fe1519"
+    },
+    {
+      "bytes": 648267,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s661/manifest.json",
+      "sha256": "59b38cb097198feef6a0ce9b3dfeed1f5c8c34d37bae6bb6daaf50d67de584eb"
+    },
+    {
+      "bytes": 3232,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s661/summary.csv",
+      "sha256": "f803c96294160cf99f607ec03affcd0b4c317ed13dd03c1785adf0ebce1a0805"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_ref.yaml",
+      "sha256": "2a5e2be08c304faa7752650d5c469296c046ac0d3990fd501bfd2382e37a3232"
+    },
+    {
+      "bytes": 928,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s662/run.json",
+      "sha256": "01d9eba786d86b65a19c16aff411b285ca352f0561660f698e6613ca967f68d7"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s662/config.yaml",
+      "sha256": "d05f402ad4aec52d7c16bcd6843e19a19664de2a854d04e74e090855179341fe"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s662/final_metrics.json",
+      "sha256": "f5193903c1b7f08a27e7267657c226908ad874fed86d029bf6cd79ddef10c102"
+    },
+    {
+      "bytes": 648267,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s662/manifest.json",
+      "sha256": "7af5aaece2c05c82d69d38900bb568a2df9489471418672ba16def0dc06c66b6"
+    },
+    {
+      "bytes": 3240,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s662/summary.csv",
+      "sha256": "e2d8989b47d0ccc3944fbe7e56c0e919aa60304c3a2b2a4e3460e286b179b524"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_ref.yaml",
+      "sha256": "2a5e2be08c304faa7752650d5c469296c046ac0d3990fd501bfd2382e37a3232"
+    },
+    {
+      "bytes": 928,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s663/run.json",
+      "sha256": "7d96b460dc996ddc1501932f47b2bab3829e7a19a1b99465ad1a638544b7f8db"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s663/config.yaml",
+      "sha256": "f6d58305626e1e0a8e85eae625e9abb68d3b52fe54b2f047957011d0629b9b87"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s663/final_metrics.json",
+      "sha256": "ad2f8653186f897cdf9312dba2e3d49f737825341f6979f58ab104cdc63059b1"
+    },
+    {
+      "bytes": 648267,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s663/manifest.json",
+      "sha256": "666008b4a65338cb01174dd4650dd31e8496cf93f47c8373c5ffdc7741f89ad0"
+    },
+    {
+      "bytes": 3228,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s663/summary.csv",
+      "sha256": "88803b698e2c20c8d0f846a91f07cf6cf264b050a988278a813883db43378388"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_ref.yaml",
+      "sha256": "2a5e2be08c304faa7752650d5c469296c046ac0d3990fd501bfd2382e37a3232"
+    },
+    {
+      "bytes": 928,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s664/run.json",
+      "sha256": "d0b4621bf2f0574fb0544eb74d31818a40c2136d454147723083168305a685d8"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s664/config.yaml",
+      "sha256": "4751310a7f46c06c41e97dd72eca28732cb8ebe036781d1a8b29c568a2297ddb"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s664/final_metrics.json",
+      "sha256": "0d7668121af5517334051cf7933a4a9715782251840a06e8d72e3788c6f5900c"
+    },
+    {
+      "bytes": 648267,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s664/manifest.json",
+      "sha256": "971e8f4d28bddbe9af8d2c88126fc02e3cc583ca2dce3d430e09db0f3a7e79ed"
+    },
+    {
+      "bytes": 3234,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s664/summary.csv",
+      "sha256": "4384e6c9501d10dc673680e73fc0a25d3bc1c25eb6e8bd1b57818c148720de36"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_ref.yaml",
+      "sha256": "2a5e2be08c304faa7752650d5c469296c046ac0d3990fd501bfd2382e37a3232"
+    },
+    {
+      "bytes": 928,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s665/run.json",
+      "sha256": "fae7a214f6321760873668f7785be0b66101929d144a30aac586fb20427e144d"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s665/config.yaml",
+      "sha256": "f7bca6ac6de100e46362508602aab0fb77e60f6b09235fec3120b03bd0bba4ea"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-ref-s665/final_metrics.json",
+      "sha256": "7194aa37bd83dd6a66d7fac8fedb5ebda7301be0ae8891a7d2b38ce6e268f42a"
+    },
+    {
+      "bytes": 648267,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s665/manifest.json",
+      "sha256": "0f591baec5a3130be4b8bfe8dd8f8e75f99657e96255fb9c2405c9d87099bd8a"
+    },
+    {
+      "bytes": 3231,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s665/summary.csv",
+      "sha256": "0ac9f216ba45189e2d6d8095ccb8c90a21c5ef9a6dbf0914de3557d7f4ffc461"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-ref-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_narrow.yaml",
+      "sha256": "6876a1d1d07286dae66dad1434145839813fb85e52b38a5346c8b274c920c225"
+    },
+    {
+      "bytes": 960,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s661/run.json",
+      "sha256": "dbab2f639226cd0b7069ee85bae05e6258e9f776d30d6754d0cb239a2dcae5ca"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s661/config.yaml",
+      "sha256": "2a63c9aff4a18b6909d8fbbda1a8d0c821ee995d6b77ca5d9a483c6ccff6da05"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s661/final_metrics.json",
+      "sha256": "5c8c1cd1cfffbe837a1a40e2889004afa6023cd282f64512eb9108543311fd73"
+    },
+    {
+      "bytes": 648299,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s661/manifest.json",
+      "sha256": "5ec9f01b99d4873bd1e5f334e8e3614b895bcfedbd712febb47d0c304c54c677"
+    },
+    {
+      "bytes": 3229,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s661/summary.csv",
+      "sha256": "32ae8bfe51a7816ecd4f569eaa9a18518f0ce126d0b43b95e50fb89734b73b46"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_narrow.yaml",
+      "sha256": "6876a1d1d07286dae66dad1434145839813fb85e52b38a5346c8b274c920c225"
+    },
+    {
+      "bytes": 960,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s662/run.json",
+      "sha256": "b0c65bb23fda9dfcb7d94fbe3c91165d1ea2e068ce756633a80f27e121e9415b"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s662/config.yaml",
+      "sha256": "535c028fe29e34fd70d429927c9c7c89796edac9bdd5f4d65d97fe56398ae87a"
+    },
+    {
+      "bytes": 339,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s662/final_metrics.json",
+      "sha256": "4e2138620199bcd2cdf860469ef9216a78e8f14da49379af3b282e1b4ffb6f10"
+    },
+    {
+      "bytes": 648299,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s662/manifest.json",
+      "sha256": "abb683281ccec7d43d5e6bda7935e595ca15073515ae9b8363161ec5c75fec69"
+    },
+    {
+      "bytes": 3230,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s662/summary.csv",
+      "sha256": "41215832ecf513ae842bf6f0b8ff715e2088710748358f55b29e216d516f62ad"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_narrow.yaml",
+      "sha256": "6876a1d1d07286dae66dad1434145839813fb85e52b38a5346c8b274c920c225"
+    },
+    {
+      "bytes": 960,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s663/run.json",
+      "sha256": "fe00ee62c955718983423b0cfe025ed7c05bd924561e8a054ed961cf0bbf0bf5"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s663/config.yaml",
+      "sha256": "fdf733f5582565c29c8ef53b71b1e7a418b6fabfd01543a689adaad239724fd3"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s663/final_metrics.json",
+      "sha256": "d09486ef0a0efa643beac69165a5e2633b6935e35c5fcf226585b76c7eca832b"
+    },
+    {
+      "bytes": 648299,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s663/manifest.json",
+      "sha256": "634fb2ee059ef6966e433d5d58a8e08a6f9ee5986c90d584176d91bd84383e9d"
+    },
+    {
+      "bytes": 3230,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s663/summary.csv",
+      "sha256": "775865e62873a32ad52d6d87e2805735183d3f1c326ee80131184da642bb1a39"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_narrow.yaml",
+      "sha256": "6876a1d1d07286dae66dad1434145839813fb85e52b38a5346c8b274c920c225"
+    },
+    {
+      "bytes": 960,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s664/run.json",
+      "sha256": "3d27380cc2ae3e1aa72b8396cb6c9b26f50e50588841be702e7f0744d9fc58de"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s664/config.yaml",
+      "sha256": "981de2284a538c5e6b799338621476e35da0fa3e30aaef6aa7d8c692069d4dd5"
+    },
+    {
+      "bytes": 343,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s664/final_metrics.json",
+      "sha256": "eb2ba198de6344dede39e3eb1346368861fabd200d57203e3143dd15de6fb12f"
+    },
+    {
+      "bytes": 648299,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s664/manifest.json",
+      "sha256": "f581a71d53d68bfcb2ffe0ab9bf66e8bcf1e24a39ee7aaa824d3248f4ff1196c"
+    },
+    {
+      "bytes": 3237,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s664/summary.csv",
+      "sha256": "c299e944163ceb5faba2f815e7488f2c51a38adf79b78b1ea11a41db06f46395"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_narrow.yaml",
+      "sha256": "6876a1d1d07286dae66dad1434145839813fb85e52b38a5346c8b274c920c225"
+    },
+    {
+      "bytes": 960,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s665/run.json",
+      "sha256": "0b14147bb388224f10c98863c164a31ff9e26caaaac0dc86de9c8525dc458f1b"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s665/config.yaml",
+      "sha256": "11f997971f79df053d78823f8f0701ef11934cc83c6d939dbc38a6ace213da71"
+    },
+    {
+      "bytes": 344,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-deep_narrow-s665/final_metrics.json",
+      "sha256": "530c99dd7e416a4b9af95f069034e7c94687af921dd0815e085fdf12e268fb8e"
+    },
+    {
+      "bytes": 648299,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s665/manifest.json",
+      "sha256": "428823febedaaac2a914569a25f08f5634ba6c86b326d63a0f9647224d5c3596"
+    },
+    {
+      "bytes": 3229,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s665/summary.csv",
+      "sha256": "fcac6f7533e7e854fff8a06fa0884d73575eb4cd89040a952908692efb462862"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-deep_narrow-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_wide.yaml",
+      "sha256": "f538bac9637eca762a509b760575f3b2ea6855cc31ef38a5199f15b1ab83dba8"
+    },
+    {
+      "bytes": 964,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s661/run.json",
+      "sha256": "e076b64473c85dc1d28d4c6d51913862af95e81d21e7ab5ed0d4bcdc739dc98a"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s661/config.yaml",
+      "sha256": "6969b8c6f89b865593ec68260b9cc76b5462fa86c93b4cef94547d544ac8b938"
+    },
+    {
+      "bytes": 343,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s661/final_metrics.json",
+      "sha256": "8c9df80578582d42a7a5df636dc4f15ee293f94fb9b4d488434b17c5cac3995b"
+    },
+    {
+      "bytes": 648303,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s661/manifest.json",
+      "sha256": "2dc54b76b4262d26819a7ec3f938e59f1bd4403f64c42a886caee7812843e5dc"
+    },
+    {
+      "bytes": 3228,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s661/summary.csv",
+      "sha256": "4012cadb92f67fa96669265c3f8af625be137a9d8363408d73a721bf39508a92"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_wide.yaml",
+      "sha256": "f538bac9637eca762a509b760575f3b2ea6855cc31ef38a5199f15b1ab83dba8"
+    },
+    {
+      "bytes": 964,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s662/run.json",
+      "sha256": "c53998ac9a637e63861364214cccaf74f24111bdca9caf4ce6266d182bb48706"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s662/config.yaml",
+      "sha256": "d3e07ac7ecc7b3ca69b56c58709bea91e7ed271889549575cbb78cc28e1bb47c"
+    },
+    {
+      "bytes": 344,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s662/final_metrics.json",
+      "sha256": "122db4fea2cc4988856b39fd47071baa68f95a62e76bc63c7d81c9f60380381a"
+    },
+    {
+      "bytes": 648303,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s662/manifest.json",
+      "sha256": "a54cda740ecf2bba7fce78c3f180f3a6d04ea6d92176493f8714772fbac63df0"
+    },
+    {
+      "bytes": 3232,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s662/summary.csv",
+      "sha256": "5059b5921516c352f170d8353758c52f3f409e7f4c7338a13ee673c7acb40ade"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_wide.yaml",
+      "sha256": "f538bac9637eca762a509b760575f3b2ea6855cc31ef38a5199f15b1ab83dba8"
+    },
+    {
+      "bytes": 964,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s663/run.json",
+      "sha256": "e519a7ca59be1759c383ce2e0ef509f9d15afbdd7fbdac6169b385b3dc31ddc6"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s663/config.yaml",
+      "sha256": "5a87ec35a341e9f42a1ed40cca19ccab6050347aa4ce89e52e9cd9169239486b"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s663/final_metrics.json",
+      "sha256": "77e9f18b758469a0f97ce186edd9cdc8ade18eee0b88b6a772e3230dab69704a"
+    },
+    {
+      "bytes": 648303,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s663/manifest.json",
+      "sha256": "961ba6ebf84960906df5eaf5d8894eda0c1e0e75b134614f9d59218953376df4"
+    },
+    {
+      "bytes": 3227,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s663/summary.csv",
+      "sha256": "b87aea2331766c9eb5aca5df747fdc84328b5c862490d560acc78aa16197cac3"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_wide.yaml",
+      "sha256": "f538bac9637eca762a509b760575f3b2ea6855cc31ef38a5199f15b1ab83dba8"
+    },
+    {
+      "bytes": 964,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s664/run.json",
+      "sha256": "ef4edf358e631e89c2170fe40a7aecdb772c4b11050a10758c961a039b6a7edd"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s664/config.yaml",
+      "sha256": "039d51432089bd0166f158372e70413542cd3fe0e3427c8d4c0af406af4e6815"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s664/final_metrics.json",
+      "sha256": "bae72f7157c1afdc598398194e33a600c2955d9e7ec539f943f2472eb9613f9e"
+    },
+    {
+      "bytes": 648303,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s664/manifest.json",
+      "sha256": "0f1f3f88dc775ed9a5fe85315094d36fb76589536e1c9d70a12a5d7440c7477d"
+    },
+    {
+      "bytes": 3231,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s664/summary.csv",
+      "sha256": "d916caab9ea516108f9d71ca490735899c7e0fd1c3121497324ee12adce59ae0"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_wide.yaml",
+      "sha256": "f538bac9637eca762a509b760575f3b2ea6855cc31ef38a5199f15b1ab83dba8"
+    },
+    {
+      "bytes": 964,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s665/run.json",
+      "sha256": "2aec59085536646609f6ebdfd39646ba14b28461d0c38c869a644bf5eb44ac53"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s665/config.yaml",
+      "sha256": "5f75a0635cc8a7f5ea056ab02e1b94b2d408d0e5ce766cb58225c6678b0d5463"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261109-shallow_wide-s665/final_metrics.json",
+      "sha256": "23255f1651eeaa11bf7577b0ce0b869c8aa72c17e8a901020be0a6121b315930"
+    },
+    {
+      "bytes": 648303,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s665/manifest.json",
+      "sha256": "4222f6394aeab5e3682259a45781a42f452266f036dd9bed5ee310e65d8476aa"
+    },
+    {
+      "bytes": 3237,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s665/summary.csv",
+      "sha256": "e02dc728cdf8135edfc8f58bcc0169d6799690674f4ba27b1614ffaa212f47f8"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261109-shallow_wide-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_backbone.yaml",
+      "sha256": "96a66823254a105a581764b11053e8fb7d3f84ffed0647f9ec6b1071f53b9fd6"
+    },
+    {
+      "bytes": 1118,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s661/run.json",
+      "sha256": "5a0817719d602fb81aa55c2377ceec9226d2912fee2ed2667a351d91f26fae7c"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s661/config.yaml",
+      "sha256": "0894b2567eaf3da8da6068968f2b255c2b80755b6c89a6bf77bf3495c9cc95fa"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s661/final_metrics.json",
+      "sha256": "bf2ac57387b731010fda5a06313589464086b252eedbdc82b47e8abfc05dbb16"
+    },
+    {
+      "bytes": 648307,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s661/manifest.json",
+      "sha256": "324056b933644e6d0d6fa07df267fd054206529b8c11a69a82350c3179aba569"
+    },
+    {
+      "bytes": 3236,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s661/summary.csv",
+      "sha256": "bcb156d8a4e2995e82eecb5bfe6d45016aef983970a6ed3f3ed2e871d55654a7"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_backbone.yaml",
+      "sha256": "96a66823254a105a581764b11053e8fb7d3f84ffed0647f9ec6b1071f53b9fd6"
+    },
+    {
+      "bytes": 1118,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s662/run.json",
+      "sha256": "b456eb348728bef9c9aaae6678b85586726b2b84e9707b40cfc339ff7114e4e3"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s662/config.yaml",
+      "sha256": "a87f0f034ab31eded498050ccca4cab2c92fb985edac72422ec1e8f67c4d6a71"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s662/final_metrics.json",
+      "sha256": "f7aa325c5f32a1783b19cb4b014baae2b42e9429899967993cdbcf3397444359"
+    },
+    {
+      "bytes": 648307,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s662/manifest.json",
+      "sha256": "108e89728fccd334aaf2fca66e44ca7b0be05328ad21a743e34c425b955fb9ac"
+    },
+    {
+      "bytes": 3235,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s662/summary.csv",
+      "sha256": "6440747f9ac2fd43f41df63a68d33ad015b34177ecb0660ee8ffce0174f61303"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_backbone.yaml",
+      "sha256": "96a66823254a105a581764b11053e8fb7d3f84ffed0647f9ec6b1071f53b9fd6"
+    },
+    {
+      "bytes": 1118,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s663/run.json",
+      "sha256": "15834414eb3def69971bade13c035d2e01583ff6226d0966ce97a9d4c48f44d5"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s663/config.yaml",
+      "sha256": "3b5e1224becee36383066024eca502ae881ad56fbc1e000624feb220d5de372c"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s663/final_metrics.json",
+      "sha256": "41e8b402179fcbeda16399c3d924e2d356a72e6f975dce3e92bef09926b5a97f"
+    },
+    {
+      "bytes": 648307,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s663/manifest.json",
+      "sha256": "5d7aba89b61da2e0275058a8963e26d6aaf073424a89686ad83315290177efcf"
+    },
+    {
+      "bytes": 3234,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s663/summary.csv",
+      "sha256": "309ed75979f3848b4106bdf88d2e12141380b54fe1ace5c0786a68ee759a3d42"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_backbone.yaml",
+      "sha256": "96a66823254a105a581764b11053e8fb7d3f84ffed0647f9ec6b1071f53b9fd6"
+    },
+    {
+      "bytes": 1118,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s664/run.json",
+      "sha256": "fde3cd4f4addbf28722058b5d5eeff2c943092551efd61092362f5beb7413c23"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s664/config.yaml",
+      "sha256": "478d1e679e5d44a0e589b73839ecb5b181b768b546588838001640028fd3c30d"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s664/final_metrics.json",
+      "sha256": "d710e40e6f7ff74ada159d6e4860601c1ba7878d3e1a54ad50859bc68bdf952b"
+    },
+    {
+      "bytes": 648307,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s664/manifest.json",
+      "sha256": "063b4432ab3b2e53a8c539fe402aba60c8cae942f6a52345abe7dd820677e581"
+    },
+    {
+      "bytes": 3232,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s664/summary.csv",
+      "sha256": "a10f819c284085e44245f9d9aa4abe69a54cf1e834c716d663927019fc4890b6"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 461,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_deep_backbone.yaml",
+      "sha256": "96a66823254a105a581764b11053e8fb7d3f84ffed0647f9ec6b1071f53b9fd6"
+    },
+    {
+      "bytes": 1118,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s665/run.json",
+      "sha256": "9da3f4723ceb771257b94fc6d9bebba42090ba04476adfddb15fa72d9bf66830"
+    },
+    {
+      "bytes": 475,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s665/config.yaml",
+      "sha256": "1928e9144f16e0f1bb7c4c7a010fb153fa97b8d60cd22e585555cc489a5fe569"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-deep_backbone-s665/final_metrics.json",
+      "sha256": "532c2b2657b061565183e708e9443fa90fbc8fab78e0aa5f5a1fff0ddc79e0ac"
+    },
+    {
+      "bytes": 648307,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s665/manifest.json",
+      "sha256": "ae5302d07aa93049afa51e97444ed996eb7c4edd66e81c0d8598cb4e765f4516"
+    },
+    {
+      "bytes": 3226,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s665/summary.csv",
+      "sha256": "0c50b3e6571ed4ae47f7cf1a803108465b38c37bdb7dfebbb1946581be8ad5ab"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-deep_backbone-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_backbone.yaml",
+      "sha256": "ffc227ceaf3521caecbe259d0536dbaaa929ecdf84868a3ebc54e91901161bb4"
+    },
+    {
+      "bytes": 1130,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s661/run.json",
+      "sha256": "9679f8abc121eb95275ffaf8fa223a12830f047ba3cb4b76f744d4ea6fe0a2eb"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s661/config.yaml",
+      "sha256": "7a5baeffe104ef20fba9ebca5f6ad343ade9034132303dc3fdc84a88e876f470"
+    },
+    {
+      "bytes": 348,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s661/final_metrics.json",
+      "sha256": "ab3d63f09798b1a2d863dc75dc15642fed15bc0c5c31332448b23667e8e3c22f"
+    },
+    {
+      "bytes": 648319,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s661/manifest.json",
+      "sha256": "830a06c06f9fa1cd76e37d11e38b68fd29ac95a91e92e32381a5c0d79124ae6b"
+    },
+    {
+      "bytes": 3236,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s661/summary.csv",
+      "sha256": "ed01db840623370e200c1f5e9cd13b7b40b3aee96df54dbdf7c1ca77cd624142"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_backbone.yaml",
+      "sha256": "ffc227ceaf3521caecbe259d0536dbaaa929ecdf84868a3ebc54e91901161bb4"
+    },
+    {
+      "bytes": 1130,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s662/run.json",
+      "sha256": "927ed2bb94af10bdabdffe354fd552dea23778ee878c2d6a2848875be338fed7"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s662/config.yaml",
+      "sha256": "ce958a7eadf50d5d0564a63686f267eaad17840f511b920d0f058f1257071c06"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s662/final_metrics.json",
+      "sha256": "c738de04bed834616ca0928a2023c87fad93a271fec6189321e8e508e806fb55"
+    },
+    {
+      "bytes": 648319,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s662/manifest.json",
+      "sha256": "fccee796a22e71d533fb7161167fc57a97877e6d62f0f1b19e3ee06ab4d70df6"
+    },
+    {
+      "bytes": 3236,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s662/summary.csv",
+      "sha256": "7f405cb4c84e9a0438defc4bc23d20b01d18aa9eec602c8a776c12386024243c"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_backbone.yaml",
+      "sha256": "ffc227ceaf3521caecbe259d0536dbaaa929ecdf84868a3ebc54e91901161bb4"
+    },
+    {
+      "bytes": 1130,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s663/run.json",
+      "sha256": "bbead019db68bd8f6c0766f5406d5fe6a6fad85e52fdd601ff6224b1400a20d9"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s663/config.yaml",
+      "sha256": "b553eb4cbef5590aec9efc65df1529dffa37e902270e02575f2fad33052dc8c5"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s663/final_metrics.json",
+      "sha256": "9e0e912b981324b83b4bb682f83f16d26de7c7c5d76f49e102514ce0c3029d57"
+    },
+    {
+      "bytes": 648319,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s663/manifest.json",
+      "sha256": "8ba1712ac79945a2a550bc438d7a7de80a045e25abd2732bf3b51ff3b654cd88"
+    },
+    {
+      "bytes": 3235,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s663/summary.csv",
+      "sha256": "a978fe29a03cbc05b359788e11699df1cc98bcdd97d93976358d10c01df87614"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_backbone.yaml",
+      "sha256": "ffc227ceaf3521caecbe259d0536dbaaa929ecdf84868a3ebc54e91901161bb4"
+    },
+    {
+      "bytes": 1130,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s664/run.json",
+      "sha256": "ca8cc79b7f40723da7ff7d684bdfe6e8f94227a4989e1f811a32143d3d5ee12a"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s664/config.yaml",
+      "sha256": "bdc2504955ef81677d88ce8caaeb9ae0904ea954a290c176dc379bb1359591f3"
+    },
+    {
+      "bytes": 348,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s664/final_metrics.json",
+      "sha256": "8395339e40b4677858f5d1159056b92548c83831ea82088b2c6703d4d4789ee4"
+    },
+    {
+      "bytes": 648319,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s664/manifest.json",
+      "sha256": "7517a66f0b87b8c602470be3995ea97fbae4e597edeeb6189f572f87b5c40503"
+    },
+    {
+      "bytes": 3218,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s664/summary.csv",
+      "sha256": "277e202deaf2d456b4c7613ef26613b18728ad26d0c8afdf151ece8c3c7d9880"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 460,
+      "path": "/cluster/storage/userid/ece661_tinystories/code/263a623/code/main/configs/main_shallow_backbone.yaml",
+      "sha256": "ffc227ceaf3521caecbe259d0536dbaaa929ecdf84868a3ebc54e91901161bb4"
+    },
+    {
+      "bytes": 1130,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s665/run.json",
+      "sha256": "729fbde109cce08efca2772934f3b8e947f04ddc102b6ca579857a332e32a726"
+    },
+    {
+      "bytes": 474,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s665/config.yaml",
+      "sha256": "f59117f1609603aaa17743c82bfeca578262dd47d9e27bd27cca437e049bc00d"
+    },
+    {
+      "bytes": 343,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-shallow_backbone-s665/final_metrics.json",
+      "sha256": "79dc93a5579098c2760f04c5c58f76d7e30f19e43d38abe033d93f25b6648596"
+    },
+    {
+      "bytes": 648319,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s665/manifest.json",
+      "sha256": "221b41547f467a9fb5475f121649b5fa50350d7dda0294d56ba472f6806c8b92"
+    },
+    {
+      "bytes": 3235,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s665/summary.csv",
+      "sha256": "8ae69481cc5be250bb7de62b1233bb94321c2f0758d08274825075431e1f0aac"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p012/exp-20261116-shallow_backbone-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    }
+  ],
+  "published_check": "passed",
+  "published_runtime_check": "passed",
+  "status": "complete",
+  "threshold_nats": 0.03,
+  "training_sha": "209c283c378440b084fc520364cb9332f3a995d0",
+  "unresolved_runs": [],
+  "wall_clock_note": "Whole-job SLURM ElapsedRaw / 3600, including startup, periodic evaluation and checkpoints on shared A5000 nodes. All ledger-bound attempts are summed only when every elapsed value is known; unknown is never zero-filled. Active/unresolved attempts remain pending. Session log duration is never substituted. Historical jobs each had one attempt."
+}

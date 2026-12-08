@@ -1,0 +1,133 @@
+{
+  "stack": "current",
+  "model": "released_3m",
+  "python": "3.12.12",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "tokenizers": "0.22.2",
+  "gpu": "NVIDIA RTX A5000",
+  "plan_sha256": "3e3d551c92782625aeed632903213917745544a1fdffa5bac8446e51ce831137",
+  "model_weights": [
+    {
+      "bytes": 66708541,
+      "file": "pytorch_model.bin",
+      "sha256": "0e4f93a86407a3f685520e48481a236c7b5e3a4f8e4fc8d1e58f3a748d97a37c"
+    }
+  ],
+  "settings_run": [
+    "scurrent_b5_fp32_bosoff_nr0_ascii_top10k",
+    "scurrent_b5_fp32_bosoff_nr0_pdf_top10k",
+    "scurrent_b5_fp32_bosoff_nr0_ascii_es1",
+    "scurrent_b5_fp32_bosoff_nr0_pdf_es1",
+    "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1",
+    "scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1",
+    "scurrent_b5_fp32_bosoff_nr0_ascii",
+    "scurrent_b5_fp32_bosoff_nr0_pdf"
+  ],
+  "settings_skipped": [],
+  "generate_kwargs": {
+    "scurrent_b5_fp32_bosoff_nr0_ascii_top10k": {
+      "do_sample": false,
+      "num_beams": 5,
+      "num_return_sequences": 1,
+      "max_new_tokens": 64,
+      "eos_token_id": 50256,
+      "pad_token_id": 50256,
+      "length_penalty": 1.0,
+      "early_stopping": false,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_top10k": {
+      "do_sample": false,
+      "num_beams": 5,
+      "num_return_sequences": 1,
+      "max_new_tokens": 64,
+      "eos_token_id": 50256,
+      "pad_token_id": 50256,
+      "length_penalty": 1.0,
+      "early_stopping": false,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii_es1": {
+      "do_sample": false,
+      "num_beams": 5,
+      "num_return_sequences": 1,
+      "max_new_tokens": 64,
+      "eos_token_id": 50256,
+      "pad_token_id": 50256,
+      "length_penalty": 1.0,
+      "early_stopping": true,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_es1": {
+      "do_sample": false,
+      "num_beams": 5,
+      "num_return_sequences": 1,
+      "max_new_tokens": 64,
+      "eos_token_id": 50256,
+      "pad_token_id": 50256,
+      "length_penalty": 1.0,
+      "early_stopping": true,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1": {
+      "do_sample": false,
+      "num_beams": 5,
+      "num_return_sequences": 1,
+      "max_new_tokens": 64,
+      "eos_token_id": 50256,
+      "pad_token_id": 50256,
+      "length_penalty": 1.0,
+      "early_stopping": true,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1": {
+      "do_sample": false,
+      "num_beams": 5,
+      "num_return_sequences": 1,
+      "max_new_tokens": 64,
+      "eos_token_id": 50256,
+      "pad_token_id": 50256,
+      "length_penalty": 1.0,
+      "early_stopping": true,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii": {
+      "do_sample": false,
+      "num_beams": 5,
+      "num_return_sequences": 1,
+      "max_new_tokens": 64,
+      "eos_token_id": 50256,
+      "pad_token_id": 50256,
+      "length_penalty": 1.0,
+      "early_stopping": false,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf": {
+      "do_sample": false,
+      "num_beams": 5,
+      "num_return_sequences": 1,
+      "max_new_tokens": 64,
+      "eos_token_id": 50256,
+      "pad_token_id": 50256,
+      "length_penalty": 1.0,
+      "early_stopping": false,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0
+    }
+  },
+  "tensor_kwargs": "input_ids=[plan prefix]; attention_mask=ones_like(input_ids)",
+  "vocab_mask_semantics": "renormalized top-10K (log_softmax over allowed IDs)",
+  "vocabulary": {
+    "sha256": "36cf8c44019320816c86f24745a07043a8b33075324434ead20cd69d990e98eb",
+    "count": 10001
+  },
+  "wall_seconds": 78.89105816185474
+}

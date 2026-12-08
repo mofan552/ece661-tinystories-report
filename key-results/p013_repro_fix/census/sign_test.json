@@ -1,0 +1,27 @@
+{
+  "bos": false,
+  "delta": {
+    "f10_02": 1,
+    "f10_05": 1,
+    "f11_01": 0,
+    "f11_02": 3,
+    "f11_03": 2,
+    "f11_05": 0,
+    "f11_06": 1,
+    "f9_02": 2,
+    "f9_05": 1,
+    "f9_06": 1,
+    "f9_07": 0,
+    "f9_09": 0
+  },
+  "group": "opening_quote",
+  "negative": 0,
+  "non_tied": 8,
+  "positive": 8,
+  "reading": "consistent",
+  "rule": "boundary",
+  "ties": 4,
+  "two_sided_p": 0.0078125,
+  "unit": "prompt",
+  "vocab_mask": "full"
+}

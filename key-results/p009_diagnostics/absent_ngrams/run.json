@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/cluster/storage/userid/ece661_tinystories/code/b15d69e5c91ae64e26be84732eb1db8134476742/code/main/tinystories/eval/absent_ngrams.py",
+    "--run-id",
+    "eval-20261110-absent-ngrams",
+    "--models-file",
+    "/cluster/storage/userid/ece661_tinystories/code/b15d69e5c91ae64e26be84732eb1db8134476742/code/main/jobs/matrix_eval_absent_ngrams.txt",
+    "--apply"
+  ],
+  "commit_sha": "b15d69e5c91ae64e26be84732eb1db8134476742",
+  "fingerprint": "5ac31edf2d7d05fffe409c2bb94161fc58157c39775a2f038e17f2686b59d10c",
+  "remote_dir": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261110-absent-ngrams",
+  "seed": 661,
+  "status": "done"
+}

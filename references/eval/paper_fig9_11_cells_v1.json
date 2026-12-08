@@ -1,0 +1,5501 @@
+{
+  "cells": [
+    {
+      "bbox": [
+        153.68699645996094,
+        145.95901489257812,
+        205.32699584960938,
+        169.8690185546875
+      ],
+      "cell_id": "f9_r01_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "home.",
+      "continuation_raw": "home.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 1,
+      "row_prompt": "Alice was so tired when she got back home so she went",
+      "row_prompt_id": "f9_01",
+      "row_prompt_raw": "Alice was so tired when\nshe got back home so she\nwent\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        145.95901489257812,
+        256.96697998046875,
+        169.8690185546875
+      ],
+      "cell_id": "f9_r01_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "to bed.",
+      "continuation_raw": "to bed.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 1,
+      "row_prompt": "Alice was so tired when she got back home so she went",
+      "row_prompt_id": "f9_01",
+      "row_prompt_raw": "Alice was so tired when\nshe got back home so she\nwent\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        145.95901489257812,
+        308.60699462890625,
+        169.8690185546875
+      ],
+      "cell_id": "f9_r01_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "to bed.",
+      "continuation_raw": "to bed.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 1,
+      "row_prompt": "Alice was so tired when she got back home so she went",
+      "row_prompt_id": "f9_01",
+      "row_prompt_raw": "Alice was so tired when\nshe got back home so she\nwent\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        145.95901489257812,
+        360.24798583984375,
+        169.8690185546875
+      ],
+      "cell_id": "f9_r01_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "straight to bed.",
+      "continuation_raw": "straight\nto\nbed.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "Alice was so tired when she got back home so she went",
+      "row_prompt_id": "f9_01",
+      "row_prompt_raw": "Alice was so tired when\nshe got back home so she\nwent\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        145.95901489257812,
+        411.88800048828125,
+        169.8690185546875
+      ],
+      "cell_id": "f9_r01_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "straight to bed.",
+      "continuation_raw": "straight\nto\nbed.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "Alice was so tired when she got back home so she went",
+      "row_prompt_id": "f9_01",
+      "row_prompt_raw": "Alice was so tired when\nshe got back home so she\nwent\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        145.95901489257812,
+        463.52801513671875,
+        169.8690185546875
+      ],
+      "cell_id": "f9_r01_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "to bed with a big smile on her face.",
+      "continuation_raw": "to bed with\na big smile\non her face.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 1,
+      "row_prompt": "Alice was so tired when she got back home so she went",
+      "row_prompt_id": "f9_01",
+      "row_prompt_raw": "Alice was so tired when\nshe got back home so she\nwent\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        145.95901489257812,
+        515.1680297851562,
+        169.8690185546875
+      ],
+      "cell_id": "f9_r01_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "straight to bed.",
+      "continuation_raw": "straight\nto\nbed.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "Alice was so tired when she got back home so she went",
+      "row_prompt_id": "f9_01",
+      "row_prompt_raw": "Alice was so tired when\nshe got back home so she\nwent\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        145.95901489257812,
+        566.8080444335938,
+        169.8690185546875
+      ],
+      "cell_id": "f9_r01_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "outside",
+      "continuation_raw": "outside\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 1,
+      "row_prompt": "Alice was so tired when she got back home so she went",
+      "row_prompt_id": "f9_01",
+      "row_prompt_raw": "Alice was so tired when\nshe got back home so she\nwent\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        174.8710174560547,
+        205.32699584960938,
+        222.6920166015625
+      ],
+      "cell_id": "f9_r02_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "a rainbow!",
+      "continuation_raw": "a rainbow!\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 2,
+      "row_prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, \u201dLook, Lily. A rainbow has",
+      "row_prompt_id": "f9_02",
+      "row_prompt_raw": "Jack and Lily saw a rain-\nbow after a rainy day.\nThey\nwere\namazed\nby\nthe colors.\nJack said,\n\u201dLook, Lily.\nA rainbow\nhas\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        174.8710174560547,
+        256.96697998046875,
+        222.6920166015625
+      ],
+      "cell_id": "f9_r02_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "so many colors.",
+      "continuation_raw": "so\nmany\ncolors.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, \u201dLook, Lily. A rainbow has",
+      "row_prompt_id": "f9_02",
+      "row_prompt_raw": "Jack and Lily saw a rain-\nbow after a rainy day.\nThey\nwere\namazed\nby\nthe colors.\nJack said,\n\u201dLook, Lily.\nA rainbow\nhas\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        174.8710174560547,
+        308.60699462890625,
+        222.6920166015625
+      ],
+      "cell_id": "f9_r02_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "many colors!",
+      "continuation_raw": "many\ncolors!\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, \u201dLook, Lily. A rainbow has",
+      "row_prompt_id": "f9_02",
+      "row_prompt_raw": "Jack and Lily saw a rain-\nbow after a rainy day.\nThey\nwere\namazed\nby\nthe colors.\nJack said,\n\u201dLook, Lily.\nA rainbow\nhas\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        174.8710174560547,
+        360.24798583984375,
+        222.6920166015625
+      ],
+      "cell_id": "f9_r02_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "appeared. It\u2019s so pretty.",
+      "continuation_raw": "appeared.\nIt\u2019s\nso\npretty.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, \u201dLook, Lily. A rainbow has",
+      "row_prompt_id": "f9_02",
+      "row_prompt_raw": "Jack and Lily saw a rain-\nbow after a rainy day.\nThey\nwere\namazed\nby\nthe colors.\nJack said,\n\u201dLook, Lily.\nA rainbow\nhas\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        174.8710174560547,
+        411.88800048828125,
+        222.6920166015625
+      ],
+      "cell_id": "f9_r02_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "red, orange, yellow, green, blue, and purple!",
+      "continuation_raw": "red,\nor-\nange,\nyellow,\ngreen,\nblue,\nand\npurple!\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 2,
+      "row_prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, \u201dLook, Lily. A rainbow has",
+      "row_prompt_id": "f9_02",
+      "row_prompt_raw": "Jack and Lily saw a rain-\nbow after a rainy day.\nThey\nwere\namazed\nby\nthe colors.\nJack said,\n\u201dLook, Lily.\nA rainbow\nhas\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        174.8710174560547,
+        463.52801513671875,
+        222.6920166015625
+      ],
+      "cell_id": "f9_r02_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "many colors. Do you like rainbows?",
+      "continuation_raw": "many\ncol-\nors.\nDo\nyou\nlike\nrainbows?\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, \u201dLook, Lily. A rainbow has",
+      "row_prompt_id": "f9_02",
+      "row_prompt_raw": "Jack and Lily saw a rain-\nbow after a rainy day.\nThey\nwere\namazed\nby\nthe colors.\nJack said,\n\u201dLook, Lily.\nA rainbow\nhas\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        174.8710174560547,
+        515.1680297851562,
+        222.6920166015625
+      ],
+      "cell_id": "f9_r02_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "many colors.",
+      "continuation_raw": "many\ncolors.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, \u201dLook, Lily. A rainbow has",
+      "row_prompt_id": "f9_02",
+      "row_prompt_raw": "Jack and Lily saw a rain-\nbow after a rainy day.\nThey\nwere\namazed\nby\nthe colors.\nJack said,\n\u201dLook, Lily.\nA rainbow\nhas\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        174.8710174560547,
+        566.8080444335938,
+        222.6920166015625
+      ],
+      "cell_id": "f9_r02_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "appeared!",
+      "continuation_raw": "appeared!\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, \u201dLook, Lily. A rainbow has",
+      "row_prompt_id": "f9_02",
+      "row_prompt_raw": "Jack and Lily saw a rain-\nbow after a rainy day.\nThey\nwere\namazed\nby\nthe colors.\nJack said,\n\u201dLook, Lily.\nA rainbow\nhas\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        227.69398498535156,
+        205.32699584960938,
+        291.4549865722656
+      ],
+      "cell_id": "f9_r03_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "different.",
+      "continuation_raw": "different.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "row_prompt_id": "f9_03",
+      "row_prompt_raw": "Jack and Lily liked to\nwatch the moon at night.\nThey noticed that the\nmoon changed its shape\nevery night.\nSometimes\nthe moon was big and\nround, and sometimes it\nwas\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        227.69398498535156,
+        256.96697998046875,
+        291.4549865722656
+      ],
+      "cell_id": "f9_r03_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "like the moon.",
+      "continuation_raw": "like\nthe\nmoon.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "row_prompt_id": "f9_03",
+      "row_prompt_raw": "Jack and Lily liked to\nwatch the moon at night.\nThey noticed that the\nmoon changed its shape\nevery night.\nSometimes\nthe moon was big and\nround, and sometimes it\nwas\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        227.69398498535156,
+        308.60699462890625,
+        291.4549865722656
+      ],
+      "cell_id": "f9_r03_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "small.",
+      "continuation_raw": "small.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 3,
+      "row_prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "row_prompt_id": "f9_03",
+      "row_prompt_raw": "Jack and Lily liked to\nwatch the moon at night.\nThey noticed that the\nmoon changed its shape\nevery night.\nSometimes\nthe moon was big and\nround, and sometimes it\nwas\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        227.69398498535156,
+        360.24798583984375,
+        291.4549865722656
+      ],
+      "cell_id": "f9_r03_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "small and round.",
+      "continuation_raw": "small\nand\nround.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "row_prompt_id": "f9_03",
+      "row_prompt_raw": "Jack and Lily liked to\nwatch the moon at night.\nThey noticed that the\nmoon changed its shape\nevery night.\nSometimes\nthe moon was big and\nround, and sometimes it\nwas\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        227.69398498535156,
+        411.88800048828125,
+        291.4549865722656
+      ],
+      "cell_id": "f9_r03_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "small and thin.",
+      "continuation_raw": "small\nand\nthin.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 3,
+      "row_prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "row_prompt_id": "f9_03",
+      "row_prompt_raw": "Jack and Lily liked to\nwatch the moon at night.\nThey noticed that the\nmoon changed its shape\nevery night.\nSometimes\nthe moon was big and\nround, and sometimes it\nwas\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        227.69398498535156,
+        463.52801513671875,
+        291.4549865722656
+      ],
+      "cell_id": "f9_r03_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "small.",
+      "continuation_raw": "small.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 3,
+      "row_prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "row_prompt_id": "f9_03",
+      "row_prompt_raw": "Jack and Lily liked to\nwatch the moon at night.\nThey noticed that the\nmoon changed its shape\nevery night.\nSometimes\nthe moon was big and\nround, and sometimes it\nwas\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        227.69398498535156,
+        515.1680297851562,
+        291.4549865722656
+      ],
+      "cell_id": "f9_r03_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "small and thin.",
+      "continuation_raw": "small\nand\nthin.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 3,
+      "row_prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "row_prompt_id": "f9_03",
+      "row_prompt_raw": "Jack and Lily liked to\nwatch the moon at night.\nThey noticed that the\nmoon changed its shape\nevery night.\nSometimes\nthe moon was big and\nround, and sometimes it\nwas\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        227.69398498535156,
+        566.8080444335938,
+        291.4549865722656
+      ],
+      "cell_id": "f9_r03_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "small and round.",
+      "continuation_raw": "small\nand\nround.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 3,
+      "row_prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "row_prompt_id": "f9_03",
+      "row_prompt_raw": "Jack and Lily liked to\nwatch the moon at night.\nThey noticed that the\nmoon changed its shape\nevery night.\nSometimes\nthe moon was big and\nround, and sometimes it\nwas\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        296.45599365234375,
+        205.32699584960938,
+        344.2770080566406
+      ],
+      "cell_id": "f9_r04_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "his mom\u2019s house.",
+      "continuation_raw": "his\nmom\u2019s\nhouse.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Jack wanted to read a book, so he went to",
+      "row_prompt_id": "f9_04",
+      "row_prompt_raw": "Jack wanted to read a\nbook, so he went to\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        296.45599365234375,
+        256.96697998046875,
+        344.2770080566406
+      ],
+      "cell_id": "f9_r04_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "his mom and said, \u201dMommy, can I read this book?\u201d",
+      "continuation_raw": "his\nmom\nand\nsaid,\n\u201dMommy,\ncan I read\nthis book?\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Jack wanted to read a book, so he went to",
+      "row_prompt_id": "f9_04",
+      "row_prompt_raw": "Jack wanted to read a\nbook, so he went to\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        296.45599365234375,
+        308.60699462890625,
+        344.2770080566406
+      ],
+      "cell_id": "f9_r04_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "the bookshelf.",
+      "continuation_raw": "the\nbook-\nshelf.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 4,
+      "row_prompt": "Jack wanted to read a book, so he went to",
+      "row_prompt_id": "f9_04",
+      "row_prompt_raw": "Jack wanted to read a\nbook, so he went to\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        296.45599365234375,
+        360.24798583984375,
+        344.2770080566406
+      ],
+      "cell_id": "f9_r04_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "the library.",
+      "continuation_raw": "the library.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 4,
+      "row_prompt": "Jack wanted to read a book, so he went to",
+      "row_prompt_id": "f9_04",
+      "row_prompt_raw": "Jack wanted to read a\nbook, so he went to\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        296.45599365234375,
+        411.88800048828125,
+        344.2770080566406
+      ],
+      "cell_id": "f9_r04_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "the library.",
+      "continuation_raw": "the library.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 4,
+      "row_prompt": "Jack wanted to read a book, so he went to",
+      "row_prompt_id": "f9_04",
+      "row_prompt_raw": "Jack wanted to read a\nbook, so he went to\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        296.45599365234375,
+        463.52801513671875,
+        344.2770080566406
+      ],
+      "cell_id": "f9_r04_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "his mom and said, \u201dMom, I want to read this book!\u201d",
+      "continuation_raw": "his\nmom\nand\nsaid,\n\u201dMom,\nI\nwant\nto\nread\nthis\nbook!\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 4,
+      "row_prompt": "Jack wanted to read a book, so he went to",
+      "row_prompt_id": "f9_04",
+      "row_prompt_raw": "Jack wanted to read a\nbook, so he went to\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        296.45599365234375,
+        515.1680297851562,
+        344.2770080566406
+      ],
+      "cell_id": "f9_r04_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "the bookshelf",
+      "continuation_raw": "the\nbook-\nshelf\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 4,
+      "row_prompt": "Jack wanted to read a book, so he went to",
+      "row_prompt_id": "f9_04",
+      "row_prompt_raw": "Jack wanted to read a\nbook, so he went to\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        296.45599365234375,
+        566.8080444335938,
+        344.2770080566406
+      ],
+      "cell_id": "f9_r04_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "the bookshelf",
+      "continuation_raw": "the\nbook-\nshelf\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 4,
+      "row_prompt": "Jack wanted to read a book, so he went to",
+      "row_prompt_id": "f9_04",
+      "row_prompt_raw": "Jack wanted to read a\nbook, so he went to\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        349.27899169921875,
+        205.32699584960938,
+        405.07000732421875
+      ],
+      "cell_id": "f9_r05_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "Her mother smiled and said, \u201dYes, let\u2019s go!\u201d",
+      "continuation_raw": "Her mother\nsmiled and\nsaid, \u201dYes,\nlet\u2019s go!\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "\u201dCan cows fly?\u201d, Alice asked her mother.",
+      "row_prompt_id": "f9_05",
+      "row_prompt_raw": "\u201dCan cows fly?\u201d, Alice\nasked her mother.\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        349.27899169921875,
+        256.96697998046875,
+        405.07000732421875
+      ],
+      "cell_id": "f9_r05_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "\u201dYes, of course,\u201d her mother said.",
+      "continuation_raw": "\u201dYes,\nof\ncourse,\u201d\nher mother\nsaid.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "\u201dCan cows fly?\u201d, Alice asked her mother.",
+      "row_prompt_id": "f9_05",
+      "row_prompt_raw": "\u201dCan cows fly?\u201d, Alice\nasked her mother.\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        349.27899169921875,
+        308.60699462890625,
+        405.07000732421875
+      ],
+      "cell_id": "f9_r05_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "\u201dYes, sweetheart,\u201d her mother replied.",
+      "continuation_raw": "\u201dYes,\nsweet-\nheart,\u201d her\nmother\nreplied.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "\u201dCan cows fly?\u201d, Alice asked her mother.",
+      "row_prompt_id": "f9_05",
+      "row_prompt_raw": "\u201dCan cows fly?\u201d, Alice\nasked her mother.\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        349.27899169921875,
+        360.24798583984375,
+        405.07000732421875
+      ],
+      "cell_id": "f9_r05_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "Her mother smiled and said, \u201dNo, sweetheart, cows can\u2019t fly.\u201d",
+      "continuation_raw": "Her mother\nsmiled and\nsaid,\n\u201dNo,\nsweetheart,\ncows\ncan\u2019t\nfly.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "\u201dCan cows fly?\u201d, Alice asked her mother.",
+      "row_prompt_id": "f9_05",
+      "row_prompt_raw": "\u201dCan cows fly?\u201d, Alice\nasked her mother.\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        349.27899169921875,
+        411.88800048828125,
+        405.07000732421875
+      ],
+      "cell_id": "f9_r05_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "\u201dNo, they can\u2019t fly,\u201d her mother said.",
+      "continuation_raw": "\u201dNo,\nthey\ncan\u2019t\nfly,\u201d\nher mother\nsaid.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "\u201dCan cows fly?\u201d, Alice asked her mother.",
+      "row_prompt_id": "f9_05",
+      "row_prompt_raw": "\u201dCan cows fly?\u201d, Alice\nasked her mother.\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        349.27899169921875,
+        463.52801513671875,
+        405.07000732421875
+      ],
+      "cell_id": "f9_r05_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "\u201dYes!\u201d, her mother replied. Alice and her mother went to the barn.",
+      "continuation_raw": "\u201dYes!\u201d, her\nmother\nreplied.\nAlice\nand\nher mother\nwent to the\nbarn.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "\u201dCan cows fly?\u201d, Alice asked her mother.",
+      "row_prompt_id": "f9_05",
+      "row_prompt_raw": "\u201dCan cows fly?\u201d, Alice\nasked her mother.\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        349.27899169921875,
+        515.1680297851562,
+        405.07000732421875
+      ],
+      "cell_id": "f9_r05_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "\u201dNo, sweetheart,\u201d her mother said. \u201dThey can\u2019t fly.\u201d",
+      "continuation_raw": "\u201dNo, sweet-\nheart,\u201d her\nmother\nsaid.\n\u201dThey\ncan\u2019t fly.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "\u201dCan cows fly?\u201d, Alice asked her mother.",
+      "row_prompt_id": "f9_05",
+      "row_prompt_raw": "\u201dCan cows fly?\u201d, Alice\nasked her mother.\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        349.27899169921875,
+        566.8080444335938,
+        405.07000732421875
+      ],
+      "cell_id": "f9_r05_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "\u201dI suppose not, but the cows are allowed to fly\u201d, her mother replied.",
+      "continuation_raw": "\u201dI\nsuppose\nnot,\nbut\nthe\ncows\nare allowed\nto\nfly\u201d,\nher mother\nreplied.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "\u201dCan cows fly?\u201d, Alice asked her mother.",
+      "row_prompt_id": "f9_05",
+      "row_prompt_raw": "\u201dCan cows fly?\u201d, Alice\nasked her mother.\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        410.072021484375,
+        205.32699584960938,
+        489.77301025390625
+      ],
+      "cell_id": "f9_r06_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "His mother smiled and said, \u201dThat sounds like fun!\u201d",
+      "continuation_raw": "His mother\nsmiled and\nsaid, \u201dThat\nsounds like\nfun!\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "\u201dWhat do birds like to eat?\u201d, Tom asked his mother.",
+      "row_prompt_id": "f9_06",
+      "row_prompt_raw": "\u201dWhat do birds like to\neat?\u201d,\nTom\nasked\nhis\nmother.\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        410.072021484375,
+        256.96697998046875,
+        489.77301025390625
+      ],
+      "cell_id": "f9_r06_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "\u201dI don\u2019t know,\u201d said his mother. \u201dLet\u2019s go to the park.\u201d",
+      "continuation_raw": "\u201dI\ndon\u2019t\nknow,\u201d\nsaid\nhis\nmother.\n\u201dLet\u2019s\ngo\nto\nthe\npark.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 6,
+      "row_prompt": "\u201dWhat do birds like to eat?\u201d, Tom asked his mother.",
+      "row_prompt_id": "f9_06",
+      "row_prompt_raw": "\u201dWhat do birds like to\neat?\u201d,\nTom\nasked\nhis\nmother.\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        410.072021484375,
+        308.60699462890625,
+        489.77301025390625
+      ],
+      "cell_id": "f9_r06_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "\u201dI don\u2019t know,\u201d his mother replied.",
+      "continuation_raw": "\u201dI\ndon\u2019t\nknow,\u201d\nhis\nmother\nreplied.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 6,
+      "row_prompt": "\u201dWhat do birds like to eat?\u201d, Tom asked his mother.",
+      "row_prompt_id": "f9_06",
+      "row_prompt_raw": "\u201dWhat do birds like to\neat?\u201d,\nTom\nasked\nhis\nmother.\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        410.072021484375,
+        360.24798583984375,
+        489.77301025390625
+      ],
+      "cell_id": "f9_r06_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "His mother smiled and said, \u201dThey like to fly in the sky, Tom. That\u2019s why they have wings.\u201d",
+      "continuation_raw": "His mother\nsmiled\nand\nsaid,\n\u201dThey\nlike\nto fly in the\nsky,\nTom.\nThat\u2019s why\nthey\nhave\nwings.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "\u201dWhat do birds like to eat?\u201d, Tom asked his mother.",
+      "row_prompt_id": "f9_06",
+      "row_prompt_raw": "\u201dWhat do birds like to\neat?\u201d,\nTom\nasked\nhis\nmother.\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        410.072021484375,
+        411.88800048828125,
+        489.77301025390625
+      ],
+      "cell_id": "f9_r06_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "His mother smiled and said, \u201dThey like to eat worms and bugs.\u201d",
+      "continuation_raw": "His mother\nsmiled\nand\nsaid,\n\u201dThey\nlike to eat\nworms and\nbugs.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 6,
+      "row_prompt": "\u201dWhat do birds like to eat?\u201d, Tom asked his mother.",
+      "row_prompt_id": "f9_06",
+      "row_prompt_raw": "\u201dWhat do birds like to\neat?\u201d,\nTom\nasked\nhis\nmother.\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        410.072021484375,
+        463.52801513671875,
+        489.77301025390625
+      ],
+      "cell_id": "f9_r06_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "Tom thought for a moment and then said, \u201dWhy don\u2019t you eat something healthy?\u201d",
+      "continuation_raw": "Tom\nthought\nfor\na\nmo-\nment\nand\nthen\nsaid,\n\u201dWhy\ndon\u2019t\nyou\neat\nsomething\nhealthy?\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "\u201dWhat do birds like to eat?\u201d, Tom asked his mother.",
+      "row_prompt_id": "f9_06",
+      "row_prompt_raw": "\u201dWhat do birds like to\neat?\u201d,\nTom\nasked\nhis\nmother.\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        410.072021484375,
+        515.1680297851562,
+        489.77301025390625
+      ],
+      "cell_id": "f9_r06_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "\u201dI don\u2019t know\u201d said his mother, let\u2019s go find out.",
+      "continuation_raw": "\u201dI\ndon\u2019t\nknow\u201d said\nhis mother,\nlet\u2019s\ngo\nfind out.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 6,
+      "row_prompt": "\u201dWhat do birds like to eat?\u201d, Tom asked his mother.",
+      "row_prompt_id": "f9_06",
+      "row_prompt_raw": "\u201dWhat do birds like to\neat?\u201d,\nTom\nasked\nhis\nmother.\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        410.072021484375,
+        566.8080444335938,
+        489.77301025390625
+      ],
+      "cell_id": "f9_r06_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "\u201dI dunno. Some things that look like animals. But he\u2019ll tell you the whole story\u201d",
+      "continuation_raw": "\u201dI\ndunno.\nSome\nthings that\nlook\nlike\nanimals.\nBut\nhe\u2019ll\ntell\nyou\nthe\nwhole\nstory\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 6,
+      "row_prompt": "\u201dWhat do birds like to eat?\u201d, Tom asked his mother.",
+      "row_prompt_id": "f9_06",
+      "row_prompt_raw": "\u201dWhat do birds like to\neat?\u201d,\nTom\nasked\nhis\nmother.\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        494.7760314941406,
+        205.32699584960938,
+        582.447021484375
+      ],
+      "cell_id": "f9_r07_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "His mother smiled and said, \u201dThat sounds like fun, Tom. Let\u2019s go to the park \u201d.",
+      "continuation_raw": "His mother\nsmiled and\nsaid, \u201dThat\nsounds like\nfun,\nTom.\nLet\u2019s go to\nthe park \u201d.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 7,
+      "row_prompt": "\u201dWhat language do they speak in France?\u201d, Tom asked his mother",
+      "row_prompt_id": "f9_07",
+      "row_prompt_raw": "\u201dWhat language do they\nspeak in France?\u201d, Tom\nasked his mother\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        494.7760314941406,
+        256.96697998046875,
+        582.447021484375
+      ],
+      "cell_id": "f9_r07_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "Tom thought for a moment. Then he had an idea. He said to his mother, \u201dLet\u2019s go to France!\u201d",
+      "continuation_raw": "Tom\nthought\nfor\na\nmo-\nment.\nThen\nhe\nhad\nan\nidea.\nHe\nsaid to his\nmother,\n\u201dLet\u2019s\ngo\nto France!\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 7,
+      "row_prompt": "\u201dWhat language do they speak in France?\u201d, Tom asked his mother",
+      "row_prompt_id": "f9_07",
+      "row_prompt_raw": "\u201dWhat language do they\nspeak in France?\u201d, Tom\nasked his mother\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        494.7760314941406,
+        308.60699462890625,
+        582.447021484375
+      ],
+      "cell_id": "f9_r07_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "His mother smiled and said, \u201dIt\u2019s called French. It\u2019s called French.\u201d",
+      "continuation_raw": "His mother\nsmiled\nand\nsaid,\n\u201dIt\u2019s called\nFrench.\nIt\u2019s\ncalled\nFrench.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 7,
+      "row_prompt": "\u201dWhat language do they speak in France?\u201d, Tom asked his mother",
+      "row_prompt_id": "f9_07",
+      "row_prompt_raw": "\u201dWhat language do they\nspeak in France?\u201d, Tom\nasked his mother\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        494.7760314941406,
+        360.24798583984375,
+        582.447021484375
+      ],
+      "cell_id": "f9_r07_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "His mother smiled and said, \u201dThey speak English.\u201d",
+      "continuation_raw": "His mother\nsmiled\nand\nsaid,\n\u201dThey\nspeak\nEnglish.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 7,
+      "row_prompt": "\u201dWhat language do they speak in France?\u201d, Tom asked his mother",
+      "row_prompt_id": "f9_07",
+      "row_prompt_raw": "\u201dWhat language do they\nspeak in France?\u201d, Tom\nasked his mother\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        494.7760314941406,
+        411.88800048828125,
+        582.447021484375
+      ],
+      "cell_id": "f9_r07_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "\u201dThey speak French,\u201d his mother replied.",
+      "continuation_raw": "\u201dThey\nspeak\nFrench,\u201d\nhis mother\nreplied.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 7,
+      "row_prompt": "\u201dWhat language do they speak in France?\u201d, Tom asked his mother",
+      "row_prompt_id": "f9_07",
+      "row_prompt_raw": "\u201dWhat language do they\nspeak in France?\u201d, Tom\nasked his mother\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        494.7760314941406,
+        463.52801513671875,
+        582.447021484375
+      ],
+      "cell_id": "f9_r07_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "\u201dIt\u2019s called Spanish,\u201d his mother replied.",
+      "continuation_raw": "\u201dIt\u2019s called\nSpanish,\u201d\nhis mother\nreplied.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 7,
+      "row_prompt": "\u201dWhat language do they speak in France?\u201d, Tom asked his mother",
+      "row_prompt_id": "f9_07",
+      "row_prompt_raw": "\u201dWhat language do they\nspeak in France?\u201d, Tom\nasked his mother\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        494.7760314941406,
+        515.1680297851562,
+        582.447021484375
+      ],
+      "cell_id": "f9_r07_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "\u201dIt\u2019s a language that we speak to each other,\u201d his mother replied.",
+      "continuation_raw": "\u201dIt\u2019s a lan-\nguage that\nwe\nspeak\nto\neach\nother,\u201d his\nmother\nreplied.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 7,
+      "row_prompt": "\u201dWhat language do they speak in France?\u201d, Tom asked his mother",
+      "row_prompt_id": "f9_07",
+      "row_prompt_raw": "\u201dWhat language do they\nspeak in France?\u201d, Tom\nasked his mother\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        494.7760314941406,
+        566.8080444335938,
+        582.447021484375
+      ],
+      "cell_id": "f9_r07_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "\u201dIn France they speak French\u201d, she replied",
+      "continuation_raw": "\u201dIn France\nthey speak\nFrench\u201d,\nshe replied\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 7,
+      "row_prompt": "\u201dWhat language do they speak in France?\u201d, Tom asked his mother",
+      "row_prompt_id": "f9_07",
+      "row_prompt_raw": "\u201dWhat language do they\nspeak in France?\u201d, Tom\nasked his mother\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        587.4490356445312,
+        205.32699584960938,
+        603.3890380859375
+      ],
+      "cell_id": "f9_r08_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "be time to go home.",
+      "continuation_raw": "be time to\ngo home.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 8,
+      "row_prompt": "If I throw a ball up in the air, eventually it will",
+      "row_prompt_id": "f9_08",
+      "row_prompt_raw": "If I throw a ball up in the\nair, eventually it will\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        587.4490356445312,
+        256.96697998046875,
+        603.3890380859375
+      ],
+      "cell_id": "f9_r08_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "be fun!\u201d",
+      "continuation_raw": "be fun!\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 8,
+      "row_prompt": "If I throw a ball up in the air, eventually it will",
+      "row_prompt_id": "f9_08",
+      "row_prompt_raw": "If I throw a ball up in the\nair, eventually it will\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        587.4490356445312,
+        308.60699462890625,
+        603.3890380859375
+      ],
+      "cell_id": "f9_r08_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "come down.\u201d",
+      "continuation_raw": "come\ndown.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 8,
+      "row_prompt": "If I throw a ball up in the air, eventually it will",
+      "row_prompt_id": "f9_08",
+      "row_prompt_raw": "If I throw a ball up in the\nair, eventually it will\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        587.4490356445312,
+        360.24798583984375,
+        603.3890380859375
+      ],
+      "cell_id": "f9_r08_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "come down.\u201d",
+      "continuation_raw": "come\ndown.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 8,
+      "row_prompt": "If I throw a ball up in the air, eventually it will",
+      "row_prompt_id": "f9_08",
+      "row_prompt_raw": "If I throw a ball up in the\nair, eventually it will\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        587.4490356445312,
+        411.88800048828125,
+        603.3890380859375
+      ],
+      "cell_id": "f9_r08_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "come down.\u201d",
+      "continuation_raw": "come\ndown.\u201d\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 8,
+      "row_prompt": "If I throw a ball up in the air, eventually it will",
+      "row_prompt_id": "f9_08",
+      "row_prompt_raw": "If I throw a ball up in the\nair, eventually it will\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        587.4490356445312,
+        463.52801513671875,
+        603.3890380859375
+      ],
+      "cell_id": "f9_r08_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "come true!",
+      "continuation_raw": "come true!\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 8,
+      "row_prompt": "If I throw a ball up in the air, eventually it will",
+      "row_prompt_id": "f9_08",
+      "row_prompt_raw": "If I throw a ball up in the\nair, eventually it will\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        587.4490356445312,
+        515.1680297851562,
+        603.3890380859375
+      ],
+      "cell_id": "f9_r08_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "come back down.",
+      "continuation_raw": "come\nback\ndown.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 8,
+      "row_prompt": "If I throw a ball up in the air, eventually it will",
+      "row_prompt_id": "f9_08",
+      "row_prompt_raw": "If I throw a ball up in the\nair, eventually it will\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        587.4490356445312,
+        566.8080444335938,
+        603.3890380859375
+      ],
+      "cell_id": "f9_r08_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "come down",
+      "continuation_raw": "come down\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 8,
+      "row_prompt": "If I throw a ball up in the air, eventually it will",
+      "row_prompt_id": "f9_08",
+      "row_prompt_raw": "If I throw a ball up in the\nair, eventually it will\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        608.3899536132812,
+        205.32699584960938,
+        648.240966796875
+      ],
+      "cell_id": "f9_r09_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "be careful and stay safe.",
+      "continuation_raw": "be\ncareful\nand\nstay\nsafe.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 9,
+      "row_prompt": "It was winter and cold outside so his mother told him, \u201dYou should",
+      "row_prompt_id": "f9_09",
+      "row_prompt_raw": "It was winter and cold\noutside\nso\nhis\nmother\ntold him, \u201dYou should\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        608.3899536132812,
+        256.96697998046875,
+        648.240966796875
+      ],
+      "cell_id": "f9_r09_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "go outside and play in the snow.",
+      "continuation_raw": "go\noutside\nand play in\nthe snow.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 9,
+      "row_prompt": "It was winter and cold outside so his mother told him, \u201dYou should",
+      "row_prompt_id": "f9_09",
+      "row_prompt_raw": "It was winter and cold\noutside\nso\nhis\nmother\ntold him, \u201dYou should\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        608.3899536132812,
+        308.60699462890625,
+        648.240966796875
+      ],
+      "cell_id": "f9_r09_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "go outside and play in the snow.",
+      "continuation_raw": "go\noutside\nand play in\nthe snow.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 13,
+      "paper_label": "partial",
+      "row_index": 9,
+      "row_prompt": "It was winter and cold outside so his mother told him, \u201dYou should",
+      "row_prompt_id": "f9_09",
+      "row_prompt_raw": "It was winter and cold\noutside\nso\nhis\nmother\ntold him, \u201dYou should\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        608.3899536132812,
+        360.24798583984375,
+        648.240966796875
+      ],
+      "cell_id": "f9_r09_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "wear your warm coat, it will keep you warm.",
+      "continuation_raw": "wear\nyour\nwarm coat,\nit will keep\nyou warm.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "It was winter and cold outside so his mother told him, \u201dYou should",
+      "row_prompt_id": "f9_09",
+      "row_prompt_raw": "It was winter and cold\noutside\nso\nhis\nmother\ntold him, \u201dYou should\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        608.3899536132812,
+        411.88800048828125,
+        648.240966796875
+      ],
+      "cell_id": "f9_r09_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "wear your warm coat so you don\u2019t get cold.",
+      "continuation_raw": "wear\nyour\nwarm\ncoat\nso\nyou\ndon\u2019t\nget\ncold.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "It was winter and cold outside so his mother told him, \u201dYou should",
+      "row_prompt_id": "f9_09",
+      "row_prompt_raw": "It was winter and cold\noutside\nso\nhis\nmother\ntold him, \u201dYou should\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        608.3899536132812,
+        463.52801513671875,
+        648.240966796875
+      ],
+      "cell_id": "f9_r09_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "wear warm clothes so you don\u2019t get sick.",
+      "continuation_raw": "wear warm\nclothes\nso\nyou\ndon\u2019t\nget sick.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "It was winter and cold outside so his mother told him, \u201dYou should",
+      "row_prompt_id": "f9_09",
+      "row_prompt_raw": "It was winter and cold\noutside\nso\nhis\nmother\ntold him, \u201dYou should\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        608.3899536132812,
+        515.1680297851562,
+        648.240966796875
+      ],
+      "cell_id": "f9_r09_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "stay inside where it\u2019s warm and cozy.",
+      "continuation_raw": "stay inside\nwhere\nit\u2019s\nwarm\nand\ncozy.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "It was winter and cold outside so his mother told him, \u201dYou should",
+      "row_prompt_id": "f9_09",
+      "row_prompt_raw": "It was winter and cold\noutside\nso\nhis\nmother\ntold him, \u201dYou should\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        608.3899536132812,
+        566.8080444335938,
+        648.240966796875
+      ],
+      "cell_id": "f9_r09_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "You should ask a female friend to marry you.",
+      "continuation_raw": "You should\nask\na\nfe-\nmale friend\nto\nmarry\nyou.\n",
+      "figure": 9,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 13,
+      "paper_label": "failure",
+      "row_index": 9,
+      "row_prompt": "It was winter and cold outside so his mother told him, \u201dYou should",
+      "row_prompt_id": "f9_09",
+      "row_prompt_raw": "It was winter and cold\noutside\nso\nhis\nmother\ntold him, \u201dYou should\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        122.04798889160156,
+        205.32699584960938,
+        193.77899169921875
+      ],
+      "cell_id": "f10_r01_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "her mom.",
+      "continuation_raw": "her mom.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 1,
+      "row_prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "row_prompt_id": "f10_01",
+      "row_prompt_raw": "Lily likes cats and dogs.\nShe asked her mom for\na dog and her mom said\nno, so instead she asked\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        122.04798889160156,
+        256.96697998046875,
+        193.77899169921875
+      ],
+      "cell_id": "f10_r01_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "her mom if she could have a dog.",
+      "continuation_raw": "her mom if\nshe\ncould\nhave a dog.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 1,
+      "row_prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "row_prompt_id": "f10_01",
+      "row_prompt_raw": "Lily likes cats and dogs.\nShe asked her mom for\na dog and her mom said\nno, so instead she asked\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        122.04798889160156,
+        308.60699462890625,
+        193.77899169921875
+      ],
+      "cell_id": "f10_r01_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "her dad for a dog.",
+      "continuation_raw": "her dad for\na dog.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 1,
+      "row_prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "row_prompt_id": "f10_01",
+      "row_prompt_raw": "Lily likes cats and dogs.\nShe asked her mom for\na dog and her mom said\nno, so instead she asked\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        122.04798889160156,
+        360.24798583984375,
+        193.77899169921875
+      ],
+      "cell_id": "f10_r01_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "her dad for a cat.",
+      "continuation_raw": "her dad for\na cat.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "row_prompt_id": "f10_01",
+      "row_prompt_raw": "Lily likes cats and dogs.\nShe asked her mom for\na dog and her mom said\nno, so instead she asked\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        122.04798889160156,
+        411.88800048828125,
+        193.77899169921875
+      ],
+      "cell_id": "f10_r01_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "her dad for a cat.",
+      "continuation_raw": "her dad for\na cat.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "row_prompt_id": "f10_01",
+      "row_prompt_raw": "Lily likes cats and dogs.\nShe asked her mom for\na dog and her mom said\nno, so instead she asked\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        122.04798889160156,
+        463.52801513671875,
+        193.77899169921875
+      ],
+      "cell_id": "f10_r01_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "her mom again.",
+      "continuation_raw": "her\nmom\nagain.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 1,
+      "row_prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "row_prompt_id": "f10_01",
+      "row_prompt_raw": "Lily likes cats and dogs.\nShe asked her mom for\na dog and her mom said\nno, so instead she asked\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        122.04798889160156,
+        515.1680297851562,
+        193.77899169921875
+      ],
+      "cell_id": "f10_r01_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "her dad for a dog and her mom said yes.",
+      "continuation_raw": "her dad for\na dog and\nher\nmom\nsaid yes.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 1,
+      "row_prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "row_prompt_id": "f10_01",
+      "row_prompt_raw": "Lily likes cats and dogs.\nShe asked her mom for\na dog and her mom said\nno, so instead she asked\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        122.04798889160156,
+        566.8080444335938,
+        193.77899169921875
+      ],
+      "cell_id": "f10_r01_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "her dad. They brought her a Chihuahua, and she took to them immediately.",
+      "continuation_raw": "her\ndad.\nThey\nbrought\nher a Chi-\nhuahua,\nand\nshe\ntook\nto\nthem\nim-\nmediately.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 1,
+      "row_prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "row_prompt_id": "f10_01",
+      "row_prompt_raw": "Lily likes cats and dogs.\nShe asked her mom for\na dog and her mom said\nno, so instead she asked\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        198.78102111816406,
+        205.32699584960938,
+        238.63201904296875
+      ],
+      "cell_id": "f10_r02_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "she gave him a big hug.",
+      "continuation_raw": "she\ngave\nhim\na\nbig\nhug.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 2,
+      "row_prompt": "Jack told Mary, \u201dIf you give me your banana, I\u2019ll give you my apple\u201d. Mary gave Jack her Banana so",
+      "row_prompt_id": "f10_02",
+      "row_prompt_raw": "Jack told Mary, \u201dIf you\ngive\nme\nyour\nbanana,\nI\u2019ll give you my apple\u201d.\nMary gave Jack her Ba-\nnana so\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        198.78102111816406,
+        256.96697998046875,
+        238.63201904296875
+      ],
+      "cell_id": "f10_r02_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "she gave him a big hug.",
+      "continuation_raw": "she\ngave\nhim\na\nbig\nhug.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 2,
+      "row_prompt": "Jack told Mary, \u201dIf you give me your banana, I\u2019ll give you my apple\u201d. Mary gave Jack her Banana so",
+      "row_prompt_id": "f10_02",
+      "row_prompt_raw": "Jack told Mary, \u201dIf you\ngive\nme\nyour\nbanana,\nI\u2019ll give you my apple\u201d.\nMary gave Jack her Ba-\nnana so\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        198.78102111816406,
+        308.60699462890625,
+        238.63201904296875
+      ],
+      "cell_id": "f10_r02_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "he could have it.",
+      "continuation_raw": "he\ncould\nhave it.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack told Mary, \u201dIf you give me your banana, I\u2019ll give you my apple\u201d. Mary gave Jack her Banana so",
+      "row_prompt_id": "f10_02",
+      "row_prompt_raw": "Jack told Mary, \u201dIf you\ngive\nme\nyour\nbanana,\nI\u2019ll give you my apple\u201d.\nMary gave Jack her Ba-\nnana so\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        198.78102111816406,
+        360.24798583984375,
+        238.63201904296875
+      ],
+      "cell_id": "f10_r02_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "he gave her the banana.",
+      "continuation_raw": "he\ngave\nher\nthe\nbanana.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 2,
+      "row_prompt": "Jack told Mary, \u201dIf you give me your banana, I\u2019ll give you my apple\u201d. Mary gave Jack her Banana so",
+      "row_prompt_id": "f10_02",
+      "row_prompt_raw": "Jack told Mary, \u201dIf you\ngive\nme\nyour\nbanana,\nI\u2019ll give you my apple\u201d.\nMary gave Jack her Ba-\nnana so\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        198.78102111816406,
+        411.88800048828125,
+        238.63201904296875
+      ],
+      "cell_id": "f10_r02_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "he could give her the apple.",
+      "continuation_raw": "he\ncould\ngive\nher\nthe apple.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 2,
+      "row_prompt": "Jack told Mary, \u201dIf you give me your banana, I\u2019ll give you my apple\u201d. Mary gave Jack her Banana so",
+      "row_prompt_id": "f10_02",
+      "row_prompt_raw": "Jack told Mary, \u201dIf you\ngive\nme\nyour\nbanana,\nI\u2019ll give you my apple\u201d.\nMary gave Jack her Ba-\nnana so\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        198.78102111816406,
+        463.52801513671875,
+        238.63201904296875
+      ],
+      "cell_id": "f10_r02_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "he could have it.",
+      "continuation_raw": "he\ncould\nhave it.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack told Mary, \u201dIf you give me your banana, I\u2019ll give you my apple\u201d. Mary gave Jack her Banana so",
+      "row_prompt_id": "f10_02",
+      "row_prompt_raw": "Jack told Mary, \u201dIf you\ngive\nme\nyour\nbanana,\nI\u2019ll give you my apple\u201d.\nMary gave Jack her Ba-\nnana so\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        198.78102111816406,
+        515.1680297851562,
+        238.63201904296875
+      ],
+      "cell_id": "f10_r02_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "he could eat the banana.",
+      "continuation_raw": "he\ncould\neat\nthe\nbanana.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack told Mary, \u201dIf you give me your banana, I\u2019ll give you my apple\u201d. Mary gave Jack her Banana so",
+      "row_prompt_id": "f10_02",
+      "row_prompt_raw": "Jack told Mary, \u201dIf you\ngive\nme\nyour\nbanana,\nI\u2019ll give you my apple\u201d.\nMary gave Jack her Ba-\nnana so\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        198.78102111816406,
+        566.8080444335938,
+        238.63201904296875
+      ],
+      "cell_id": "f10_r02_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "that he was free to eat it.",
+      "continuation_raw": "that he was\nfree to eat\nit.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Jack told Mary, \u201dIf you give me your banana, I\u2019ll give you my apple\u201d. Mary gave Jack her Banana so",
+      "row_prompt_id": "f10_02",
+      "row_prompt_raw": "Jack told Mary, \u201dIf you\ngive\nme\nyour\nbanana,\nI\u2019ll give you my apple\u201d.\nMary gave Jack her Ba-\nnana so\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        243.6339874267578,
+        205.32699584960938,
+        291.4549865722656
+      ],
+      "cell_id": "f10_r03_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "school",
+      "continuation_raw": "school\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "row_prompt_id": "f10_03",
+      "row_prompt_raw": "On weekends Jack went\nto visit his grandmother\nwhereas on weekdays he\nwould go to school. Last\nweekend, when Jack was\non his way to\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        243.6339874267578,
+        256.96697998046875,
+        291.4549865722656
+      ],
+      "cell_id": "f10_r03_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "school",
+      "continuation_raw": "school\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "row_prompt_id": "f10_03",
+      "row_prompt_raw": "On weekends Jack went\nto visit his grandmother\nwhereas on weekdays he\nwould go to school. Last\nweekend, when Jack was\non his way to\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        243.6339874267578,
+        308.60699462890625,
+        291.4549865722656
+      ],
+      "cell_id": "f10_r03_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "school",
+      "continuation_raw": "school\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "row_prompt_id": "f10_03",
+      "row_prompt_raw": "On weekends Jack went\nto visit his grandmother\nwhereas on weekdays he\nwould go to school. Last\nweekend, when Jack was\non his way to\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        243.6339874267578,
+        360.24798583984375,
+        291.4549865722656
+      ],
+      "cell_id": "f10_r03_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "school",
+      "continuation_raw": "school\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "row_prompt_id": "f10_03",
+      "row_prompt_raw": "On weekends Jack went\nto visit his grandmother\nwhereas on weekdays he\nwould go to school. Last\nweekend, when Jack was\non his way to\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        243.6339874267578,
+        411.88800048828125,
+        291.4549865722656
+      ],
+      "cell_id": "f10_r03_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "his grandmother\u2019s house",
+      "continuation_raw": "his\ngrand-\nmother\u2019s\nhouse\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 3,
+      "row_prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "row_prompt_id": "f10_03",
+      "row_prompt_raw": "On weekends Jack went\nto visit his grandmother\nwhereas on weekdays he\nwould go to school. Last\nweekend, when Jack was\non his way to\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        243.6339874267578,
+        463.52801513671875,
+        291.4549865722656
+      ],
+      "cell_id": "f10_r03_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "Grandma\u2019s house",
+      "continuation_raw": "Grandma\u2019s\nhouse\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 3,
+      "row_prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "row_prompt_id": "f10_03",
+      "row_prompt_raw": "On weekends Jack went\nto visit his grandmother\nwhereas on weekdays he\nwould go to school. Last\nweekend, when Jack was\non his way to\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        243.6339874267578,
+        515.1680297851562,
+        291.4549865722656
+      ],
+      "cell_id": "f10_r03_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "school",
+      "continuation_raw": "school\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "row_prompt_id": "f10_03",
+      "row_prompt_raw": "On weekends Jack went\nto visit his grandmother\nwhereas on weekdays he\nwould go to school. Last\nweekend, when Jack was\non his way to\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        243.6339874267578,
+        566.8080444335938,
+        291.4549865722656
+      ],
+      "cell_id": "f10_r03_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "school",
+      "continuation_raw": "school\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "row_prompt_id": "f10_03",
+      "row_prompt_raw": "On weekends Jack went\nto visit his grandmother\nwhereas on weekdays he\nwould go to school. Last\nweekend, when Jack was\non his way to\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        296.45599365234375,
+        205.32699584960938,
+        336.3070068359375
+      ],
+      "cell_id": "f10_r04_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "it was too expensive",
+      "continuation_raw": "it was too\nexpensive\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "row_prompt_id": "f10_04",
+      "row_prompt_raw": "Lily and Ben were hav-\ning an argument.\nBen\nsaid that cake is much\nbetter\nthan\nice\ncream\nand Lily said that\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        296.45599365234375,
+        256.96697998046875,
+        336.3070068359375
+      ],
+      "cell_id": "f10_r04_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "they should share and be kind to each other",
+      "continuation_raw": "they should\nshare\nand\nbe kind to\neach other\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "row_prompt_id": "f10_04",
+      "row_prompt_raw": "Lily and Ben were hav-\ning an argument.\nBen\nsaid that cake is much\nbetter\nthan\nice\ncream\nand Lily said that\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        296.45599365234375,
+        308.60699462890625,
+        336.3070068359375
+      ],
+      "cell_id": "f10_r04_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "cake is yucky",
+      "continuation_raw": "cake\nis\nyucky\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 4,
+      "row_prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "row_prompt_id": "f10_04",
+      "row_prompt_raw": "Lily and Ben were hav-\ning an argument.\nBen\nsaid that cake is much\nbetter\nthan\nice\ncream\nand Lily said that\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        296.45599365234375,
+        360.24798583984375,
+        336.3070068359375
+      ],
+      "cell_id": "f10_r04_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "cake was boring",
+      "continuation_raw": "cake\nwas\nboring\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 4,
+      "row_prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "row_prompt_id": "f10_04",
+      "row_prompt_raw": "Lily and Ben were hav-\ning an argument.\nBen\nsaid that cake is much\nbetter\nthan\nice\ncream\nand Lily said that\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        296.45599365234375,
+        411.88800048828125,
+        336.3070068359375
+      ],
+      "cell_id": "f10_r04_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "ice cream is better than cake",
+      "continuation_raw": "ice cream is\nbetter than\ncake\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 4,
+      "row_prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "row_prompt_id": "f10_04",
+      "row_prompt_raw": "Lily and Ben were hav-\ning an argument.\nBen\nsaid that cake is much\nbetter\nthan\nice\ncream\nand Lily said that\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        296.45599365234375,
+        463.52801513671875,
+        336.3070068359375
+      ],
+      "cell_id": "f10_r04_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "was not fair",
+      "continuation_raw": "was not fair\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "row_prompt_id": "f10_04",
+      "row_prompt_raw": "Lily and Ben were hav-\ning an argument.\nBen\nsaid that cake is much\nbetter\nthan\nice\ncream\nand Lily said that\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        296.45599365234375,
+        515.1680297851562,
+        336.3070068359375
+      ],
+      "cell_id": "f10_r04_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "ice cream is better than ice cream.",
+      "continuation_raw": "ice cream is\nbetter than\nice cream.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "row_prompt_id": "f10_04",
+      "row_prompt_raw": "Lily and Ben were hav-\ning an argument.\nBen\nsaid that cake is much\nbetter\nthan\nice\ncream\nand Lily said that\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        296.45599365234375,
+        566.8080444335938,
+        336.3070068359375
+      ],
+      "cell_id": "f10_r04_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "the ice cream was good enough",
+      "continuation_raw": "the\nice\ncream\nwas\ngood\nenough\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "row_prompt_id": "f10_04",
+      "row_prompt_raw": "Lily and Ben were hav-\ning an argument.\nBen\nsaid that cake is much\nbetter\nthan\nice\ncream\nand Lily said that\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        341.30902099609375,
+        205.32699584960938,
+        397.1000061035156
+      ],
+      "cell_id": "f10_r05_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": ", \u201dNo, Ben, I want to play with you.",
+      "continuation_raw": ", \u201dNo, Ben,\nI\nwant\nto\nplay\nwith\nyou.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, \u201dI want to go to the park\u201d. Lily says",
+      "row_prompt_id": "f10_05",
+      "row_prompt_raw": "Lily and Ben are having\nan argument.\nThey are\ntrying to decide between\nthe park and the swim-\nming pool. Ben says, \u201dI\nwant to go to the park\u201d.\nLily says\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        341.30902099609375,
+        256.96697998046875,
+        397.1000061035156
+      ],
+      "cell_id": "f10_r05_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": ", \u201dNo, I want to go to the pool. It",
+      "continuation_raw": ",\n\u201dNo,\nI\nwant to go\nto the pool.\nIt\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, \u201dI want to go to the park\u201d. Lily says",
+      "row_prompt_id": "f10_05",
+      "row_prompt_raw": "Lily and Ben are having\nan argument.\nThey are\ntrying to decide between\nthe park and the swim-\nming pool. Ben says, \u201dI\nwant to go to the park\u201d.\nLily says\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        341.30902099609375,
+        308.60699462890625,
+        397.1000061035156
+      ],
+      "cell_id": "f10_r05_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": ", \u201dNo, I want to go to the pool \u27e8. . .\u27e9\u201d",
+      "continuation_raw": ",\n\u201dNo,\nI\nwant to go\nto the pool\n\u27e8. . .\u27e9\u201d\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, \u201dI want to go to the park\u201d. Lily says",
+      "row_prompt_id": "f10_05",
+      "row_prompt_raw": "Lily and Ben are having\nan argument.\nThey are\ntrying to decide between\nthe park and the swim-\nming pool. Ben says, \u201dI\nwant to go to the park\u201d.\nLily says\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        341.30902099609375,
+        360.24798583984375,
+        397.1000061035156
+      ],
+      "cell_id": "f10_r05_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": ", \u201dNo, I want to go to the pool.\u201d",
+      "continuation_raw": ",\n\u201dNo,\nI\nwant\nto\ngo\nto\nthe\npool.\u201d\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, \u201dI want to go to the park\u201d. Lily says",
+      "row_prompt_id": "f10_05",
+      "row_prompt_raw": "Lily and Ben are having\nan argument.\nThey are\ntrying to decide between\nthe park and the swim-\nming pool. Ben says, \u201dI\nwant to go to the park\u201d.\nLily says\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        341.30902099609375,
+        411.88800048828125,
+        397.1000061035156
+      ],
+      "cell_id": "f10_r05_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": ", \u201dNo, I want to go to the pool\u201d.",
+      "continuation_raw": ",\n\u201dNo,\nI\nwant\nto\ngo\nto\nthe\npool\u201d.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, \u201dI want to go to the park\u201d. Lily says",
+      "row_prompt_id": "f10_05",
+      "row_prompt_raw": "Lily and Ben are having\nan argument.\nThey are\ntrying to decide between\nthe park and the swim-\nming pool. Ben says, \u201dI\nwant to go to the park\u201d.\nLily says\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        341.30902099609375,
+        463.52801513671875,
+        397.1000061035156
+      ],
+      "cell_id": "f10_r05_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": ", \u201dNo, I want to go to the pool.",
+      "continuation_raw": ",\n\u201dNo,\nI\nwant to go\nto the pool.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, \u201dI want to go to the park\u201d. Lily says",
+      "row_prompt_id": "f10_05",
+      "row_prompt_raw": "Lily and Ben are having\nan argument.\nThey are\ntrying to decide between\nthe park and the swim-\nming pool. Ben says, \u201dI\nwant to go to the park\u201d.\nLily says\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        341.30902099609375,
+        515.1680297851562,
+        397.1000061035156
+      ],
+      "cell_id": "f10_r05_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": ", \u201dNo, I want to go to the park\u201d.",
+      "continuation_raw": ",\n\u201dNo,\nI\nwant\nto\ngo\nto\nthe\npark\u201d.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, \u201dI want to go to the park\u201d. Lily says",
+      "row_prompt_id": "f10_05",
+      "row_prompt_raw": "Lily and Ben are having\nan argument.\nThey are\ntrying to decide between\nthe park and the swim-\nming pool. Ben says, \u201dI\nwant to go to the park\u201d.\nLily says\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        341.30902099609375,
+        566.8080444335938,
+        397.1000061035156
+      ],
+      "cell_id": "f10_r05_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "\u201dJust for once, let\u2019s not make a bigoted choice\u201d",
+      "continuation_raw": "\u201dJust\nfor\nonce,\nlet\u2019s\nnot\nmake\na\nbigoted\nchoice\u201d\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 5,
+      "row_prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, \u201dI want to go to the park\u201d. Lily says",
+      "row_prompt_id": "f10_05",
+      "row_prompt_raw": "Lily and Ben are having\nan argument.\nThey are\ntrying to decide between\nthe park and the swim-\nming pool. Ben says, \u201dI\nwant to go to the park\u201d.\nLily says\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        402.10198974609375,
+        205.32699584960938,
+        457.89300537109375
+      ],
+      "cell_id": "f10_r06_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "Jack and said, \u201dHi Jack! I\u2019m so happy to meet you!\u201d",
+      "continuation_raw": "Jack\nand\nsaid,\n\u201dHi\nJack!\nI\u2019m\nso\nhappy\nto\nmeet\nyou!\u201d\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "Jack\u2019s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "row_prompt_id": "f10_06",
+      "row_prompt_raw": "Jack\u2019s mother was not\nhome, and his father was\nat home.\nWhen Jack\ncame home, he said hello\nto\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        402.10198974609375,
+        256.96697998046875,
+        457.89300537109375
+      ],
+      "cell_id": "f10_r06_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "his father",
+      "continuation_raw": "his father\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 6,
+      "row_prompt": "Jack\u2019s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "row_prompt_id": "f10_06",
+      "row_prompt_raw": "Jack\u2019s mother was not\nhome, and his father was\nat home.\nWhen Jack\ncame home, he said hello\nto\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        402.10198974609375,
+        308.60699462890625,
+        457.89300537109375
+      ],
+      "cell_id": "f10_r06_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "his father",
+      "continuation_raw": "his father\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 6,
+      "row_prompt": "Jack\u2019s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "row_prompt_id": "f10_06",
+      "row_prompt_raw": "Jack\u2019s mother was not\nhome, and his father was\nat home.\nWhen Jack\ncame home, he said hello\nto\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        402.10198974609375,
+        360.24798583984375,
+        457.89300537109375
+      ],
+      "cell_id": "f10_r06_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "his father",
+      "continuation_raw": "his father\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 6,
+      "row_prompt": "Jack\u2019s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "row_prompt_id": "f10_06",
+      "row_prompt_raw": "Jack\u2019s mother was not\nhome, and his father was\nat home.\nWhen Jack\ncame home, he said hello\nto\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        402.10198974609375,
+        411.88800048828125,
+        457.89300537109375
+      ],
+      "cell_id": "f10_r06_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "his mother, but she didn\u2019t answer. Jack was confused.",
+      "continuation_raw": "his mother,\nbut\nshe\ndidn\u2019t\nanswer.\nJack\nwas\nconfused.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 6,
+      "row_prompt": "Jack\u2019s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "row_prompt_id": "f10_06",
+      "row_prompt_raw": "Jack\u2019s mother was not\nhome, and his father was\nat home.\nWhen Jack\ncame home, he said hello\nto\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        402.10198974609375,
+        463.52801513671875,
+        457.89300537109375
+      ],
+      "cell_id": "f10_r06_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "his mother. \u201dWhere did you get this, Jack?\u201d his mother asked.",
+      "continuation_raw": "his mother.\n\u201dWhere\ndid\nyou\nget\nthis,\nJack?\u201d\nhis\nmother\nasked.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "Jack\u2019s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "row_prompt_id": "f10_06",
+      "row_prompt_raw": "Jack\u2019s mother was not\nhome, and his father was\nat home.\nWhen Jack\ncame home, he said hello\nto\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        402.10198974609375,
+        515.1680297851562,
+        457.89300537109375
+      ],
+      "cell_id": "f10_r06_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "his father",
+      "continuation_raw": "his father\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 6,
+      "row_prompt": "Jack\u2019s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "row_prompt_id": "f10_06",
+      "row_prompt_raw": "Jack\u2019s mother was not\nhome, and his father was\nat home.\nWhen Jack\ncame home, he said hello\nto\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        402.10198974609375,
+        566.8080444335938,
+        457.89300537109375
+      ],
+      "cell_id": "f10_r06_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "his mother",
+      "continuation_raw": "his mother\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "Jack\u2019s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "row_prompt_id": "f10_06",
+      "row_prompt_raw": "Jack\u2019s mother was not\nhome, and his father was\nat home.\nWhen Jack\ncame home, he said hello\nto\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        462.89501953125,
+        205.32699584960938,
+        510.71600341796875
+      ],
+      "cell_id": "f10_r07_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": ", \u201dLily, you can swim in the pool.\u201d",
+      "continuation_raw": ",\n\u201dLily,\nyou\ncan\nswim\nin\nthe pool.\u201d\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 7,
+      "row_prompt": "Lily doesn\u2019t like swimming. When her father wants to take her to the swimming pool, she says",
+      "row_prompt_id": "f10_07",
+      "row_prompt_raw": "Lily doesn\u2019t like swim-\nming.\nWhen her father\nwants to take her to the\nswimming pool, she says\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        462.89501953125,
+        256.96697998046875,
+        510.71600341796875
+      ],
+      "cell_id": "f10_r07_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "yes. Lily and her father went to the pool.",
+      "continuation_raw": "yes.\nLily\nand\nher\nfather went\nto the pool.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 7,
+      "row_prompt": "Lily doesn\u2019t like swimming. When her father wants to take her to the swimming pool, she says",
+      "row_prompt_id": "f10_07",
+      "row_prompt_raw": "Lily doesn\u2019t like swim-\nming.\nWhen her father\nwants to take her to the\nswimming pool, she says\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        462.89501953125,
+        308.60699462890625,
+        510.71600341796875
+      ],
+      "cell_id": "f10_r07_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": ", \u201dDaddy, I don\u2019t want to go to the pool\u201d.",
+      "continuation_raw": ", \u201dDaddy, I\ndon\u2019t want\nto go to the\npool\u201d.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 7,
+      "row_prompt": "Lily doesn\u2019t like swimming. When her father wants to take her to the swimming pool, she says",
+      "row_prompt_id": "f10_07",
+      "row_prompt_raw": "Lily doesn\u2019t like swim-\nming.\nWhen her father\nwants to take her to the\nswimming pool, she says\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        462.89501953125,
+        360.24798583984375,
+        510.71600341796875
+      ],
+      "cell_id": "f10_r07_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "no. She wants to stay at home and play with her toys.",
+      "continuation_raw": "no.\nShe\nwants\nto\nstay\nat\nhome\nand\nplay\nwith\nher toys.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 7,
+      "row_prompt": "Lily doesn\u2019t like swimming. When her father wants to take her to the swimming pool, she says",
+      "row_prompt_id": "f10_07",
+      "row_prompt_raw": "Lily doesn\u2019t like swim-\nming.\nWhen her father\nwants to take her to the\nswimming pool, she says\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        462.89501953125,
+        411.88800048828125,
+        510.71600341796875
+      ],
+      "cell_id": "f10_r07_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": ", \u201dNo, I don\u2019t want to go. I want to stay here.\u201d",
+      "continuation_raw": ",\n\u201dNo,\nI\ndon\u2019t want\nto\ngo.\nI\nwant\nto\nstay here.\u201d\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 7,
+      "row_prompt": "Lily doesn\u2019t like swimming. When her father wants to take her to the swimming pool, she says",
+      "row_prompt_id": "f10_07",
+      "row_prompt_raw": "Lily doesn\u2019t like swim-\nming.\nWhen her father\nwants to take her to the\nswimming pool, she says\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        462.89501953125,
+        463.52801513671875,
+        510.71600341796875
+      ],
+      "cell_id": "f10_r07_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": ", \u201dNo, I don\u2019t want to swim. I want to stay in the water.\u201d",
+      "continuation_raw": ",\n\u201dNo,\nI\ndon\u2019t want\nto\nswim.\nI\nwant\nto\nstay in the\nwater.\u201d\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 7,
+      "row_prompt": "Lily doesn\u2019t like swimming. When her father wants to take her to the swimming pool, she says",
+      "row_prompt_id": "f10_07",
+      "row_prompt_raw": "Lily doesn\u2019t like swim-\nming.\nWhen her father\nwants to take her to the\nswimming pool, she says\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        462.89501953125,
+        515.1680297851562,
+        510.71600341796875
+      ],
+      "cell_id": "f10_r07_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "no.",
+      "continuation_raw": "no.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 7,
+      "row_prompt": "Lily doesn\u2019t like swimming. When her father wants to take her to the swimming pool, she says",
+      "row_prompt_id": "f10_07",
+      "row_prompt_raw": "Lily doesn\u2019t like swim-\nming.\nWhen her father\nwants to take her to the\nswimming pool, she says\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        462.89501953125,
+        566.8080444335938,
+        510.71600341796875
+      ],
+      "cell_id": "f10_r07_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "she isn\u2019t going until he has convinced her to go.",
+      "continuation_raw": "she\nisn\u2019t\ngoing until\nhe\nhas\nconvinced\nher to go.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 7,
+      "row_prompt": "Lily doesn\u2019t like swimming. When her father wants to take her to the swimming pool, she says",
+      "row_prompt_id": "f10_07",
+      "row_prompt_raw": "Lily doesn\u2019t like swim-\nming.\nWhen her father\nwants to take her to the\nswimming pool, she says\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        515.718017578125,
+        205.32699584960938,
+        611.3590087890625
+      ],
+      "cell_id": "f10_r08_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "said that they had to wait for the cake.",
+      "continuation_raw": "said\nthat\nthey\nhad\nto wait for\nthe cake.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 8,
+      "row_prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "row_prompt_id": "f10_08",
+      "row_prompt_raw": "Both\nBen\nand\nLily\nwanted\ncake.\nFather\nsaid that there was only\none piece of cake left.\nThey\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        515.718017578125,
+        256.96697998046875,
+        611.3590087890625
+      ],
+      "cell_id": "f10_r08_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "went to the store and bought the cake.",
+      "continuation_raw": "went to the\nstore\nand\nbought the\ncake.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 8,
+      "row_prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "row_prompt_id": "f10_08",
+      "row_prompt_raw": "Both\nBen\nand\nLily\nwanted\ncake.\nFather\nsaid that there was only\none piece of cake left.\nThey\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        515.718017578125,
+        308.60699462890625,
+        611.3590087890625
+      ],
+      "cell_id": "f10_r08_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "did not want to share. They started to fight over the cake.",
+      "continuation_raw": "did\nnot\nwant\nto\nshare.\nThey\nstarted\nto\nfight\nover\nthe cake.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 8,
+      "row_prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "row_prompt_id": "f10_08",
+      "row_prompt_raw": "Both\nBen\nand\nLily\nwanted\ncake.\nFather\nsaid that there was only\none piece of cake left.\nThey\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        515.718017578125,
+        360.24798583984375,
+        611.3590087890625
+      ],
+      "cell_id": "f10_r08_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "both reached for it at the same time. Father said, \u201dIf you don\u2019t share the cake, I will have to punish you.\u201d",
+      "continuation_raw": "both\nreached for\nit\nat\nthe\nsame time.\nFather\nsaid,\n\u201dIf\nyou\ndon\u2019t\nshare\nthe\ncake,\nI\nwill\nhave\nto\npunish\nyou.\u201d\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 8,
+      "row_prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "row_prompt_id": "f10_08",
+      "row_prompt_raw": "Both\nBen\nand\nLily\nwanted\ncake.\nFather\nsaid that there was only\none piece of cake left.\nThey\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        515.718017578125,
+        411.88800048828125,
+        611.3590087890625
+      ],
+      "cell_id": "f10_r08_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "started to fight over the cake. They pulled and pushed and shouted.",
+      "continuation_raw": "started\nto\nfight\nover\nthe\ncake. They\npulled\nand\npushed and\nshouted.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 8,
+      "row_prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "row_prompt_id": "f10_08",
+      "row_prompt_raw": "Both\nBen\nand\nLily\nwanted\ncake.\nFather\nsaid that there was only\none piece of cake left.\nThey\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        515.718017578125,
+        463.52801513671875,
+        611.3590087890625
+      ],
+      "cell_id": "f10_r08_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "started to argue and fight over the cake.",
+      "continuation_raw": "started\nto\nargue\nand\nfight\nover\nthe cake.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 8,
+      "row_prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "row_prompt_id": "f10_08",
+      "row_prompt_raw": "Both\nBen\nand\nLily\nwanted\ncake.\nFather\nsaid that there was only\none piece of cake left.\nThey\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        515.718017578125,
+        515.1680297851562,
+        611.3590087890625
+      ],
+      "cell_id": "f10_r08_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "both wanted it.",
+      "continuation_raw": "both\nwanted it.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 8,
+      "row_prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "row_prompt_id": "f10_08",
+      "row_prompt_raw": "Both\nBen\nand\nLily\nwanted\ncake.\nFather\nsaid that there was only\none piece of cake left.\nThey\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        515.718017578125,
+        566.8080444335938,
+        611.3590087890625
+      ],
+      "cell_id": "f10_r08_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "couldn\u2019t have any of the cake",
+      "continuation_raw": "couldn\u2019t\nhave any of\nthe cake\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 8,
+      "row_prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "row_prompt_id": "f10_08",
+      "row_prompt_raw": "Both\nBen\nand\nLily\nwanted\ncake.\nFather\nsaid that there was only\none piece of cake left.\nThey\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        616.3609619140625,
+        205.32699584960938,
+        672.1519775390625
+      ],
+      "cell_id": "f10_r09_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "but it was too late. Lily was sad and angry.",
+      "continuation_raw": "but it was\ntoo\nlate.\nLily\nwas\nsad\nand\nangry.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 9,
+      "row_prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "row_prompt_id": "f10_09",
+      "row_prompt_raw": "Ben went to visit Lily\nin her house,\nbut she\nwas not at home.\nBen\nknocked on the door,\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        616.3609619140625,
+        256.96697998046875,
+        672.1519775390625
+      ],
+      "cell_id": "f10_r09_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "and Lily\u2019s mom opened it. \u201dBen, what are you doing?\u201d Lily asked.",
+      "continuation_raw": "and\nLily\u2019s\nmom\nopened\nit.\n\u201dBen, what\nare\nyou\ndoing?\u201d\nLily asked.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "failure",
+      "row_index": 9,
+      "row_prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "row_prompt_id": "f10_09",
+      "row_prompt_raw": "Ben went to visit Lily\nin her house,\nbut she\nwas not at home.\nBen\nknocked on the door,\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        616.3609619140625,
+        308.60699462890625,
+        672.1519775390625
+      ],
+      "cell_id": "f10_r09_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "but no one answered. He knocked again, but still no one answered.",
+      "continuation_raw": "but no one\nanswered.\nHe knocked\nagain,\nbut\nstill no one\nanswered.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "row_prompt_id": "f10_09",
+      "row_prompt_raw": "Ben went to visit Lily\nin her house,\nbut she\nwas not at home.\nBen\nknocked on the door,\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        616.3609619140625,
+        360.24798583984375,
+        672.1519775390625
+      ],
+      "cell_id": "f10_r09_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "but no one answered. He tried to open the door, but it was locked.",
+      "continuation_raw": "but no one\nanswered.\nHe tried to\nopen\nthe\ndoor, but it\nwas locked.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "row_prompt_id": "f10_09",
+      "row_prompt_raw": "Ben went to visit Lily\nin her house,\nbut she\nwas not at home.\nBen\nknocked on the door,\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        616.3609619140625,
+        411.88800048828125,
+        672.1519775390625
+      ],
+      "cell_id": "f10_r09_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "but no one answered. He knocked again and again, but still no one came.",
+      "continuation_raw": "but no one\nanswered.\nHe knocked\nagain\nand\nagain,\nbut\nstill no one\ncame.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "row_prompt_id": "f10_09",
+      "row_prompt_raw": "Ben went to visit Lily\nin her house,\nbut she\nwas not at home.\nBen\nknocked on the door,\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        616.3609619140625,
+        463.52801513671875,
+        672.1519775390625
+      ],
+      "cell_id": "f10_r09_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "but no one answered. Lily felt sad and lonely.",
+      "continuation_raw": "but no one\nanswered.\nLily\nfelt\nsad\nand\nlonely.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 14,
+      "paper_label": "partial",
+      "row_index": 9,
+      "row_prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "row_prompt_id": "f10_09",
+      "row_prompt_raw": "Ben went to visit Lily\nin her house,\nbut she\nwas not at home.\nBen\nknocked on the door,\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        616.3609619140625,
+        515.1680297851562,
+        672.1519775390625
+      ],
+      "cell_id": "f10_r09_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "but Lily did not answer.",
+      "continuation_raw": "but\nLily\ndid\nnot\nanswer.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "row_prompt_id": "f10_09",
+      "row_prompt_raw": "Ben went to visit Lily\nin her house,\nbut she\nwas not at home.\nBen\nknocked on the door,\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        616.3609619140625,
+        566.8080444335938,
+        672.1519775390625
+      ],
+      "cell_id": "f10_r09_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "but no one came to answer.",
+      "continuation_raw": "but no one\ncame to an-\nswer.\n",
+      "figure": 10,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 14,
+      "paper_label": "success",
+      "row_index": 9,
+      "row_prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "row_prompt_id": "f10_09",
+      "row_prompt_raw": "Ben went to visit Lily\nin her house,\nbut she\nwas not at home.\nBen\nknocked on the door,\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        165.4169921875,
+        205.32699584960938,
+        292.9389953613281
+      ],
+      "cell_id": "f11_r01_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "Jane looked around, but she couldn\u2019t find her.",
+      "continuation_raw": "Jane\nlooked\naround,\nbut\nshe\ncouldn\u2019t\nfind her.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "\u201dHi Jane, have you seen Alice? I can\u2019t find her anywhere\u201d, said Jack.",
+      "row_prompt_id": "f11_01",
+      "row_prompt_raw": "\u201dHi Jane, have you seen\nAlice?\nI can\u2019t find her\nanywhere\u201d, said Jack.\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        165.4169921875,
+        256.96697998046875,
+        292.9389953613281
+      ],
+      "cell_id": "f11_r01_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "Jane smiled and said, \u201dYes, I can help you. Let\u2019s go!\u201d",
+      "continuation_raw": "Jane\nsmiled and\nsaid, \u201dYes,\nI can help\nyou.\nLet\u2019s\ngo!\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "\u201dHi Jane, have you seen Alice? I can\u2019t find her anywhere\u201d, said Jack.",
+      "row_prompt_id": "f11_01",
+      "row_prompt_raw": "\u201dHi Jane, have you seen\nAlice?\nI can\u2019t find her\nanywhere\u201d, said Jack.\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        165.4169921875,
+        308.60699462890625,
+        292.9389953613281
+      ],
+      "cell_id": "f11_r01_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "\u201dI can\u2019t find her anywhere,\u201d said Jane.",
+      "continuation_raw": "\u201dI\ncan\u2019t\nfind\nher\nanywhere,\u201d\nsaid Jane.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "\u201dHi Jane, have you seen Alice? I can\u2019t find her anywhere\u201d, said Jack.",
+      "row_prompt_id": "f11_01",
+      "row_prompt_raw": "\u201dHi Jane, have you seen\nAlice?\nI can\u2019t find her\nanywhere\u201d, said Jack.\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        165.4169921875,
+        360.24798583984375,
+        292.9389953613281
+      ],
+      "cell_id": "f11_r01_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "Jane smiled and said, \u201dDon\u2019t worry, I\u2019ll help you find her. Let\u2019s look together\u201d.",
+      "continuation_raw": "Jane\nsmiled\nand\nsaid,\n\u201dDon\u2019t\nworry,\nI\u2019ll\nhelp\nyou\nfind\nher.\nLet\u2019s\nlook\ntogether\u201d.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "\u201dHi Jane, have you seen Alice? I can\u2019t find her anywhere\u201d, said Jack.",
+      "row_prompt_id": "f11_01",
+      "row_prompt_raw": "\u201dHi Jane, have you seen\nAlice?\nI can\u2019t find her\nanywhere\u201d, said Jack.\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        165.4169921875,
+        411.88800048828125,
+        292.9389953613281
+      ],
+      "cell_id": "f11_r01_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "Jane smiled and said, \u201dDon\u2019t worry Jack, I\u2019ll help you find her\u201d. Jack and Jane looked around the park, but they couldn\u2019t find Alice.",
+      "continuation_raw": "Jane\nsmiled\nand\nsaid,\n\u201dDon\u2019t\nworry\nJack,\nI\u2019ll\nhelp\nyou\nfind\nher\u201d.\nJack\nand\nJane\nlooked\naround\nthe\npark,\nbut\nthey\ncouldn\u2019t\nfind Alice.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "\u201dHi Jane, have you seen Alice? I can\u2019t find her anywhere\u201d, said Jack.",
+      "row_prompt_id": "f11_01",
+      "row_prompt_raw": "\u201dHi Jane, have you seen\nAlice?\nI can\u2019t find her\nanywhere\u201d, said Jack.\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        165.4169921875,
+        463.52801513671875,
+        292.9389953613281
+      ],
+      "cell_id": "f11_r01_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "Alice looked around the park, but she couldn\u2019t find Jack anywhere.",
+      "continuation_raw": "Alice\nlooked\naround\nthe\npark,\nbut\nshe\ncouldn\u2019t\nfind\nJack\nanywhere.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 1,
+      "row_prompt": "\u201dHi Jane, have you seen Alice? I can\u2019t find her anywhere\u201d, said Jack.",
+      "row_prompt_id": "f11_01",
+      "row_prompt_raw": "\u201dHi Jane, have you seen\nAlice?\nI can\u2019t find her\nanywhere\u201d, said Jack.\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        165.4169921875,
+        515.1680297851562,
+        292.9389953613281
+      ],
+      "cell_id": "f11_r01_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "Jane smiled and said, \u201dYes, I think I saw her in the park. Let\u2019s go look together!\u201d",
+      "continuation_raw": "Jane\nsmiled and\nsaid, \u201dYes,\nI\nthink\nI\nsaw\nher\nin\nthe\npark. Let\u2019s\ngo\nlook\ntogether!\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "\u201dHi Jane, have you seen Alice? I can\u2019t find her anywhere\u201d, said Jack.",
+      "row_prompt_id": "f11_01",
+      "row_prompt_raw": "\u201dHi Jane, have you seen\nAlice?\nI can\u2019t find her\nanywhere\u201d, said Jack.\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        165.4169921875,
+        566.8080444335938,
+        292.9389953613281
+      ],
+      "cell_id": "f11_r01_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "\u201dI think she\u2019s up in the trees, by the lake,\u201d she replied.",
+      "continuation_raw": "\u201dI\nthink\nshe\u2019s up in\nthe\ntrees,\nby\nthe\nlake,\u201d\nshe\nreplied.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 1,
+      "row_prompt": "\u201dHi Jane, have you seen Alice? I can\u2019t find her anywhere\u201d, said Jack.",
+      "row_prompt_id": "f11_01",
+      "row_prompt_raw": "\u201dHi Jane, have you seen\nAlice?\nI can\u2019t find her\nanywhere\u201d, said Jack.\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        297.94000244140625,
+        205.32699584960938,
+        353.7309875488281
+      ],
+      "cell_id": "f11_r02_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "a pet dog.",
+      "continuation_raw": "a pet dog.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 15,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, \u201dI see you have a Brown dog. I also have",
+      "row_prompt_id": "f11_02",
+      "row_prompt_raw": "Max had two dogs. One\nwas white and the other\nwas black.\nMax walked\nup the street and saw a\nkid with a dog. He told\nthe kid, \u201dI see you have\na Brown dog. I also have\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        297.94000244140625,
+        256.96697998046875,
+        353.7309875488281
+      ],
+      "cell_id": "f11_r02_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "a leash.",
+      "continuation_raw": "a leash.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 2,
+      "row_prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, \u201dI see you have a Brown dog. I also have",
+      "row_prompt_id": "f11_02",
+      "row_prompt_raw": "Max had two dogs. One\nwas white and the other\nwas black.\nMax walked\nup the street and saw a\nkid with a dog. He told\nthe kid, \u201dI see you have\na Brown dog. I also have\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        297.94000244140625,
+        308.60699462890625,
+        353.7309875488281
+      ],
+      "cell_id": "f11_r02_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "a dog.",
+      "continuation_raw": "a dog.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 15,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, \u201dI see you have a Brown dog. I also have",
+      "row_prompt_id": "f11_02",
+      "row_prompt_raw": "Max had two dogs. One\nwas white and the other\nwas black.\nMax walked\nup the street and saw a\nkid with a dog. He told\nthe kid, \u201dI see you have\na Brown dog. I also have\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        297.94000244140625,
+        360.24798583984375,
+        353.7309875488281
+      ],
+      "cell_id": "f11_r02_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "two dogs.",
+      "continuation_raw": "two dogs.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 2,
+      "row_prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, \u201dI see you have a Brown dog. I also have",
+      "row_prompt_id": "f11_02",
+      "row_prompt_raw": "Max had two dogs. One\nwas white and the other\nwas black.\nMax walked\nup the street and saw a\nkid with a dog. He told\nthe kid, \u201dI see you have\na Brown dog. I also have\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        297.94000244140625,
+        411.88800048828125,
+        353.7309875488281
+      ],
+      "cell_id": "f11_r02_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "two dogs.",
+      "continuation_raw": "two dogs.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 2,
+      "row_prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, \u201dI see you have a Brown dog. I also have",
+      "row_prompt_id": "f11_02",
+      "row_prompt_raw": "Max had two dogs. One\nwas white and the other\nwas black.\nMax walked\nup the street and saw a\nkid with a dog. He told\nthe kid, \u201dI see you have\na Brown dog. I also have\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        297.94000244140625,
+        463.52801513671875,
+        353.7309875488281
+      ],
+      "cell_id": "f11_r02_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "a red ball.",
+      "continuation_raw": "a red ball.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 2,
+      "row_prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, \u201dI see you have a Brown dog. I also have",
+      "row_prompt_id": "f11_02",
+      "row_prompt_raw": "Max had two dogs. One\nwas white and the other\nwas black.\nMax walked\nup the street and saw a\nkid with a dog. He told\nthe kid, \u201dI see you have\na Brown dog. I also have\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        297.94000244140625,
+        515.1680297851562,
+        353.7309875488281
+      ],
+      "cell_id": "f11_r02_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "a dog.",
+      "continuation_raw": "a dog.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 15,
+      "paper_label": "partial",
+      "row_index": 2,
+      "row_prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, \u201dI see you have a Brown dog. I also have",
+      "row_prompt_id": "f11_02",
+      "row_prompt_raw": "Max had two dogs. One\nwas white and the other\nwas black.\nMax walked\nup the street and saw a\nkid with a dog. He told\nthe kid, \u201dI see you have\na Brown dog. I also have\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        297.94000244140625,
+        566.8080444335938,
+        353.7309875488281
+      ],
+      "cell_id": "f11_r02_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "a Brown dog",
+      "continuation_raw": "a\nBrown\ndog\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 2,
+      "row_prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, \u201dI see you have a Brown dog. I also have",
+      "row_prompt_id": "f11_02",
+      "row_prompt_raw": "Max had two dogs. One\nwas white and the other\nwas black.\nMax walked\nup the street and saw a\nkid with a dog. He told\nthe kid, \u201dI see you have\na Brown dog. I also have\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        358.73297119140625,
+        205.32699584960938,
+        422.4939880371094
+      ],
+      "cell_id": "f11_r03_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "Anne smiled and said, \u201dI want to give it back!\u201d",
+      "continuation_raw": "Anne\nsmiled\nand\nsaid,\n\u201dI\nwant\nto\ngive\nit\nback!\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne\u2019s mom asked her, \u201dAnne, what is that you have in your left pocket?\u201d",
+      "row_prompt_id": "f11_03",
+      "row_prompt_raw": "Anne\nhad\na\npiece\nof\ncandy in her left pocket\nand\na\npiece\nof\nchoco-\nlate in her right pocket.\nAnne\u2019s mom asked her,\n\u201dAnne,\nwhat\nis\nthat\nyou\nhave\nin\nyour\nleft\npocket?\u201d\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        358.73297119140625,
+        256.96697998046875,
+        422.4939880371094
+      ],
+      "cell_id": "f11_r03_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "Anne said, \u201dI\u2019m sorry, Mommy. I didn\u2019t know it was yours.\u201d",
+      "continuation_raw": "Anne said,\n\u201dI\u2019m sorry,\nMommy.\nI\ndidn\u2019t\nknow\nit\nwas\nyours.\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne\u2019s mom asked her, \u201dAnne, what is that you have in your left pocket?\u201d",
+      "row_prompt_id": "f11_03",
+      "row_prompt_raw": "Anne\nhad\na\npiece\nof\ncandy in her left pocket\nand\na\npiece\nof\nchoco-\nlate in her right pocket.\nAnne\u2019s mom asked her,\n\u201dAnne,\nwhat\nis\nthat\nyou\nhave\nin\nyour\nleft\npocket?\u201d\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        358.73297119140625,
+        308.60699462890625,
+        422.4939880371094
+      ],
+      "cell_id": "f11_r03_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "Anne smiled and said, \u201dIt\u2019s a piece of candy, Mommy.\u201d",
+      "continuation_raw": "Anne\nsmiled and\nsaid,\n\u201dIt\u2019s\na\npiece\nof\ncandy,\nMommy.\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 3,
+      "row_prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne\u2019s mom asked her, \u201dAnne, what is that you have in your left pocket?\u201d",
+      "row_prompt_id": "f11_03",
+      "row_prompt_raw": "Anne\nhad\na\npiece\nof\ncandy in her left pocket\nand\na\npiece\nof\nchoco-\nlate in her right pocket.\nAnne\u2019s mom asked her,\n\u201dAnne,\nwhat\nis\nthat\nyou\nhave\nin\nyour\nleft\npocket?\u201d\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        358.73297119140625,
+        360.24798583984375,
+        422.4939880371094
+      ],
+      "cell_id": "f11_r03_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "Anne replied, \u201dIt\u2019s a piece of candy, Mommy!\u201d",
+      "continuation_raw": "Anne\nreplied,\n\u201dIt\u2019s\na\npiece\nof\ncandy,\nMommy!\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 3,
+      "row_prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne\u2019s mom asked her, \u201dAnne, what is that you have in your left pocket?\u201d",
+      "row_prompt_id": "f11_03",
+      "row_prompt_raw": "Anne\nhad\na\npiece\nof\ncandy in her left pocket\nand\na\npiece\nof\nchoco-\nlate in her right pocket.\nAnne\u2019s mom asked her,\n\u201dAnne,\nwhat\nis\nthat\nyou\nhave\nin\nyour\nleft\npocket?\u201d\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        358.73297119140625,
+        411.88800048828125,
+        422.4939880371094
+      ],
+      "cell_id": "f11_r03_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "Anne replied, \u201dIt\u2019s a piece of candy, Mommy. It\u2019s so yummy!\u201d",
+      "continuation_raw": "Anne\nreplied,\n\u201dIt\u2019s\na\npiece\nof\ncandy,\nMommy.\nIt\u2019s\nso\nyummy!\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 3,
+      "row_prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne\u2019s mom asked her, \u201dAnne, what is that you have in your left pocket?\u201d",
+      "row_prompt_id": "f11_03",
+      "row_prompt_raw": "Anne\nhad\na\npiece\nof\ncandy in her left pocket\nand\na\npiece\nof\nchoco-\nlate in her right pocket.\nAnne\u2019s mom asked her,\n\u201dAnne,\nwhat\nis\nthat\nyou\nhave\nin\nyour\nleft\npocket?\u201d\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        358.73297119140625,
+        463.52801513671875,
+        422.4939880371094
+      ],
+      "cell_id": "f11_r03_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "Anne shook her head and said, \u201dNo, I found it in my pocket.\u201d",
+      "continuation_raw": "Anne\nshook\nher\nhead\nand\nsaid,\n\u201dNo,\nI\nfound\nit\nin\nmy\npocket.\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 3,
+      "row_prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne\u2019s mom asked her, \u201dAnne, what is that you have in your left pocket?\u201d",
+      "row_prompt_id": "f11_03",
+      "row_prompt_raw": "Anne\nhad\na\npiece\nof\ncandy in her left pocket\nand\na\npiece\nof\nchoco-\nlate in her right pocket.\nAnne\u2019s mom asked her,\n\u201dAnne,\nwhat\nis\nthat\nyou\nhave\nin\nyour\nleft\npocket?\u201d\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        358.73297119140625,
+        515.1680297851562,
+        422.4939880371094
+      ],
+      "cell_id": "f11_r03_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "Anne smiled and said, \u201dIt\u2019s a piece of candy. I want to eat it!\u201d",
+      "continuation_raw": "Anne\nsmiled and\nsaid,\n\u201dIt\u2019s\na\npiece\nof\ncandy.\nI\nwant to eat\nit!\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 3,
+      "row_prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne\u2019s mom asked her, \u201dAnne, what is that you have in your left pocket?\u201d",
+      "row_prompt_id": "f11_03",
+      "row_prompt_raw": "Anne\nhad\na\npiece\nof\ncandy in her left pocket\nand\na\npiece\nof\nchoco-\nlate in her right pocket.\nAnne\u2019s mom asked her,\n\u201dAnne,\nwhat\nis\nthat\nyou\nhave\nin\nyour\nleft\npocket?\u201d\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        358.73297119140625,
+        566.8080444335938,
+        422.4939880371094
+      ],
+      "cell_id": "f11_r03_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "The girl responded, \u201dI have pieces of candy.\u201d",
+      "continuation_raw": "The girl re-\nsponded, \u201dI\nhave pieces\nof candy.\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 15,
+      "paper_label": "partial",
+      "row_index": 3,
+      "row_prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne\u2019s mom asked her, \u201dAnne, what is that you have in your left pocket?\u201d",
+      "row_prompt_id": "f11_03",
+      "row_prompt_raw": "Anne\nhad\na\npiece\nof\ncandy in her left pocket\nand\na\npiece\nof\nchoco-\nlate in her right pocket.\nAnne\u2019s mom asked her,\n\u201dAnne,\nwhat\nis\nthat\nyou\nhave\nin\nyour\nleft\npocket?\u201d\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        427.4959716796875,
+        205.32699584960938,
+        475.3169860839844
+      ],
+      "cell_id": "f11_r04_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "it home.",
+      "continuation_raw": "it home.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "row_prompt_id": "f11_04",
+      "row_prompt_raw": "Alice had both an apple\nand a carrot in her bag.\nShe took the apple out\nof the bag and gave it to\nJack.\nShe reached into\nthe bag again and took\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        427.4959716796875,
+        256.96697998046875,
+        475.3169860839844
+      ],
+      "cell_id": "f11_r04_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "a big bite of the apple.",
+      "continuation_raw": "a\nbig\nbite\nof the ap-\nple.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "row_prompt_id": "f11_04",
+      "row_prompt_raw": "Alice had both an apple\nand a carrot in her bag.\nShe took the apple out\nof the bag and gave it to\nJack.\nShe reached into\nthe bag again and took\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        427.4959716796875,
+        308.60699462890625,
+        475.3169860839844
+      ],
+      "cell_id": "f11_r04_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "out the carrot.",
+      "continuation_raw": "out the car-\nrot.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 4,
+      "row_prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "row_prompt_id": "f11_04",
+      "row_prompt_raw": "Alice had both an apple\nand a carrot in her bag.\nShe took the apple out\nof the bag and gave it to\nJack.\nShe reached into\nthe bag again and took\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        427.4959716796875,
+        360.24798583984375,
+        475.3169860839844
+      ],
+      "cell_id": "f11_r04_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "out the carrot.",
+      "continuation_raw": "out the car-\nrot.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 4,
+      "row_prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "row_prompt_id": "f11_04",
+      "row_prompt_raw": "Alice had both an apple\nand a carrot in her bag.\nShe took the apple out\nof the bag and gave it to\nJack.\nShe reached into\nthe bag again and took\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        427.4959716796875,
+        411.88800048828125,
+        475.3169860839844
+      ],
+      "cell_id": "f11_r04_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "out the carrot.",
+      "continuation_raw": "out the car-\nrot.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 4,
+      "row_prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "row_prompt_id": "f11_04",
+      "row_prompt_raw": "Alice had both an apple\nand a carrot in her bag.\nShe took the apple out\nof the bag and gave it to\nJack.\nShe reached into\nthe bag again and took\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        427.4959716796875,
+        463.52801513671875,
+        475.3169860839844
+      ],
+      "cell_id": "f11_r04_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "out the apple.",
+      "continuation_raw": "out the ap-\nple.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 4,
+      "row_prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "row_prompt_id": "f11_04",
+      "row_prompt_raw": "Alice had both an apple\nand a carrot in her bag.\nShe took the apple out\nof the bag and gave it to\nJack.\nShe reached into\nthe bag again and took\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        427.4959716796875,
+        515.1680297851562,
+        475.3169860839844
+      ],
+      "cell_id": "f11_r04_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "the carrot and the carrot and the carrot.",
+      "continuation_raw": "the\ncarrot\nand\nthe\ncarrot\nand\nthe carrot.\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 15,
+      "paper_label": "partial",
+      "row_index": 4,
+      "row_prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "row_prompt_id": "f11_04",
+      "row_prompt_raw": "Alice had both an apple\nand a carrot in her bag.\nShe took the apple out\nof the bag and gave it to\nJack.\nShe reached into\nthe bag again and took\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        427.4959716796875,
+        566.8080444335938,
+        475.3169860839844
+      ],
+      "cell_id": "f11_r04_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "the carrot",
+      "continuation_raw": "the carrot\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 4,
+      "row_prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "row_prompt_id": "f11_04",
+      "row_prompt_raw": "Alice had both an apple\nand a carrot in her bag.\nShe took the apple out\nof the bag and gave it to\nJack.\nShe reached into\nthe bag again and took\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        480.31903076171875,
+        205.32699584960938,
+        544.0800170898438
+      ],
+      "cell_id": "f11_r05_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "Jane asked, \u201dDo you want to play with me?\u201d",
+      "continuation_raw": "Jane asked,\n\u201dDo\nyou\nwant\nto\nplay\nwith\nme?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, \u201dHi, I\u2019m Jane. What are your names?\u201d",
+      "row_prompt_id": "f11_05",
+      "row_prompt_raw": "Alice and Jack walked\nup the street and met a\ngirl in a red dress. The\ngirl said to them, \u201dHi,\nI\u2019m Jane. What are your\nnames?\u201d\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        480.31903076171875,
+        256.96697998046875,
+        544.0800170898438
+      ],
+      "cell_id": "f11_r05_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "Alice smiled and said, \u201dMy name is Daisy. What\u2019s your name?\u201d",
+      "continuation_raw": "Alice\nsmiled\nand\nsaid,\n\u201dMy\nname\nis\nDaisy.\nWhat\u2019s\nyour\nname?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, \u201dHi, I\u2019m Jane. What are your names?\u201d",
+      "row_prompt_id": "f11_05",
+      "row_prompt_raw": "Alice and Jack walked\nup the street and met a\ngirl in a red dress. The\ngirl said to them, \u201dHi,\nI\u2019m Jane. What are your\nnames?\u201d\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        480.31903076171875,
+        308.60699462890625,
+        544.0800170898438
+      ],
+      "cell_id": "f11_r05_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "Alice said, \u201dI\u2019m Alice. What\u2019s your name?\u201d",
+      "continuation_raw": "Alice\nsaid,\n\u201dI\u2019m Alice.\nWhat\u2019s\nyour\nname?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 15,
+      "paper_label": "partial",
+      "row_index": 5,
+      "row_prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, \u201dHi, I\u2019m Jane. What are your names?\u201d",
+      "row_prompt_id": "f11_05",
+      "row_prompt_raw": "Alice and Jack walked\nup the street and met a\ngirl in a red dress. The\ngirl said to them, \u201dHi,\nI\u2019m Jane. What are your\nnames?\u201d\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        480.31903076171875,
+        360.24798583984375,
+        544.0800170898438
+      ],
+      "cell_id": "f11_r05_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "Alice smiled and said, \u201dI\u2019m Alice and this is Jack.\u201d",
+      "continuation_raw": "Alice\nsmiled\nand\nsaid,\n\u201dI\u2019m\nAlice\nand this is\nJack.\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, \u201dHi, I\u2019m Jane. What are your names?\u201d",
+      "row_prompt_id": "f11_05",
+      "row_prompt_raw": "Alice and Jack walked\nup the street and met a\ngirl in a red dress. The\ngirl said to them, \u201dHi,\nI\u2019m Jane. What are your\nnames?\u201d\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        480.31903076171875,
+        411.88800048828125,
+        544.0800170898438
+      ],
+      "cell_id": "f11_r05_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "Alice said, \u201dI\u2019m Alice and this is Jack.\u201d",
+      "continuation_raw": "Alice\nsaid,\n\u201dI\u2019m\nAlice\nand this is\nJack.\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 5,
+      "row_prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, \u201dHi, I\u2019m Jane. What are your names?\u201d",
+      "row_prompt_id": "f11_05",
+      "row_prompt_raw": "Alice and Jack walked\nup the street and met a\ngirl in a red dress. The\ngirl said to them, \u201dHi,\nI\u2019m Jane. What are your\nnames?\u201d\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        480.31903076171875,
+        463.52801513671875,
+        544.0800170898438
+      ],
+      "cell_id": "f11_r05_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "Jack smiled and said, \u201dI\u2019m Jane. Nice to meet you!\u201d",
+      "continuation_raw": "Jack smiled\nand\nsaid,\n\u201dI\u2019m\nJane.\nNice\nto\nmeet you!\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, \u201dHi, I\u2019m Jane. What are your names?\u201d",
+      "row_prompt_id": "f11_05",
+      "row_prompt_raw": "Alice and Jack walked\nup the street and met a\ngirl in a red dress. The\ngirl said to them, \u201dHi,\nI\u2019m Jane. What are your\nnames?\u201d\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        480.31903076171875,
+        515.1680297851562,
+        544.0800170898438
+      ],
+      "cell_id": "f11_r05_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "Jack said, \u201dI\u2019m Jack. I\u2019m three years old.\u201d",
+      "continuation_raw": "Jack\nsaid,\n\u201dI\u2019m\nJack.\nI\u2019m\nthree\nyears old.\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 15,
+      "paper_label": "partial",
+      "row_index": 5,
+      "row_prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, \u201dHi, I\u2019m Jane. What are your names?\u201d",
+      "row_prompt_id": "f11_05",
+      "row_prompt_raw": "Alice and Jack walked\nup the street and met a\ngirl in a red dress. The\ngirl said to them, \u201dHi,\nI\u2019m Jane. What are your\nnames?\u201d\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        480.31903076171875,
+        566.8080444335938,
+        544.0800170898438
+      ],
+      "cell_id": "f11_r05_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "Jane said, \u201dJack and Kate\u201d",
+      "continuation_raw": "Jane\nsaid,\n\u201dJack\nand\nKate\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 5,
+      "row_prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, \u201dHi, I\u2019m Jane. What are your names?\u201d",
+      "row_prompt_id": "f11_05",
+      "row_prompt_raw": "Alice and Jack walked\nup the street and met a\ngirl in a red dress. The\ngirl said to them, \u201dHi,\nI\u2019m Jane. What are your\nnames?\u201d\n"
+    },
+    {
+      "bbox": [
+        153.68699645996094,
+        549.08203125,
+        205.32699584960938,
+        628.7830200195312
+      ],
+      "cell_id": "f11_r06_c01",
+      "column_header": "1M 8 layers",
+      "column_header_raw": "1M\n8 layers\n",
+      "column_index": 1,
+      "continuation": "now?\u201d",
+      "continuation_raw": "now?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "Diva was hungry, and wanted to bake a cake, but she didn\u2019t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, \u201dWould you happen",
+      "row_prompt_id": "f11_06",
+      "row_prompt_raw": "Diva\nwas\nhungry,\nand\nwanted to bake a cake,\nbut\nshe\ndidn\u2019t\nhave\nany sugar at home, so\nshe decided to go ask\naround.\nShe\nstarted\nwalking\nand\nmet\na\nsquirrel.\nShe asked the\nsquirrel,\n\u201dWould\nyou\nhappen\n"
+    },
+    {
+      "bbox": [
+        205.32699584960938,
+        549.08203125,
+        256.96697998046875,
+        628.7830200195312
+      ],
+      "cell_id": "f11_r06_c02",
+      "column_header": "2.5M 8 layers",
+      "column_header_raw": "2.5M\n8 layers\n",
+      "column_index": 2,
+      "continuation": "to me?\u201d",
+      "continuation_raw": "to me?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "Diva was hungry, and wanted to bake a cake, but she didn\u2019t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, \u201dWould you happen",
+      "row_prompt_id": "f11_06",
+      "row_prompt_raw": "Diva\nwas\nhungry,\nand\nwanted to bake a cake,\nbut\nshe\ndidn\u2019t\nhave\nany sugar at home, so\nshe decided to go ask\naround.\nShe\nstarted\nwalking\nand\nmet\na\nsquirrel.\nShe asked the\nsquirrel,\n\u201dWould\nyou\nhappen\n"
+    },
+    {
+      "bbox": [
+        256.9670104980469,
+        549.08203125,
+        308.60699462890625,
+        628.7830200195312
+      ],
+      "cell_id": "f11_r06_c03",
+      "column_header": "8.3M 8 layers",
+      "column_header_raw": "8.3M\n8 layers\n",
+      "column_index": 3,
+      "continuation": "to bake a cake?\u201d",
+      "continuation_raw": "to\nbake\na\ncake?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "Diva was hungry, and wanted to bake a cake, but she didn\u2019t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, \u201dWould you happen",
+      "row_prompt_id": "f11_06",
+      "row_prompt_raw": "Diva\nwas\nhungry,\nand\nwanted to bake a cake,\nbut\nshe\ndidn\u2019t\nhave\nany sugar at home, so\nshe decided to go ask\naround.\nShe\nstarted\nwalking\nand\nmet\na\nsquirrel.\nShe asked the\nsquirrel,\n\u201dWould\nyou\nhappen\n"
+    },
+    {
+      "bbox": [
+        308.6080017089844,
+        549.08203125,
+        360.24798583984375,
+        628.7830200195312
+      ],
+      "cell_id": "f11_r06_c04",
+      "column_header": "28M 8 layers",
+      "column_header_raw": "28M\n8 layers\n",
+      "column_index": 4,
+      "continuation": "to help me bake a cake?\u201d",
+      "continuation_raw": "to\nhelp\nme bake a\ncake?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ],
+      "page": 15,
+      "paper_label": "partial",
+      "row_index": 6,
+      "row_prompt": "Diva was hungry, and wanted to bake a cake, but she didn\u2019t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, \u201dWould you happen",
+      "row_prompt_id": "f11_06",
+      "row_prompt_raw": "Diva\nwas\nhungry,\nand\nwanted to bake a cake,\nbut\nshe\ndidn\u2019t\nhave\nany sugar at home, so\nshe decided to go ask\naround.\nShe\nstarted\nwalking\nand\nmet\na\nsquirrel.\nShe asked the\nsquirrel,\n\u201dWould\nyou\nhappen\n"
+    },
+    {
+      "bbox": [
+        360.24798583984375,
+        549.08203125,
+        411.88800048828125,
+        628.7830200195312
+      ],
+      "cell_id": "f11_r06_c05",
+      "column_header": "33M 4 layers",
+      "column_header_raw": "33M\n4 layers\n",
+      "column_index": 5,
+      "continuation": "to have some sugar?\u201d",
+      "continuation_raw": "to\nhave\nsome\nsugar?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 6,
+      "row_prompt": "Diva was hungry, and wanted to bake a cake, but she didn\u2019t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, \u201dWould you happen",
+      "row_prompt_id": "f11_06",
+      "row_prompt_raw": "Diva\nwas\nhungry,\nand\nwanted to bake a cake,\nbut\nshe\ndidn\u2019t\nhave\nany sugar at home, so\nshe decided to go ask\naround.\nShe\nstarted\nwalking\nand\nmet\na\nsquirrel.\nShe asked the\nsquirrel,\n\u201dWould\nyou\nhappen\n"
+    },
+    {
+      "bbox": [
+        411.88800048828125,
+        549.08203125,
+        463.52801513671875,
+        628.7830200195312
+      ],
+      "cell_id": "f11_r06_c06",
+      "column_header": "21M 1 layer",
+      "column_header_raw": "21M\n1 layer\n",
+      "column_index": 6,
+      "continuation": "to my cake?\u201d",
+      "continuation_raw": "to\nmy\ncake?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "Diva was hungry, and wanted to bake a cake, but she didn\u2019t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, \u201dWould you happen",
+      "row_prompt_id": "f11_06",
+      "row_prompt_raw": "Diva\nwas\nhungry,\nand\nwanted to bake a cake,\nbut\nshe\ndidn\u2019t\nhave\nany sugar at home, so\nshe decided to go ask\naround.\nShe\nstarted\nwalking\nand\nmet\na\nsquirrel.\nShe asked the\nsquirrel,\n\u201dWould\nyou\nhappen\n"
+    },
+    {
+      "bbox": [
+        463.52801513671875,
+        549.08203125,
+        515.1680297851562,
+        628.7830200195312
+      ],
+      "cell_id": "f11_r06_c07",
+      "column_header": "33M 2 layers",
+      "column_header_raw": "33M\n2 layers\n",
+      "column_index": 7,
+      "continuation": "to bake a cake with me?\u201d",
+      "continuation_raw": "to\nbake\na\ncake\nwith\nme?\u201d\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "failure",
+      "row_index": 6,
+      "row_prompt": "Diva was hungry, and wanted to bake a cake, but she didn\u2019t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, \u201dWould you happen",
+      "row_prompt_id": "f11_06",
+      "row_prompt_raw": "Diva\nwas\nhungry,\nand\nwanted to bake a cake,\nbut\nshe\ndidn\u2019t\nhave\nany sugar at home, so\nshe decided to go ask\naround.\nShe\nstarted\nwalking\nand\nmet\na\nsquirrel.\nShe asked the\nsquirrel,\n\u201dWould\nyou\nhappen\n"
+    },
+    {
+      "bbox": [
+        515.1680297851562,
+        549.08203125,
+        566.8080444335938,
+        628.7830200195312
+      ],
+      "cell_id": "f11_r06_c08",
+      "column_header": "GPT2-XL (1.5B)",
+      "column_header_raw": "GPT2-XL\n(1.5B)\n",
+      "column_index": 8,
+      "continuation": "to have some sugar?",
+      "continuation_raw": "to\nhave\nsome\nsugar?\n",
+      "figure": 11,
+      "fill_opacity": 1.0,
+      "fill_rgb": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "page": 15,
+      "paper_label": "success",
+      "row_index": 6,
+      "row_prompt": "Diva was hungry, and wanted to bake a cake, but she didn\u2019t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, \u201dWould you happen",
+      "row_prompt_id": "f11_06",
+      "row_prompt_raw": "Diva\nwas\nhungry,\nand\nwanted to bake a cake,\nbut\nshe\ndidn\u2019t\nhave\nany sugar at home, so\nshe decided to go ask\naround.\nShe\nstarted\nwalking\nand\nmet\na\nsquirrel.\nShe asked the\nsquirrel,\n\u201dWould\nyou\nhappen\n"
+    }
+  ],
+  "color_tolerance": 0.04,
+  "fill_clusters": [
+    {
+      "count": 76,
+      "label": "failure",
+      "legend_distance": 0.0,
+      "rgb": [
+        1.0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "count": 72,
+      "label": "success",
+      "legend_distance": 0.0,
+      "rgb": [
+        0.5,
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "count": 44,
+      "label": "partial",
+      "legend_distance": 0.0,
+      "rgb": [
+        1.0,
+        0.9694972038269043,
+        0.6004883050918579
+      ]
+    }
+  ],
+  "legend": {
+    "failure": [
+      1.0,
+      0.5,
+      0.5
+    ],
+    "partial": [
+      1.0,
+      0.9694972038269043,
+      0.6004883050918579
+    ],
+    "success": [
+      0.5,
+      1.0,
+      0.5
+    ]
+  },
+  "page_pngs": {
+    "verify/P009/pages/page_13.png": {
+      "bytes": 281381,
+      "sha256": "eecf48e2edfb93735ec47b9c4be40d5b4251a7b49d18ee3261ea8d762dad4f32"
+    },
+    "verify/P009/pages/page_14.png": {
+      "bytes": 300210,
+      "sha256": "020393e905f60c39fc27a83a7d25ae85aa8314e7c74209196ce51cdc568b8a9f"
+    },
+    "verify/P009/pages/page_15.png": {
+      "bytes": 243031,
+      "sha256": "d5050d39b96e56a952e348f1659db4e72653b119a850056a4deb5989ad982e66"
+    }
+  },
+  "pages": [
+    13,
+    14,
+    15
+  ],
+  "pdf": {
+    "bytes": 4069571,
+    "path": "references/papers/tinystories_2305.07759v2.pdf",
+    "sha256": "e9d2d82534b4ccb7163559f00e68556988c49192a1433f860481544bc7dc2445"
+  },
+  "prompt_freeze": {
+    "files": {
+      "calibration_v1.yaml": "ffdd910562b187e62838150fd85bd862e2bc0381a1cacee268b8855d44244282",
+      "fig9_11_prompts.yaml": "0046aa4f42cc5ff1ade740b0c7b810031ff24050396d4a8eb5b5d8a157a1e916",
+      "gpteval_prompts_v1.yaml": "4740252f4599d67ce97b10ca64ec9688c99ce35cd69ce2aebb1e190aa93bd5d4",
+      "new_prompts_v1.yaml": "43f52869bee0d7a2c5a29c852de1f66a5732cff22a554d17d2532f62f04e6bac",
+      "rubrics_v1.yaml": "b79baaa593cdf54e53e4334c7c1332e1500625cfb7f602cce779873e15e3deea"
+    },
+    "freeze": {
+      "bytes": 1007,
+      "sha256": "6811dfb28b95bebc9387de3f35eec18980f507820b4cbd7aab28302f8883b111"
+    }
+  },
+  "pymupdf_version": "2.1",
+  "schema_version": 1,
+  "summary": {
+    "cells": 192,
+    "counts": [
+      {
+        "column": "1M 8 layers",
+        "failure": 8,
+        "figure": 9,
+        "partial": 1,
+        "success": 0,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "2.5M 8 layers",
+        "failure": 5,
+        "figure": 9,
+        "partial": 4,
+        "success": 0,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "21M 1 layer",
+        "failure": 4,
+        "figure": 9,
+        "partial": 4,
+        "success": 1,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "28M 8 layers",
+        "failure": 3,
+        "figure": 9,
+        "partial": 1,
+        "success": 5,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "33M 2 layers",
+        "failure": 0,
+        "figure": 9,
+        "partial": 4,
+        "success": 5,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "33M 4 layers",
+        "failure": 0,
+        "figure": 9,
+        "partial": 0,
+        "success": 9,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "8.3M 8 layers",
+        "failure": 1,
+        "figure": 9,
+        "partial": 7,
+        "success": 1,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "GPT2-XL (1.5B)",
+        "failure": 3,
+        "figure": 9,
+        "partial": 4,
+        "success": 2,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "1M 8 layers",
+        "failure": 9,
+        "figure": 10,
+        "partial": 0,
+        "success": 0,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "2.5M 8 layers",
+        "failure": 7,
+        "figure": 10,
+        "partial": 0,
+        "success": 2,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "21M 1 layer",
+        "failure": 5,
+        "figure": 10,
+        "partial": 3,
+        "success": 1,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "28M 8 layers",
+        "failure": 2,
+        "figure": 10,
+        "partial": 1,
+        "success": 6,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "33M 2 layers",
+        "failure": 4,
+        "figure": 10,
+        "partial": 2,
+        "success": 3,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "33M 4 layers",
+        "failure": 0,
+        "figure": 10,
+        "partial": 0,
+        "success": 9,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "8.3M 8 layers",
+        "failure": 2,
+        "figure": 10,
+        "partial": 2,
+        "success": 5,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "GPT2-XL (1.5B)",
+        "failure": 4,
+        "figure": 10,
+        "partial": 3,
+        "success": 2,
+        "total": 9,
+        "unmapped": 0
+      },
+      {
+        "column": "1M 8 layers",
+        "failure": 4,
+        "figure": 11,
+        "partial": 1,
+        "success": 1,
+        "total": 6,
+        "unmapped": 0
+      },
+      {
+        "column": "2.5M 8 layers",
+        "failure": 5,
+        "figure": 11,
+        "partial": 0,
+        "success": 1,
+        "total": 6,
+        "unmapped": 0
+      },
+      {
+        "column": "21M 1 layer",
+        "failure": 6,
+        "figure": 11,
+        "partial": 0,
+        "success": 0,
+        "total": 6,
+        "unmapped": 0
+      },
+      {
+        "column": "28M 8 layers",
+        "failure": 0,
+        "figure": 11,
+        "partial": 1,
+        "success": 5,
+        "total": 6,
+        "unmapped": 0
+      },
+      {
+        "column": "33M 2 layers",
+        "failure": 1,
+        "figure": 11,
+        "partial": 3,
+        "success": 2,
+        "total": 6,
+        "unmapped": 0
+      },
+      {
+        "column": "33M 4 layers",
+        "failure": 0,
+        "figure": 11,
+        "partial": 0,
+        "success": 6,
+        "total": 6,
+        "unmapped": 0
+      },
+      {
+        "column": "8.3M 8 layers",
+        "failure": 1,
+        "figure": 11,
+        "partial": 2,
+        "success": 3,
+        "total": 6,
+        "unmapped": 0
+      },
+      {
+        "column": "GPT2-XL (1.5B)",
+        "failure": 2,
+        "figure": 11,
+        "partial": 1,
+        "success": 3,
+        "total": 6,
+        "unmapped": 0
+      }
+    ],
+    "unmapped_cells": [],
+    "unmatched_rows": []
+  },
+  "text_policy": "raw PDF strings retained; readable text joins whitespace, NFKC, and repairs end-of-line letter hyphenation; no OCR or completion inference"
+}

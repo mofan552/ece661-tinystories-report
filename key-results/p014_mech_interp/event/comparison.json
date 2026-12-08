@@ -1,0 +1,52 @@
+{
+  "event_curve_by_seed.csv": {
+    "columns_match": true,
+    "keys_match": true,
+    "matched_rows": 480,
+    "max_absolute_difference": {
+      "distance": 0,
+      "mean_gap": 0,
+      "seed": 0,
+      "stories": 0
+    },
+    "missing_value_mismatches": 0,
+    "ours": 480,
+    "row_count_match": true,
+    "teammate": 480,
+    "text_mismatches": 0
+  },
+  "matched_story_positions.csv": {
+    "columns_match": true,
+    "keys_match": true,
+    "matched_rows": 9052,
+    "max_absolute_difference": {
+      "control_length": 0,
+      "control_position": 0,
+      "control_relative_error": 0,
+      "first_rare_position": 0,
+      "rare_length": 0
+    },
+    "missing_value_mismatches": 0,
+    "ours": 9052,
+    "row_count_match": true,
+    "teammate": 9052,
+    "text_mismatches": 0
+  },
+  "paired_pre_post_by_seed.csv": {
+    "columns_match": true,
+    "keys_match": true,
+    "matched_rows": 5,
+    "max_absolute_difference": {
+      "control_post_minus_pre": 0,
+      "excess_post_minus_pre": 0,
+      "rare_post_minus_pre": 0,
+      "seed": 0,
+      "story_pairs": 0
+    },
+    "missing_value_mismatches": 0,
+    "ours": 5,
+    "row_count_match": true,
+    "teammate": 5,
+    "text_mismatches": 0
+  }
+}

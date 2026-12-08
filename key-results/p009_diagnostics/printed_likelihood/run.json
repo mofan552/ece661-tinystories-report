@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/cluster/storage/userid/ece661_tinystories/code/0f8063c22084f42d0214e6792c8197436c54dfa7/code/main/tinystories/eval/printed_likelihood.py",
+    "--run-id",
+    "eval-20261110-printed-likelihood",
+    "--apply"
+  ],
+  "commit_sha": "0f8063c22084f42d0214e6792c8197436c54dfa7",
+  "diagnostic": "p009_d3",
+  "remote_dir": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261110-printed-likelihood",
+  "seed": 661,
+  "status": "done"
+}

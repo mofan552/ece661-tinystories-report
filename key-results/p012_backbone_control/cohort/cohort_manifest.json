@@ -1,0 +1,1340 @@
+{
+  "commit_sha": "5ea0d6f1505a3ed0810d6daab7e46b32a90b1d82",
+  "inputs": [
+    {
+      "path": "code/main/configs/eval_models_p012.yaml",
+      "row_count": 1,
+      "sha256": "771b0414e766123dd8c7871a9238eb45b6018c5ffbee6d70fab12f3d12a133d7"
+    },
+    {
+      "path": "key-results/p005_reproduction/c9_dimension_means.csv",
+      "row_count": 168,
+      "sha256": "d698538c1e1e29656bcb99ace8188e0b92cdf6681131e1194655cefcbc9332bd"
+    },
+    {
+      "path": "key-results/p005_reproduction/e1_success_grid.csv",
+      "row_count": 258,
+      "sha256": "526b11b57936d548ff89cb768124069194e848635dad030a6859a340587c1239"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_cleaned_greedy_occurrence_frequency_4_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "2c826ef40c37eae15aa06eea865cea34085af7050e2696cca97cb2d78559210a"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_cleaned_temp1_occurrence_frequency_4_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "06210cdbbd5267de0e820a7a81538ec0b214ff90c6205c7ebc177cc2156f51ce"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_original_v1_greedy_occurrence_frequency_2_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "c4e2dc4a384eb4e8bdac28408cb9b22f10a8bef64626f65c9967c99419eee754"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_original_v1_greedy_occurrence_frequency_3_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "1563efc58a6927bc87372b08a63225d1c3ae5c53624212d48c265a8c5f6cdba5"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_original_v1_greedy_occurrence_frequency_4_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "0e7b08cf0bdfb0f26b0460f1890947a14a6747786efc330dae70e99f298e5e0a"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_original_v1_greedy_occurrence_frequency_5_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "5b5fece1cc29ddc28191941347027429b60ae8925688c256089e945e44dae5b0"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_original_v1_temp1_occurrence_frequency_2_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "b2bccc9aeb5db90d78d90dc75a75163aabde436deb760369b76c4344ddbe53f9"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_original_v1_temp1_occurrence_frequency_3_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "26866bf2cad76217d292db040b0f96730439d27a908295f826f1ae578230a0a9"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_original_v1_temp1_occurrence_frequency_4_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "91e37b6e51e7995ac7816a17f61a282dab5e7a24d0f8fd26a351d2a61678b9d2"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_train_original_v1_temp1_occurrence_frequency_5_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "35e5b27eda8b0aa73e6143d4a464f6f9cb9373bf13a20b56697c8133e2f01a93"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_val_greedy_occurrence_frequency_2_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "3c756e4d5c0e2a88ffeba7646e4389663ab9f8d958891cc2cb4e1effb740c5cd"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_val_greedy_occurrence_frequency_3_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "96f27545f2531f43854712161088d72c7a2acc8bdb016ba7f7ef54e05f53b18a"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_val_greedy_occurrence_frequency_4_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "793e8c92c11609a3fb89dcb346b1b587319f767d1fc959f7220a682ca844ffb4"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_val_greedy_occurrence_frequency_5_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "48b4c5529ad2034635056fa7efc221079520beb9b53fa181a6bb08ab8007e4ef"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_val_temp1_occurrence_frequency_2_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "0e2ebbb6bfa89df07af73e2f4fdb1e586b0ef8120fb92d5030f58d33c9a82f13"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_val_temp1_occurrence_frequency_3_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "91a3b1ba8d64b6bdd3d5fc062e207879b7d5ea40fd8e37fd614d34fc6084ce81"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_val_temp1_occurrence_frequency_4_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "97ffe049637841856209879f34fd69329a08e3f8afccc58cb2d9f7283544768b"
+    },
+    {
+      "path": "key-results/p005_reproduction/fig16_val_temp1_occurrence_frequency_5_original_v1_train.csv",
+      "row_count": 840,
+      "sha256": "b344a81430719de72e7fed54ac8a212ac34e243b26f7c144a1b81b51424791d0"
+    },
+    {
+      "path": "key-results/p005_reproduction/overlap_condition_summary.csv",
+      "row_count": 1872,
+      "sha256": "15116912f44245bd4f41ddbb8eaeb4eeac6f9fe302d01c0b8697010836738bf6"
+    },
+    {
+      "path": "key-results/p005_reproduction/overlap_per_run.csv",
+      "row_count": 11040,
+      "sha256": "4c718d8c2c152637d9d7b87019d1702cd296ae2bc26287182276060104ebed80"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s661/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "eddcc285159285bcdbc51cdddb74968cdf6ff1d81df8ac6b0c21b1fbebfa176e"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s661/manifest.json",
+      "row_count": 1,
+      "sha256": "723d7b6744d032b2c4c1ac24cb839a5b3c843128cdb519d89d4156a061fc7abb"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s662/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "50afb5987219c13ce5d0f9adca3e4d8852925de2b7187edba5d50b79d0081da0"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s662/manifest.json",
+      "row_count": 1,
+      "sha256": "393f6afd82de478b905726b6e4c9f5c8e33e0119f2795c4005e0ef7899e93f2a"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s663/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "2f6052a698ceb0e36f992db7fc02e1649031a985f473cb85d0d986a6a526c904"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s663/manifest.json",
+      "row_count": 1,
+      "sha256": "b58bc74a2448e3b09f98ff8e33c0696b81927969de7f41cd7b8c3b4151047469"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s664/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "e193c49a12f3d1d97b5aab018cd41c830af245cb8f51585ec848d423ed5c0a2a"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s664/manifest.json",
+      "row_count": 1,
+      "sha256": "83a113072a6b28f736274c1ccfb2c51487c5c46e5744c0edd3779105089838fe"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s665/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "c8a923064f5f88ed41c80c7df0668393fbb40e59cbf5127d51051134239d83c9"
+    },
+    {
+      "path": "key-results/p009_diagnostics/absent_ngrams/outputs/exp-20261109-ref-s665/manifest.json",
+      "row_count": 1,
+      "sha256": "3be42c15ab25d831c82b03a1259ffd3d92fef8f6ef916ab437df090d0c2639e5"
+    },
+    {
+      "path": "key-results/p012_backbone_control/preregistration.md",
+      "row_count": 66,
+      "sha256": "59ab99bb6b2c566819c61e346e1caa95838959fa876bb8799be27fe54e649333"
+    },
+    {
+      "path": "references/eval/aggregate_inputs_v1.yaml",
+      "row_count": 1,
+      "sha256": "d7fbcfbc2c15b944cd748214f4e3d2bed29c3e0df47ce088da693292ecca452d"
+    },
+    {
+      "path": "runs/eval-20261109-judge_c9_ours/final.jsonl",
+      "row_count": 5250,
+      "sha256": "dbb13feb5d95cef6f5243538c0ad7a2eb3d60221d0596f1f214fd921eb905068"
+    },
+    {
+      "path": "runs/eval-20261109-judge_c9_ours/items.jsonl",
+      "row_count": 5250,
+      "sha256": "391206d8142701bf3c3575424c86652f5335f72531bddad98713fffaab49b445"
+    },
+    {
+      "path": "runs/eval-20261109-judge_c9_ours/key.json",
+      "row_count": 5250,
+      "sha256": "31d1a6690adbef975f63cd14dcdfdf9b6b6ed6db0e9c0e32cf1dd2a07e7c5e12"
+    },
+    {
+      "path": "runs/eval-20261109-judge_c9_ours/report.json",
+      "row_count": 1,
+      "sha256": "50c2b7cb6bbc3a7bf6ee8efef1a3c02590069cb00b71c05cdab14628d7a70b2e"
+    },
+    {
+      "path": "runs/eval-20261109-judge_c9_ours/verdicts/claude-cli/claude-sonnet-5-5.json",
+      "row_count": 5250,
+      "sha256": "9bfede5433c6c600334371235e6124e6989ade131bcc2a3c8ee1e459aa7487ca"
+    },
+    {
+      "path": "runs/eval-20261109-judge_c9_ours/verdicts/gemini-3.8-flash-high.json",
+      "row_count": 5250,
+      "sha256": "2c90a6232e7aaabbf9a8fd3ccd098c5c906f6f0644a431a49a867b8f16f7e4f5"
+    },
+    {
+      "path": "runs/eval-20261109-judge_c9_ours/verdicts/gemini-4-argon-high__dual.json",
+      "row_count": 219,
+      "sha256": "05ae68047dee421e6e33fda9adb4b8113dc997f6cd5e02a276610cdbd863f91c"
+    },
+    {
+      "path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+      "row_count": 1890,
+      "sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+    },
+    {
+      "path": "runs/eval-20261109-judge_e1_ours/items.jsonl",
+      "row_count": 1890,
+      "sha256": "83c4748d7152fd2f7fa90a81985de1a8473d9fde50ef9b1e1c64abcdb6b95264"
+    },
+    {
+      "path": "runs/eval-20261109-judge_e1_ours/key.json",
+      "row_count": 1890,
+      "sha256": "0527fb3f8b9fc0f7d4de0412eb44081beb6168cc4cac8aed8458c65500974c81"
+    },
+    {
+      "path": "runs/eval-20261109-judge_e1_ours/report.json",
+      "row_count": 1,
+      "sha256": "206e04d9bb0906b19c395700cbb6a795418e97f16c318ee5ad922c6927ad3032"
+    },
+    {
+      "path": "runs/eval-20261109-judge_e1_ours/verdicts/claude-cli/claude-sonnet-5-5.json",
+      "row_count": 1890,
+      "sha256": "65609ace431fca85715fd0b7bc5e29ac48a6e6420337984ccdfec3285929e63d"
+    },
+    {
+      "path": "runs/eval-20261109-judge_e1_ours/verdicts/gemini-3.8-flash-high.json",
+      "row_count": 1890,
+      "sha256": "58bf64943a832bd34ab068ef5120922f8d9bd833988b2ae0eb3368e7b1631d1a"
+    },
+    {
+      "path": "runs/eval-20261109-judge_e1_ours/verdicts/gemini-4-argon-high__dual.json",
+      "row_count": 389,
+      "sha256": "f06a86bbfc39382596814527f4e7d4474ccfe088c1f530d02aad18ee8d61b810"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "b4d5bab3f2c3570f1595a91e47dc6739d52c0b0622d396d668eb51c6d0fe22db"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/train_cleaned_greedy/metrics.csv",
+      "row_count": 144908,
+      "sha256": "8fc5b789f79ff7067e2a4251fddf2979c884487bf9660eb9918413d19df66f83"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "2f6adad0ccd9d1c588b6f46aed5c4ce32cbb5e269d2a1d8f13a3651755117b1d"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/train_cleaned_temp1/metrics.csv",
+      "row_count": 166772,
+      "sha256": "8edad280f5559c70ee27bc3ca4ae15b9cb3f7c6ab7e65392b3d13f794bdfd719"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "259f1001dc87ce6f49ac22f0d41a83e6c5707ec012792d67bf431d9084ab600c"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/train_original_v1_greedy/metrics.csv",
+      "row_count": 142750,
+      "sha256": "07bc2f8cec1292bbc1269f2c628d4f87977956a0ed6efa8ececc22f28f2a9d48"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "b579ec8888bf1e1c9f898a7a5f7dc2c35b74c391ef0005dac754c9860f869593"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/train_original_v1_temp1/metrics.csv",
+      "row_count": 163232,
+      "sha256": "f51b6eab3c3d96ce25e6719f9444bc0eab4e8fa7ef9713a2609b63074d7f81ab"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "5fd2d304bfa4571006593568a613e9002ef9362545718e670bd1cc73247ca24d"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/val_greedy/metrics.csv",
+      "row_count": 141552,
+      "sha256": "bdbcdbb4224c135e1844375aaacf4acf796470a4080232ba95b9135cc8f1d995"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "715aa8fdc4e459230b2b8f267172baf681084e81893f348aabc25edf9eb34a2f"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s661/val_temp1/metrics.csv",
+      "row_count": 163778,
+      "sha256": "358d1d21aaa7f8ae6831bbec35f57abe2ffe5331150fbf04be9978a53e697a7c"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "5fdbbf6d3fd6faa9e77f4afe67d2ac464cc5843c70be3f99c4466b62afa2919e"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/train_cleaned_greedy/metrics.csv",
+      "row_count": 142008,
+      "sha256": "c117a96d44e43ce8f148ee42f421df648cda3ea3f7e52587524efba9bfecc728"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "cd89fd1979cce2b2a296678680e2515cf710b4fffe42d2d820445b50062a53ef"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/train_cleaned_temp1/metrics.csv",
+      "row_count": 165110,
+      "sha256": "ecd33930570aa4bb9b64bb2aa83902003fc1cf8e44fab712faa6c7385d2f397e"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "22b1ef684e8a8ec542f1a2374d8ce864b2c23d459553e8f369f4b1c831d812e5"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/train_original_v1_greedy/metrics.csv",
+      "row_count": 143036,
+      "sha256": "38123e7d1ec2abc303c14befe8ec04aaa5587a02c57c281539221cca96fa0378"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "ef66cf3091a7314590c6f58c7cb87c19e885ed211ef8ba3d1a34988372fb7bef"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/train_original_v1_temp1/metrics.csv",
+      "row_count": 157300,
+      "sha256": "a3a3e401950190ede2076022b821bc50f668375e5147d55ee0dcd09115d0bfec"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "fafe0647289de2848830b5de07de5be3779ecd4dccd664a4022162b02c86b309"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/val_greedy/metrics.csv",
+      "row_count": 142580,
+      "sha256": "2ebe2e50909eebe6425d2c4b52c4915512fe6395a09ae2111253b3dee5b03aa2"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "97942fb43ad07ce3c87217979d4adc01bbac2278c6eb54e837cd70ada36f1ff1"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s662/val_temp1/metrics.csv",
+      "row_count": 159374,
+      "sha256": "5d6c3b335293d069ae2daab2760010f971f65e8ed83785166dcf7d5997d26cba"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "8ce1f85bb5680f9d41e273cf3945cea15a2c2fe225c8b05ba5343eaec1ca4ccf"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/train_cleaned_greedy/metrics.csv",
+      "row_count": 144694,
+      "sha256": "95102e8d39ef4d1de77720fa3a3a6b9b064d20a7e0ea415424b042a02682e397"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "28499e428c72aeef6c957ceb72a690be0c75d44006b7b1da0256930b50157a8a"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/train_cleaned_temp1/metrics.csv",
+      "row_count": 154940,
+      "sha256": "59b1fff5caa0d571aa03909b0a5b13ea50e61235536966da74e5f0d27c5e4379"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "67b1a02d8c9ea02693dc73145c18d6159dcb1089197cd39a2d257c1ad0ff1ea6"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/train_original_v1_greedy/metrics.csv",
+      "row_count": 136838,
+      "sha256": "9e41a367dc5b2cd9f35aea986e54d753001bf6d5a6a1c69c9c39a77d6ddeb2b8"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "1bcaa631b32835c7a217bfdec0e171f4286242ad1418d3ded96827ccc1307153"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/train_original_v1_temp1/metrics.csv",
+      "row_count": 155822,
+      "sha256": "76f3b1985448857cb1939a6d45ec9a85eebcc7208e6b2db0eb456228c5e30e21"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "05943e0c59e24f7deabc07c189fd6e031a108714d07954c5a138722c9d057c2c"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/val_greedy/metrics.csv",
+      "row_count": 139954,
+      "sha256": "26711192a0e41bd96dc872c3ae84d558d09cfbba73b4b03e6a476d91a1e1b97e"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "57745f00de1e6d7808a2c5dc0412171bae2ddcdd910a775d4d42f4dc15ef32ac"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s663/val_temp1/metrics.csv",
+      "row_count": 158174,
+      "sha256": "362980d1f787c35a6b493ed4f7968cc952efdd4a65888328d57ecd4dc0d3f16e"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "b02093880c76f2bb2535c4260247a3675b38879c6262aaabbae87dfed2972807"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/train_cleaned_greedy/metrics.csv",
+      "row_count": 142328,
+      "sha256": "19c411ebab477bd99601182865af892c25fe24e87b684b515883dc586ed61af1"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "9cd7b6ed63ceda846602746c876a42b927ccb4d1fab56764f714300f5ea5e0fb"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/train_cleaned_temp1/metrics.csv",
+      "row_count": 157146,
+      "sha256": "cae1a4440016634ca570f859052bab1645961ae2957b9fb9e4a456bd8689de4b"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "1434b486a051f23fb9519c7bf0a305e243eb17790a3e0d76c845ccc4383fe008"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/train_original_v1_greedy/metrics.csv",
+      "row_count": 136586,
+      "sha256": "d53fb1a1aaaa6214846d39c78a4183b85e0c812eb6a12e886078556903a4fc0c"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "b750ec9f799342e65b7f74f12b9011fc01025a38acf91de969eb5fce737fef54"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/train_original_v1_temp1/metrics.csv",
+      "row_count": 152736,
+      "sha256": "ce0377027937474c7064c4fd88105287f72eb778aef6293f943535a750e57371"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "278466bed730af3e55e88a8786bfc664de121bcc626dbed9e682adf3fea95e17"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/val_greedy/metrics.csv",
+      "row_count": 140598,
+      "sha256": "62adcf4e0c98177d258ace087b02d4cabd435aa4b84dd3bf0b91a1c8ea4e5468"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "c8877daf150e9ff6a6e07b1969e6b41153fec8aaae832740df5eb5faee321d99"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s664/val_temp1/metrics.csv",
+      "row_count": 156634,
+      "sha256": "34c127ad2646c21016bc3f314cf22a6b6b7da179f3af635fe219bbbb8f051075"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "22edb5eb771a7d4f6586def1c8d63a0d819b81188796812b5f7b7315ac4b09b7"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/train_cleaned_greedy/metrics.csv",
+      "row_count": 142926,
+      "sha256": "288e6358ff7cc573f7f0b52e3b6f418f96fd012167425952e69afa575a091b52"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "8e9b213e9f693bdc9cc313f74d9679a85064e3f18ae1acc136cacc136d8ac591"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/train_cleaned_temp1/metrics.csv",
+      "row_count": 162406,
+      "sha256": "826847985c9cfe2beae49c4345f06e702ba1893416b52f0105e23169003ca30d"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "322de42a65a519eef639508762cc73f3920658d8778eb28abe6a9a6c898e6a84"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/train_original_v1_greedy/metrics.csv",
+      "row_count": 139246,
+      "sha256": "ed459913777852560a41e9be2e55f6102987fc5af413be855a1999123bd9c4f4"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "06749a81435b3306890f8774e8ee5c0d7053b815a7590c1f55923f7ff68930a5"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/train_original_v1_temp1/metrics.csv",
+      "row_count": 152560,
+      "sha256": "9bb0749a639237e55e54c324b430c4e9bc9f9163eec80904b015e0cb92350a61"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "034d293d91a5aa8ef4134f0c8ebbe0600333e0b460eb49762ed4ac2542f291a0"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/val_greedy/metrics.csv",
+      "row_count": 136950,
+      "sha256": "8ac1e8fecc705b7ab6086779bbea1ed282d93e689097262e9f40582ef4958bdd"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "5f452fbb57cb01f8a5e5fb4c6b6326bbba447bff90cd54e1d3aa6d469033ab2a"
+    },
+    {
+      "path": "runs/eval-20261109-overlap-ours/outputs/exp-20261109-ref-s665/val_temp1/metrics.csv",
+      "row_count": 159908,
+      "sha256": "48b503fa3e478dea954cce2598814c5d07a9e3a281467e7fa30ee2e377513128"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s661/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "ef76d2b1b01498d84be53fbcc4b8e50bf5c1e967250a3b038af0155f72e820a5"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s661/manifest.json",
+      "row_count": 1,
+      "sha256": "a3fa16e6ae38f6c93e9f3efb0e710b74f2cb6cb469f62d21fe2bd4c4e674655d"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s662/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "6dd208d87afe0e7e140848ff5fa78e50efaff713529398d7c8647d88d4badb52"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s662/manifest.json",
+      "row_count": 1,
+      "sha256": "ca805d3ff24fcba76c03bbac1cc3ad16da817f887ce3c770016f018ba5e367f7"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s663/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "a34bd29f66d164c34ea8eefa75e7f2d3cec9ca18cb149c617555f484566e1dd7"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s663/manifest.json",
+      "row_count": 1,
+      "sha256": "1b82b933575de4219ac23978a60b8bf945aa8c9ba5efdcaf9f21538205bd705f"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s664/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "394b986d6e26861643c24c62685b945b2a9050951345d5d82f2741d17c171b75"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s664/manifest.json",
+      "row_count": 1,
+      "sha256": "f15bcec9b5e7a25fbc2811badc402886568fe30b2d71e7b2630654bb76cf3abb"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s665/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "a7fa3fdb8dddf22b6818c011d8bcdcbcea8bfe8e56deb7b65f69b151902ba905"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-deep_backbone-s665/manifest.json",
+      "row_count": 1,
+      "sha256": "c3455f9af889b425f57294c74be018bf9ca52bfa81870f7401fbd789aa30b37b"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s661/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "02285b3e397b0d56e95c40b7f98ccc77f82d298e3982dcd918d4bff2804b190e"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s661/manifest.json",
+      "row_count": 1,
+      "sha256": "f3a627ab4d1e6f0716f76e7bf875d28b9010259829b1529b5550c51175859c84"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s662/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "89ca93652da64be18024d6db1580e3a94fbfa399fb05e1f5ea5189131a0262c1"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s662/manifest.json",
+      "row_count": 1,
+      "sha256": "068b0a3c4e984b5fe360fee0ee9af5ac1b0f5c89924403a2d1d8feaa729217d4"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s663/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "47051ae1983e3acb01ee94421bb85d241c061d451284253f15d56b81873b8436"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s663/manifest.json",
+      "row_count": 1,
+      "sha256": "8a1a1a45b849ddbf0053a9900396024194227d16f039095f7f0e41bd30bf1840"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s664/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "68afa8da9a8fbc7be0e72e385ae1357d64e11cbca5ebc526987e34f988e18050"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s664/manifest.json",
+      "row_count": 1,
+      "sha256": "a3fbf79d79a8c20dd2c9ac1c38a3a62eff4db5ae3473635989f36627b3f8bc75"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s665/absent_ngrams.csv",
+      "row_count": 96,
+      "sha256": "a09c16a3c27d8dfb5cb2fbe41c0f1ec3dd86c1da699c7504eabe67ce383f5c28"
+    },
+    {
+      "path": "runs/eval-20261116-absent-p012/exp-20261116-shallow_backbone-s665/manifest.json",
+      "row_count": 1,
+      "sha256": "6e41f01d7de55bc3b52663dbff2130e8cf264d0a1aad80df1ed4a3f648eaf41a"
+    },
+    {
+      "path": "runs/eval-20261116-judge_c9_p012/final.jsonl",
+      "row_count": 2250,
+      "sha256": "c37d8a8edacb95c385ec29260913c0d4a76a445c07550f118a4a7b3b7dc5b7e6"
+    },
+    {
+      "path": "runs/eval-20261116-judge_c9_p012/items.jsonl",
+      "row_count": 2250,
+      "sha256": "73582328ac75d1dee3694fea670010dea6f34eb572375d07f56d876e1e44c061"
+    },
+    {
+      "path": "runs/eval-20261116-judge_c9_p012/key.json",
+      "row_count": 2250,
+      "sha256": "52d3d47dd26ac9125b970e72dee50ed1dd163529d76593204955c555f9fd0bba"
+    },
+    {
+      "path": "runs/eval-20261116-judge_c9_p012/report.json",
+      "row_count": 1,
+      "sha256": "1506fec5040a65131a5013b584e1479505344bce9ab7c457eb4d0c20255b1565"
+    },
+    {
+      "path": "runs/eval-20261116-judge_c9_p012/verdicts/claude-cli/claude-sonnet-5-5.json",
+      "row_count": 2250,
+      "sha256": "cc8357af3f759a93a7a09e747c76a48cc091eeea2a3930a8c70fa6645a5b7d36"
+    },
+    {
+      "path": "runs/eval-20261116-judge_c9_p012/verdicts/gemini-3.8-flash-high.json",
+      "row_count": 2250,
+      "sha256": "63e38afe120ff694c73c096defe1541e7f9f11feca25c4f2df05706928d66d0a"
+    },
+    {
+      "path": "runs/eval-20261116-judge_c9_p012/verdicts/gemini-4-argon-high__dual.json",
+      "row_count": 70,
+      "sha256": "5125ad4c644249d9639ff9268caf94f539df0a7a45265d9375689ec9b84c7513"
+    },
+    {
+      "path": "runs/eval-20261116-judge_e1_p012/final.jsonl",
+      "row_count": 810,
+      "sha256": "44fa76215bb5ca53308876615c55ca7786e0abff64118bbac60a67369ad4ca9b"
+    },
+    {
+      "path": "runs/eval-20261116-judge_e1_p012/items.jsonl",
+      "row_count": 810,
+      "sha256": "f5000ff4773730e476c68e5cbc4b61d5bcb7a779bb6151ce36bedfc0751d13d4"
+    },
+    {
+      "path": "runs/eval-20261116-judge_e1_p012/key.json",
+      "row_count": 810,
+      "sha256": "8865d20c517ecd50075475e6b0df403e889d8fe5d782b4e13545817685afd9bb"
+    },
+    {
+      "path": "runs/eval-20261116-judge_e1_p012/report.json",
+      "row_count": 1,
+      "sha256": "be6b6afa2d984fc973703ae779741fa853dcbabdf40f56c7c240a19dfc9afcc6"
+    },
+    {
+      "path": "runs/eval-20261116-judge_e1_p012/verdicts/claude-cli/claude-sonnet-5-5.json",
+      "row_count": 810,
+      "sha256": "4074a80f19bd093ec0e218d2a46284d2f16b0e469cfe3b65d4f3e912c4bef8a5"
+    },
+    {
+      "path": "runs/eval-20261116-judge_e1_p012/verdicts/gemini-3.8-flash-high.json",
+      "row_count": 810,
+      "sha256": "a243430afab2e19f78f29055d88f4aa78db52bc074648d0502ba400888df212d"
+    },
+    {
+      "path": "runs/eval-20261116-judge_e1_p012/verdicts/gemini-4-argon-high__dual.json",
+      "row_count": 179,
+      "sha256": "091c61b21d48d5c39d931e70cd57f94428c032ff31bee3e0a52e89c3633d7e24"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "e70f12a624933d27f78118482872e530995f767c96312c839f97b602afa9b6e5"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/train_cleaned_greedy/metrics.csv",
+      "row_count": 144222,
+      "sha256": "4211bff6ce832086413ad2a0e6ffd60071e81966a265e33cfc824f67a31a21dc"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "40f51de3aed9033167f88b72104bf9a2a1d3b17788c62d23ab772f120e35e3a1"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/train_cleaned_temp1/metrics.csv",
+      "row_count": 167536,
+      "sha256": "a399cb16cca87750d4c69973581ce42f17bef70f5eb2f757fc112c02b6878fcd"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "a5dc5f85a71dcc5c1d75529c07ac03ce168d8564bf66da7dacff43bcbea46308"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/train_original_v1_greedy/metrics.csv",
+      "row_count": 135802,
+      "sha256": "21c84cad4cbbf613de5d6a4b9e78beb8d3a8bec433cb4c1847959e23d70dd260"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "92bc04c6f559c0d2ee31a85faa4f83c4a4836613deed9d9d87de9d6d0fddabe6"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/train_original_v1_temp1/metrics.csv",
+      "row_count": 163100,
+      "sha256": "7704d4afdb7162a81897eb7a28d4b4aec4eda09ba1dca47e7dd4609d7b8c65d0"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "9c84dfd06adf2c5c6736f2baed3e4aa2010447a1fa5a4ff89c90a2bab349dcee"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/val_greedy/metrics.csv",
+      "row_count": 138468,
+      "sha256": "512e71929960cd16baa9ec6f173e8b81aab0835d4f2d0afb239335e7c1a28749"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "9a51f7fe18594f1d85201f375cb8c678d09754faf5f81a7f88927cbd139c6cf0"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s661/val_temp1/metrics.csv",
+      "row_count": 163662,
+      "sha256": "4cfeb0665f8adab41fb4348c7ab0b5b0a83243c171f6da1396939f1d07863e77"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "564b1dacaa75139f52adffbd9266839e6e49f8fa3e9e27b23783b8b20d0b24ad"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/train_cleaned_greedy/metrics.csv",
+      "row_count": 142234,
+      "sha256": "3fb2f30751ab30ee57a6d48b1821db357fbbee07bd26fdb8ef200758048e8a8b"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "33eed4c8fdf071bce514e86f1b4d68acef2eb5c9771c3de0a9bf4054f2238da1"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/train_cleaned_temp1/metrics.csv",
+      "row_count": 164308,
+      "sha256": "f0fc50835c37be750c58a5779f64cb5357636bc7c0aefa4aa43dc22163d44a47"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "707f0693eab0e948bda51ea2311c5ca81950292db4ac68b8828352778a7b780f"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/train_original_v1_greedy/metrics.csv",
+      "row_count": 138884,
+      "sha256": "bb518bd38c24155a7eb545b9f324fd7bcc292d38804b2445bfa81a32241e0243"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "63625cb656c37f5175776f1da6e7c959c24aca78133215dea0c009bab82a73a8"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/train_original_v1_temp1/metrics.csv",
+      "row_count": 158910,
+      "sha256": "24cd850c9b023c9114a57307f9fad2b250b5cb18ad99daefaa002f3ceab8b4eb"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "839e98cbe072d59b2d7e9c7fb65688c46553ec15f076043330a581618b00d2ad"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/val_greedy/metrics.csv",
+      "row_count": 142452,
+      "sha256": "6f4158dd635f5f691fca778228cf73ca93ff58a18489c0d2b96e505b4c486f65"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "e74923e33eaf68ed4524ffa5e0225b0f1da029b19399d1523f6b79bcb12b06f7"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s662/val_temp1/metrics.csv",
+      "row_count": 157606,
+      "sha256": "5a27d8e35ff66f277ede0c035d41dad3d38a0e96a97b5d4a83b1af29f7619852"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "cb89fe6f5bfc3f5868f0db88d4e46471448a40702ec627859e3d4bea6fc493ef"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/train_cleaned_greedy/metrics.csv",
+      "row_count": 142920,
+      "sha256": "26d27f0bb835ee3e6a2223ee4daf00f13de557b7187e5fe3337248bcf8ee3d38"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "6a4978ef59230ad39dbcc0bc36defe7ee7290ffdf8a1c6dbc3089b88987f046b"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/train_cleaned_temp1/metrics.csv",
+      "row_count": 164514,
+      "sha256": "9dda53ce44d3a411bb6d3e06aae881d38eb1ed69e429e545fa497da37d7ddc5a"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "9628738f1afef8b17a2ed317556dd4af342bb6ba022b225336dc15d85fdd6af1"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/train_original_v1_greedy/metrics.csv",
+      "row_count": 139234,
+      "sha256": "c1605d9034f05698b25160c099b03b5f1184f50bd6944acd1ffa3011dba0d2d0"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "6ac819ca8890547b14e4d465d9942cda4e2eb18bd951d9a9252807f60a0d9976"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/train_original_v1_temp1/metrics.csv",
+      "row_count": 163048,
+      "sha256": "5d85d300e0b3e13e4be256b2e035fb79231393049016a1b8aee1de81819ae32b"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "9caceb590c0025db684cf9633ddb09453eb07012cc7f52cece2d054cebd37d51"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/val_greedy/metrics.csv",
+      "row_count": 140310,
+      "sha256": "431af78399dbfab7f307aa901eb30a16dcccc2ef2f87e1902614ef1d60cf3288"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "6ff8f80114495e795b3640769010cc07db8017ede3d36069c3d2259e51a45ad9"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s663/val_temp1/metrics.csv",
+      "row_count": 158756,
+      "sha256": "d730f1d2572c5d509e9b2eea4dc8a3ab8f2813891d647989391b1c02496d0c94"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "41a4a2418a97f0463d10618b55444e1a21b73209afa587fc170881292bd78096"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/train_cleaned_greedy/metrics.csv",
+      "row_count": 140828,
+      "sha256": "afa403e03dfb36540b16123db604a7bdf5a8782cc2f6cf2ea0626fdc211d0e3c"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "c68162e8d18f4f0d80fc6cc08a8381a27f59e7fc254c6c063bbce5e150b70a22"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/train_cleaned_temp1/metrics.csv",
+      "row_count": 163300,
+      "sha256": "8199a75184cc38130e2ff5c4edc2e560839d656341d1e1cff8b868f6d5213db6"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "19a6c355defe50589fc010d604512afb22975971caef576e19e7f53ae6b5c571"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/train_original_v1_greedy/metrics.csv",
+      "row_count": 140158,
+      "sha256": "98d6db3241a474e8ba5e09025796c8ac6fb42cb3e84dec31a560544cb2b0e4e4"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "e08d5534a42caca38aee4709e944891c541460b7dbf2aa3fd82c6ad58203d830"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/train_original_v1_temp1/metrics.csv",
+      "row_count": 164012,
+      "sha256": "05a0367c1fe55da908a2593b887875ccbf479d1951a9af496cd1b420484f8183"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "5bef05899d1e34a9ceebbc82f3f8ba2212812a1d2f53197c4d90f424a71d8e8b"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/val_greedy/metrics.csv",
+      "row_count": 139830,
+      "sha256": "8b629fa009f828451637cfc038576ba0e459c85030cc2a041f8ce5d41666bf07"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "c089795bcb3e0879fae350e9c795256861cc47a3b0ccbdb84f6d1d9b458b0781"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s664/val_temp1/metrics.csv",
+      "row_count": 161156,
+      "sha256": "8436b35634ef042c72f5036f49f4b1eeaccf7664a9f9794b77e011ad90eaee1a"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "f51fe2c8730f0222eb19e30c937a356d3bb2a51f52d97a14e1f9547fd2df679f"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/train_cleaned_greedy/metrics.csv",
+      "row_count": 141284,
+      "sha256": "8a25ef016b463aed7aac0612cba14551bb5629bdb90d0265680777f161649d30"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "ebc8bae42849c8f509fa2a11ca7df1b629df3511d32081033a3c4bbe2e18172f"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/train_cleaned_temp1/metrics.csv",
+      "row_count": 164868,
+      "sha256": "88bdf1a6cd0ab084d8759da13509ae8c3c8715f78af387d5874e92221b7c7e5c"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "4cb6ea64928c8dabb5ed70dfc1e369ebc704609301eec8cef8849fea5ff7a274"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/train_original_v1_greedy/metrics.csv",
+      "row_count": 142298,
+      "sha256": "3da93b85b4eee22f863c6448e328247a19df041eafc4ad37a32a5fad51f3ab4f"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "534bb2e186c004702204cf2f3d0e28793f5c7e84bc020621c3bb4c987bd7519c"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/train_original_v1_temp1/metrics.csv",
+      "row_count": 157190,
+      "sha256": "befa70bd2224e31cb1990392fd6afa755caf83a3c5e5b25416b208cb44e60888"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "1940908721eacb501856abd6c5dcd9f26690f3421655d0b3309a09fb6abee95c"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/val_greedy/metrics.csv",
+      "row_count": 139546,
+      "sha256": "47c6f93b372b01448357dd4c1d2f4d20307ac244216a73b7ea902d6af1044d2a"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "3c1227da84c09aa56711ed559eebdc730de601750c3884846ece4af227cc8bac"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-deep_backbone-s665/val_temp1/metrics.csv",
+      "row_count": 158132,
+      "sha256": "ef0781816cb8eb65bff08d7fe81900e7785fd63434ef828fec0d26620997581a"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "a03eeaf45ed04dda93f67079bc71fbd16d8d325447ad72de6ae7a74edfe2180e"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/train_cleaned_greedy/metrics.csv",
+      "row_count": 144034,
+      "sha256": "fe92a58a29557a577f643d939df59e9e2d94d83907d1edc5b8667a59beb0c5c8"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "fe220843f33769444809a0d90b27d5133d26c420fc7aa24404ef501cbb7cee21"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/train_cleaned_temp1/metrics.csv",
+      "row_count": 160754,
+      "sha256": "d4750c1db208bebc7fa996f6b46ad49a64617f5910e61ad2aa2802eac5dda032"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "e458a81b45d0f255e9a53745e682691dea2a46070adc506c91de092f2ce1cfb4"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/train_original_v1_greedy/metrics.csv",
+      "row_count": 140152,
+      "sha256": "2492029463e924aa9fbfbf5e81e22b49db71b901e4a90f2cd37573d3c3e5f1d2"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "4699729f93dc78a79aaf04a2be9501324a801bb2e72a3e3c162fae8f29ac1c2b"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/train_original_v1_temp1/metrics.csv",
+      "row_count": 155686,
+      "sha256": "2c44214757e94c7708e7612e3949e68cdd17d0f31a82cc0c8eeede2ab87e59cf"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "3da19aebd98348dd7dde2d0a698a262c1924bd88a0dafdd0f638f35d4009129a"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/val_greedy/metrics.csv",
+      "row_count": 141998,
+      "sha256": "84b140cfd5c8d96d03eb6458119b5f9b1d4305467e95e6ecd26f4d79adb9546a"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "ffdef745c7d7020c181d2b47670d85cb9099c3f3f6e89a16163ab09ffaa9395d"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s661/val_temp1/metrics.csv",
+      "row_count": 161692,
+      "sha256": "3284548f45ec177ae59cf14073e75472f444f31f596de3b0000fabdedf50a477"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "058d32e864ab0859135ca5810c53e02da60f717ff6697463d8af5b8bc0836041"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/train_cleaned_greedy/metrics.csv",
+      "row_count": 143574,
+      "sha256": "9a3178b4921cfbfb30ea91b23546e7b956dde975031249ea4051fcd69d892fe7"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "115e5363dfe0dc526ce49bd86114f24ef3def574633203000b0fd7a97e03f5c1"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/train_cleaned_temp1/metrics.csv",
+      "row_count": 167400,
+      "sha256": "bf83c52cff6bf2f537dd7431a7156c67bcc73c352404e1b0b13e9c55e65fb79b"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "8e960385d244948655f13956de9dcb0dcdb106bf569d9d00c60695f3d3a0a4ec"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/train_original_v1_greedy/metrics.csv",
+      "row_count": 136676,
+      "sha256": "620e801d178fc7cc9a6f94f257eb3e298b06453aa9331ff8033acd1f8d73def4"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "7784649c6adbb3aed2a160f4858f486caa3c788e365d6550e0dd737514c24e2f"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/train_original_v1_temp1/metrics.csv",
+      "row_count": 160754,
+      "sha256": "d01a93e3f1805df455a5e878fcda5739425904da7f5c156a3ab2f55e261a93e6"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "7672214735ce2013ddfbcbaf55a3a895a03c8682b3eaf110c4010f7f18e99d85"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/val_greedy/metrics.csv",
+      "row_count": 145192,
+      "sha256": "5135371b2bd43d34af602ae835ab708406a9d89641fd1a0cb02c9662cb54eb56"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "20655a0c543299907cc2cc33401a1761a1fd8c232a97fe7ff40394459e5a6d1b"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s662/val_temp1/metrics.csv",
+      "row_count": 158300,
+      "sha256": "6433c33efb9c91dd87760380647ec4ac1e43b6c1da95be0b0cea9575d08a479e"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "fc5e1ec457138491618fff311749b4779f51e035b573ca25f2cdc38032d8c36d"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/train_cleaned_greedy/metrics.csv",
+      "row_count": 143538,
+      "sha256": "fc4f14d6cc6f2a4cda75fafb176832f12c6883c7c322fa82fd9a8018e257ddf0"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "27cf4c1ab1e28724c84ad5be22115e529ada11d572f8dfbfeb1a106ee323582c"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/train_cleaned_temp1/metrics.csv",
+      "row_count": 159400,
+      "sha256": "7bd093cb07a54ce499029abb74492b5c751117c0fc7a1b642e1fa1cb8d1ee2e2"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "3e297cfdba1119a6a2396441e5a0356d373427e377b49cac252302d9abd97b1d"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/train_original_v1_greedy/metrics.csv",
+      "row_count": 139618,
+      "sha256": "f454a37c80ecd770592c1163b56b089747c9c5ec66fecc6dcfaa178b27037759"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "36a7817057e2f1e1ef53e5c898bec8b6d6d170e5549be61b8339e52c34902a18"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/train_original_v1_temp1/metrics.csv",
+      "row_count": 156784,
+      "sha256": "2ab866a5096df7bdaa4d1ed920220b63bff21cf272da0b244cc9cb967b804f93"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "edd8c37ed18f006360589d9c41ee0ff8c7e77047a6460ef5ed6f7278fe46003e"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/val_greedy/metrics.csv",
+      "row_count": 138048,
+      "sha256": "da18350b36b0b2593c46bc54630e60032a8dd7cf619a5bd859a48b434f594708"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "b17ade35cbd98dba82da861ea358ed7fc78c75ed1ec8af910a0022cfdfe8ee88"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s663/val_temp1/metrics.csv",
+      "row_count": 153544,
+      "sha256": "46e2924d85dceaf3a3a1b0ada05326807d8de32dc4ef6fd54c55f0e29fe6d0bd"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "18090faccf01ebc9a531006757dd63ccfbcf9c8e4a88af510fc5e347439569e4"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/train_cleaned_greedy/metrics.csv",
+      "row_count": 148064,
+      "sha256": "8dbe2c369f6918d81b14de30a3ecf035f7833509b159655fd6b7c341015fd6e6"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "6f648eb75f0bf368ca91e8a4d08082ded0f2f93cf93bfdde011f84acaab85402"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/train_cleaned_temp1/metrics.csv",
+      "row_count": 161446,
+      "sha256": "44b3b3e573e794677454cc8793f22b15f911ea2edb34fc95308747a723e909a4"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "29a06e83cd698259f2f6a2872c915603a7001b4f40dafca94e10d2894b2a07fb"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/train_original_v1_greedy/metrics.csv",
+      "row_count": 142020,
+      "sha256": "eb7993cac7b8b657f39c5d85c493581f4ca9025fde38b563469688e5d6fa99d2"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "dd81fc00a2dd308376b0954a76f6569fc935a13effe8bcca86d09873d167d3da"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/train_original_v1_temp1/metrics.csv",
+      "row_count": 157792,
+      "sha256": "c9accc2ff4788101825a11880296c292bf9bdf0841fe5e9bfb40527bf0fe0f6d"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "f43a18a9917f2a23feee6c9140191856779d8ff678fb67c802b79aced382875d"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/val_greedy/metrics.csv",
+      "row_count": 142386,
+      "sha256": "a699b822a93058c08f3244d9594e321a5087eb38ddeb46ac89124954834d5873"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "e37ba9ff5fe4fdf8208273b2593cf35e2a37efd06df1cfae0f682a9bfa52b6c5"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s664/val_temp1/metrics.csv",
+      "row_count": 160012,
+      "sha256": "30c267758816d6a5bd6fd028072ac9d57ff9cc06a0ac81659ed3d2c09a87fe25"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/train_cleaned_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "81fa44d8a74ddc4b1cee548d6b03e00e080e0f14909832060614c4df82f9c664"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/train_cleaned_greedy/metrics.csv",
+      "row_count": 140210,
+      "sha256": "53e657e5820d164cf51fce9b57adf62f9ef488855cf4889abcd3685dae1ca14f"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/train_cleaned_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "f3fb5a6328f13d1ec5d4bff96aaccba329964f8715707173ccfec31681edd604"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/train_cleaned_temp1/metrics.csv",
+      "row_count": 164438,
+      "sha256": "958619c13c0dc5f99b281427175569b9b768894654348cd8f60904878b367f73"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/train_original_v1_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "0dc9d60e34a4a1c84d74408d59b1848b64e12adcc6d9e77dea4d0029828f3756"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/train_original_v1_greedy/metrics.csv",
+      "row_count": 138980,
+      "sha256": "4818a70b4d9221c86fd5df24e361a8b50ee2163236fab600246a7ae0db6f6b10"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/train_original_v1_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "5b4392bca8737d339e4cf76580ce3f02466eacc9f31e9f2d1762dcdd393a3e12"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/train_original_v1_temp1/metrics.csv",
+      "row_count": 157544,
+      "sha256": "855ddea5b9a0c8ec2df72aedc1871eb1bbae66f87b30d32b8d0dec15a74d4dfe"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/val_greedy/manifest.json",
+      "row_count": 1,
+      "sha256": "d08746be703f75a5e861bd983fc1cf113846473e2a530d6eec28ede33046f96a"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/val_greedy/metrics.csv",
+      "row_count": 142706,
+      "sha256": "880ba866ce5b4822f2d02382a5933cdc1f43a606042d4c806b87378de1285694"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/val_temp1/manifest.json",
+      "row_count": 1,
+      "sha256": "d8acc7356b50e9f741bba04edf84081d39ff7fef0c1bdbc93d314f9414a552b4"
+    },
+    {
+      "path": "runs/eval-20261116-overlap-p012/exp-20261116-shallow_backbone-s665/val_temp1/metrics.csv",
+      "row_count": 154028,
+      "sha256": "9ca658e782de1bd3cbb950b4956d3509d836d17da608ac14039170db2ea9ef99"
+    }
+  ],
+  "outputs": [
+    "cohort_e1_per_run.csv",
+    "cohort_e1_summary.csv",
+    "cohort_c9_per_run.csv",
+    "cohort_c9_summary.csv",
+    "cohort_contrasts.csv",
+    "cohort_reliability.csv",
+    "regrade_e1_transitions.csv",
+    "regrade_e1_summary.csv",
+    "regrade_c9_summary.csv",
+    "cohort_overlap_per_run.csv",
+    "cohort_overlap_summary.csv",
+    "cohort_absent_per_run.csv",
+    "cohort_absent_summary.csv",
+    "cohort_summary.json",
+    "cohort_summary.md",
+    "cohort_manifest.json"
+  ],
+  "schema_version": 1,
+  "status": "complete"
+}

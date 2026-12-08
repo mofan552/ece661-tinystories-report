@@ -1,0 +1,94 @@
+released_1m --sets e1_paper
+released_1m --sets e1_paper --vocab-mask top10k
+released_1m --sets e1_paper --bos
+released_1m --sets e1_paper --bos --vocab-mask top10k
+released_1m --sets e1_paper_ascii
+released_1m --sets e1_paper_ascii --vocab-mask top10k
+released_1m --sets e1_paper_ascii --bos
+released_1m --sets e1_paper_ascii --bos --vocab-mask top10k
+released_3m --sets e1_paper
+released_3m --sets e1_paper --vocab-mask top10k
+released_3m --sets e1_paper --bos
+released_3m --sets e1_paper --bos --vocab-mask top10k
+released_3m --sets e1_paper_ascii
+released_3m --sets e1_paper_ascii --vocab-mask top10k
+released_3m --sets e1_paper_ascii --bos
+released_3m --sets e1_paper_ascii --bos --vocab-mask top10k
+released_8m --sets e1_paper
+released_8m --sets e1_paper --vocab-mask top10k
+released_8m --sets e1_paper --bos
+released_8m --sets e1_paper --bos --vocab-mask top10k
+released_8m --sets e1_paper_ascii
+released_8m --sets e1_paper_ascii --vocab-mask top10k
+released_8m --sets e1_paper_ascii --bos
+released_8m --sets e1_paper_ascii --bos --vocab-mask top10k
+released_28m --sets e1_paper
+released_28m --sets e1_paper --vocab-mask top10k
+released_28m --sets e1_paper --bos
+released_28m --sets e1_paper --bos --vocab-mask top10k
+released_28m --sets e1_paper_ascii
+released_28m --sets e1_paper_ascii --vocab-mask top10k
+released_28m --sets e1_paper_ascii --bos
+released_28m --sets e1_paper_ascii --bos --vocab-mask top10k
+released_33m --sets e1_paper
+released_33m --sets e1_paper --vocab-mask top10k
+released_33m --sets e1_paper --bos
+released_33m --sets e1_paper --bos --vocab-mask top10k
+released_33m --sets e1_paper_ascii
+released_33m --sets e1_paper_ascii --vocab-mask top10k
+released_33m --sets e1_paper_ascii --bos
+released_33m --sets e1_paper_ascii --bos --vocab-mask top10k
+released_1layer_21m --sets e1_paper
+released_1layer_21m --sets e1_paper --vocab-mask top10k
+released_1layer_21m --sets e1_paper --bos
+released_1layer_21m --sets e1_paper --bos --vocab-mask top10k
+released_1layer_21m --sets e1_paper_ascii
+released_1layer_21m --sets e1_paper_ascii --vocab-mask top10k
+released_1layer_21m --sets e1_paper_ascii --bos
+released_1layer_21m --sets e1_paper_ascii --bos --vocab-mask top10k
+released_2layers_33m --sets e1_paper
+released_2layers_33m --sets e1_paper --vocab-mask top10k
+released_2layers_33m --sets e1_paper --bos
+released_2layers_33m --sets e1_paper --bos --vocab-mask top10k
+released_2layers_33m --sets e1_paper_ascii
+released_2layers_33m --sets e1_paper_ascii --vocab-mask top10k
+released_2layers_33m --sets e1_paper_ascii --bos
+released_2layers_33m --sets e1_paper_ascii --bos --vocab-mask top10k
+gpt2_xl --sets e1_paper
+gpt2_xl --sets e1_paper --vocab-mask top10k
+gpt2_xl --sets e1_paper --bos
+gpt2_xl --sets e1_paper --bos --vocab-mask top10k
+gpt2_xl --sets e1_paper_ascii
+gpt2_xl --sets e1_paper_ascii --vocab-mask top10k
+gpt2_xl --sets e1_paper_ascii --bos
+gpt2_xl --sets e1_paper_ascii --bos --vocab-mask top10k
+exp-20261109-ref-s661 --sets e1_paper_ascii
+exp-20261109-ref-s661 --sets e1_paper
+exp-20261109-deep_narrow-s661 --sets e1_paper_ascii
+exp-20261109-deep_narrow-s661 --sets e1_paper
+exp-20261109-shallow_wide-s661 --sets e1_paper_ascii
+exp-20261109-shallow_wide-s661 --sets e1_paper
+exp-20261109-ref-s662 --sets e1_paper_ascii
+exp-20261109-ref-s662 --sets e1_paper
+exp-20261109-deep_narrow-s662 --sets e1_paper_ascii
+exp-20261109-deep_narrow-s662 --sets e1_paper
+exp-20261109-shallow_wide-s662 --sets e1_paper_ascii
+exp-20261109-shallow_wide-s662 --sets e1_paper
+exp-20261109-ref-s663 --sets e1_paper_ascii
+exp-20261109-ref-s663 --sets e1_paper
+exp-20261109-deep_narrow-s663 --sets e1_paper_ascii
+exp-20261109-deep_narrow-s663 --sets e1_paper
+exp-20261109-shallow_wide-s663 --sets e1_paper_ascii
+exp-20261109-shallow_wide-s663 --sets e1_paper
+exp-20261109-ref-s664 --sets e1_paper_ascii
+exp-20261109-ref-s664 --sets e1_paper
+exp-20261109-deep_narrow-s664 --sets e1_paper_ascii
+exp-20261109-deep_narrow-s664 --sets e1_paper
+exp-20261109-shallow_wide-s664 --sets e1_paper_ascii
+exp-20261109-shallow_wide-s664 --sets e1_paper
+exp-20261109-ref-s665 --sets e1_paper_ascii
+exp-20261109-ref-s665 --sets e1_paper
+exp-20261109-deep_narrow-s665 --sets e1_paper_ascii
+exp-20261109-deep_narrow-s665 --sets e1_paper
+exp-20261109-shallow_wide-s665 --sets e1_paper_ascii
+exp-20261109-shallow_wide-s665 --sets e1_paper

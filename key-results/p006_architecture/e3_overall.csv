@@ -1,0 +1,16 @@
+model,condition,seed,family,metric,value,units,target_count,story_count,status
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e3/all/all/all,1.5238872970494983,nats/token,4619045,21990,complete
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e3/all/all/all,1.5259292775887656,nats/token,4619045,21990,complete
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e3/all/all/all,1.5252529473083722,nats/token,4619045,21990,complete
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e3/all/all/all,1.5193324594153121,nats/token,4619045,21990,complete
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e3/all/all/all,1.51996862987912,nats/token,4619045,21990,complete
+exp-20261109-ref-s661,ref,661,ours,e3/all/all/all,1.5348184527321125,nats/token,4619045,21990,complete
+exp-20261109-ref-s662,ref,662,ours,e3/all/all/all,1.5414455802011022,nats/token,4619045,21990,complete
+exp-20261109-ref-s663,ref,663,ours,e3/all/all/all,1.5364036288886556,nats/token,4619045,21990,complete
+exp-20261109-ref-s664,ref,664,ours,e3/all/all/all,1.535616994422007,nats/token,4619045,21990,complete
+exp-20261109-ref-s665,ref,665,ours,e3/all/all/all,1.5336805551796961,nats/token,4619045,21990,complete
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e3/all/all/all,1.579258483084707,nats/token,4619045,21990,complete
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e3/all/all/all,1.5803355455510826,nats/token,4619045,21990,complete
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e3/all/all/all,1.576092785413435,nats/token,4619045,21990,complete
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e3/all/all/all,1.5753869035698937,nats/token,4619045,21990,complete
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e3/all/all/all,1.5775895233755028,nats/token,4619045,21990,complete

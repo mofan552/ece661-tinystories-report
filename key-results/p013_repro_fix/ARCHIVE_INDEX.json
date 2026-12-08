@@ -1,0 +1,727 @@
+{
+ "commit_sha": "c46546461dec0d193ed90644e3377e07395c0871",
+ "files": [
+  "aggregate/p013_author_agreement.csv",
+  "aggregate/p013_crossed_display.csv",
+  "aggregate/p013_own_contrasts.csv",
+  "aggregate/p013_own_e1.csv",
+  "aggregate/p013_reconciliation.csv",
+  "aggregate/p013_released_contrasts.csv",
+  "aggregate/p013_released_fourway.csv",
+  "aggregate/p013_reliability.csv",
+  "aggregate/p013_summary.json",
+  "aggregate/p013_summary.md",
+  "aggregate/p013_transition_pairs.csv",
+  "aggregate/p013_transitions.csv",
+  "census/byte_identity.csv",
+  "census/census_cells.csv",
+  "census/census_summary.csv",
+  "census/census_v1_v2_diff.csv",
+  "census/consistency_check.json",
+  "census/own_ascii.csv",
+  "census/pdf_regeneration.csv",
+  "census/sign_test.json",
+  "census/typography_only.csv",
+  "comparison/compare_runs.csv",
+  "likelihood/as_printed_B1_bos_off_full/gate.json",
+  "likelihood/as_printed_B1_bos_off_full/per_cell.csv",
+  "likelihood/as_printed_B1_bos_off_full/per_column.csv",
+  "likelihood/as_printed_B1_bos_off_top10k/gate.json",
+  "likelihood/as_printed_B1_bos_off_top10k/per_cell.csv",
+  "likelihood/as_printed_B1_bos_off_top10k/per_column.csv",
+  "likelihood/as_printed_B1_bos_on_full/gate.json",
+  "likelihood/as_printed_B1_bos_on_full/per_cell.csv",
+  "likelihood/as_printed_B1_bos_on_full/per_column.csv",
+  "likelihood/as_printed_B1_bos_on_top10k/gate.json",
+  "likelihood/as_printed_B1_bos_on_top10k/per_cell.csv",
+  "likelihood/as_printed_B1_bos_on_top10k/per_column.csv",
+  "likelihood/as_printed_B2_bos_off_full/gate.json",
+  "likelihood/as_printed_B2_bos_off_full/per_cell.csv",
+  "likelihood/as_printed_B2_bos_off_full/per_column.csv",
+  "likelihood/as_printed_B2_bos_off_top10k/gate.json",
+  "likelihood/as_printed_B2_bos_off_top10k/per_cell.csv",
+  "likelihood/as_printed_B2_bos_off_top10k/per_column.csv",
+  "likelihood/as_printed_B2_bos_on_full/gate.json",
+  "likelihood/as_printed_B2_bos_on_full/per_cell.csv",
+  "likelihood/as_printed_B2_bos_on_full/per_column.csv",
+  "likelihood/as_printed_B2_bos_on_top10k/gate.json",
+  "likelihood/as_printed_B2_bos_on_top10k/per_cell.csv",
+  "likelihood/as_printed_B2_bos_on_top10k/per_column.csv",
+  "likelihood/as_printed_B3_bos_off_full/gate.json",
+  "likelihood/as_printed_B3_bos_off_full/per_cell.csv",
+  "likelihood/as_printed_B3_bos_off_full/per_column.csv",
+  "likelihood/as_printed_B3_bos_off_top10k/gate.json",
+  "likelihood/as_printed_B3_bos_off_top10k/per_cell.csv",
+  "likelihood/as_printed_B3_bos_off_top10k/per_column.csv",
+  "likelihood/as_printed_B3_bos_on_full/gate.json",
+  "likelihood/as_printed_B3_bos_on_full/per_cell.csv",
+  "likelihood/as_printed_B3_bos_on_full/per_column.csv",
+  "likelihood/as_printed_B3_bos_on_top10k/gate.json",
+  "likelihood/as_printed_B3_bos_on_top10k/per_cell.csv",
+  "likelihood/as_printed_B3_bos_on_top10k/per_column.csv",
+  "likelihood/ascii_B1_bos_off_full/gate.json",
+  "likelihood/ascii_B1_bos_off_full/per_cell.csv",
+  "likelihood/ascii_B1_bos_off_full/per_column.csv",
+  "likelihood/ascii_B1_bos_off_top10k/gate.json",
+  "likelihood/ascii_B1_bos_off_top10k/per_cell.csv",
+  "likelihood/ascii_B1_bos_off_top10k/per_column.csv",
+  "likelihood/ascii_B1_bos_on_full/gate.json",
+  "likelihood/ascii_B1_bos_on_full/per_cell.csv",
+  "likelihood/ascii_B1_bos_on_full/per_column.csv",
+  "likelihood/ascii_B1_bos_on_top10k/gate.json",
+  "likelihood/ascii_B1_bos_on_top10k/per_cell.csv",
+  "likelihood/ascii_B1_bos_on_top10k/per_column.csv",
+  "likelihood/ascii_B2_bos_off_full/gate.json",
+  "likelihood/ascii_B2_bos_off_full/per_cell.csv",
+  "likelihood/ascii_B2_bos_off_full/per_column.csv",
+  "likelihood/ascii_B2_bos_off_top10k/gate.json",
+  "likelihood/ascii_B2_bos_off_top10k/per_cell.csv",
+  "likelihood/ascii_B2_bos_off_top10k/per_column.csv",
+  "likelihood/ascii_B2_bos_on_full/gate.json",
+  "likelihood/ascii_B2_bos_on_full/per_cell.csv",
+  "likelihood/ascii_B2_bos_on_full/per_column.csv",
+  "likelihood/ascii_B2_bos_on_top10k/gate.json",
+  "likelihood/ascii_B2_bos_on_top10k/per_cell.csv",
+  "likelihood/ascii_B2_bos_on_top10k/per_column.csv",
+  "likelihood/ascii_B3_bos_off_full/gate.json",
+  "likelihood/ascii_B3_bos_off_full/per_cell.csv",
+  "likelihood/ascii_B3_bos_off_full/per_column.csv",
+  "likelihood/ascii_B3_bos_off_top10k/gate.json",
+  "likelihood/ascii_B3_bos_off_top10k/per_cell.csv",
+  "likelihood/ascii_B3_bos_off_top10k/per_column.csv",
+  "likelihood/ascii_B3_bos_on_full/gate.json",
+  "likelihood/ascii_B3_bos_on_full/per_cell.csv",
+  "likelihood/ascii_B3_bos_on_full/per_column.csv",
+  "likelihood/ascii_B3_bos_on_top10k/gate.json",
+  "likelihood/ascii_B3_bos_on_top10k/per_cell.csv",
+  "likelihood/ascii_B3_bos_on_top10k/per_column.csv",
+  "provenance/release_history_F.json",
+  "provenance/release_provenance.csv",
+  "top10k_vocabulary.json"
+ ],
+ "note": "Data files copied from the frozen-commit Duke run. Manifests are not published because they contain cluster paths; their SHA-256 values are listed so they can be checked against the Duke archive.",
+ "unpublished_manifests": {
+  "census/census_manifest.json": "950c5b52bdc5293a715b9be187c25a07cf0ed78c6cd163951f02e71ab8553d1f",
+  "likelihood/as_printed_B1_bos_off_full/manifest.json": "495b548f8c11f3008a0bc76e27093da9e9c237fe5756c83f1b68c64a5e087d91",
+  "likelihood/as_printed_B1_bos_off_top10k/manifest.json": "0f77862a1d0ec1667d4d8754f3ebab32e022f2106fd886398a63346f0cb9cc64",
+  "likelihood/as_printed_B1_bos_on_full/manifest.json": "0c64922d43aefd27b457e4717f19225c885b24a3b553e72be2dfeb02909dd134",
+  "likelihood/as_printed_B1_bos_on_top10k/manifest.json": "39acbdc3c254168ccac4f9cb69b341861e3b30d4bc3f11726e3cf426f6e8579b",
+  "likelihood/as_printed_B2_bos_off_full/manifest.json": "1f255d591bb4c4e9cfb78485a87409763e30cbf1c4f048458c8c45d0fafcb889",
+  "likelihood/as_printed_B2_bos_off_top10k/manifest.json": "7bee3c9f10032720016c60934cbc70529a4c62b5708b88b12e01553284a520d9",
+  "likelihood/as_printed_B2_bos_on_full/manifest.json": "0f9f27e083b63aaebcf54d9447de3a190ec2b01460055706bff51d5b1923b81c",
+  "likelihood/as_printed_B2_bos_on_top10k/manifest.json": "61e8154a179d29b4eb9652fca833b164f219bd4d4ebe66d58102b8da04bc1574",
+  "likelihood/as_printed_B3_bos_off_full/manifest.json": "622f90170c6f8e47d89dff95bbb2960d30663030b132693c3cfeee5a183afda7",
+  "likelihood/as_printed_B3_bos_off_top10k/manifest.json": "b18b85c149709de476b34e01ad2317bd1ec924b644687896713ccf6d5c9cd9df",
+  "likelihood/as_printed_B3_bos_on_full/manifest.json": "87ada6c5e5fa793fcdab24327033e65453330d2deaf5b5363fc68b91529c7a7f",
+  "likelihood/as_printed_B3_bos_on_top10k/manifest.json": "f880a6c68da7cb7fbbc64929fe69fe01ffda0e418e8bf021d139021b7e79140b",
+  "likelihood/ascii_B1_bos_off_full/manifest.json": "cdfb8a7de0fc525a52d55ba255440d1d648940c0a7a98bd542a343d8a030c786",
+  "likelihood/ascii_B1_bos_off_top10k/manifest.json": "fb05a0029ab5119f6636640614412d5c39d414dd1cf5a24b81e7a251cb8cf09d",
+  "likelihood/ascii_B1_bos_on_full/manifest.json": "9ecb7925224a3421e3f5db1ee6eec5e2af2babce06af056ce0437f131e6cb352",
+  "likelihood/ascii_B1_bos_on_top10k/manifest.json": "cee833988cb04dde096b56104fec81d159e6ab6f82579faab2e47a81612dcdc2",
+  "likelihood/ascii_B2_bos_off_full/manifest.json": "ba5974739843262ba24bb714ae8452a60c26b26e2aa50b9738c0c019044646d0",
+  "likelihood/ascii_B2_bos_off_top10k/manifest.json": "f865df38fe60d17ceb8c875aa4d0bd319fa26db471b172665c65072a68e65531",
+  "likelihood/ascii_B2_bos_on_full/manifest.json": "d92a154900cbf9d82a5f6c1edcb8bb28013aa9432f38c39d32eea889f4e824ae",
+  "likelihood/ascii_B2_bos_on_top10k/manifest.json": "f8e96c954b910322cd4775bfb6f740b37529868d86cea04305a5e9f487fb4e47",
+  "likelihood/ascii_B3_bos_off_full/manifest.json": "9de58461d4265996054289c86f9655d9d93d7cac4bfdc0c9f6a99011279b469c",
+  "likelihood/ascii_B3_bos_off_top10k/manifest.json": "2386a8bb02850bf0cfea4fd1119cccd8422e2888c3a0146450423833799dd4f1",
+  "likelihood/ascii_B3_bos_on_full/manifest.json": "495d63de50a75deec865ac6a9bea7458984e7df16f33cd335b3e9720840e7339",
+  "likelihood/ascii_B3_bos_on_top10k/manifest.json": "4f7c3fb2e8ee82a918ba1a601c552af4abc58b48a853dc0c90e55fadad2d6645"
+ },
+ "redactions": [
+  {
+   "file": "aggregate/p013_summary.json",
+   "field": "census/manifest/comparison_source/directory",
+   "change": "cluster root prefix removed; the value is now relative to the project root on the cluster",
+   "original_sha256": "27251cadb0ba91ad175c60a120555937da04a3efca630abb3fb499cf3b58a8d7"
+  },
+  {
+   "file": "decode_sweep/plan/plan.json",
+   "field": "models/*/snapshot_dir",
+   "change": "Sibling HF cache paths are now relative to the project root on the cluster (../hf/); plan_sha256 in worker manifests refers to the unredacted original, whose sha256 is original_sha256.",
+   "original_sha256": "52dcff03d63fc3af32525304df773ab0f5e64c73521bbc7b07454703fc7fdcd4"
+  },
+  {
+   "file": "decode_sweep/score/manifest.json",
+   "field": "inputs (path keys)",
+   "change": "Cluster and code checkout prefixes removed; paths are relative to the project root on the cluster.",
+   "original_sha256": "f98206ac54b4b32e9c82149e5a4b249f4ad28c8c011bf3415f8dd6cb6ea2673d"
+  },
+  {
+   "file": "decode_sweep_ext/plan/plan.json",
+   "field": "all string values",
+   "change": "Cluster and code checkout prefixes removed; paths are relative to the project root on the cluster. Sibling HF cache paths use ../hf/. plan_sha256 in worker manifests refers to the unredacted original, whose sha256 is original_sha256.",
+   "original_sha256": "3e3d551c92782625aeed632903213917745544a1fdffa5bac8446e51ce831137"
+  },
+  {
+   "file": "decode_sweep_ext/score_ext/manifest.json",
+   "field": "all string values",
+   "change": "Cluster and code checkout prefixes removed; paths are relative to the project root on the cluster.",
+   "original_sha256": "75b574d684affd37414745fadcc6485c94477695e2044bea626a6c781b7df6d8"
+  }
+ ],
+ "aggregation": {
+  "commit_sha": "592cda6f4a3baecb020961bae71be213e69cbb99",
+  "duke_job": "14026045"
+ },
+ "beam_check": {
+  "commit_sha": "716c27fb7ac266fcbe133c84da4bd1edf5072115",
+  "duke_job": "14042678",
+  "status": "post hoc, not registered; prompted by the first author's public statement",
+  "source_url": "https://huggingface.co/roneneldan/TinyStories-33M/discussions/9",
+  "files": [
+   "beam_check/beam_cells.csv",
+   "beam_check/beam_summary.csv",
+   "beam_check/beam_summary.json",
+   "beam_check/generations/beam5_h64/ascii/gpt2_xl.jsonl",
+   "beam_check/generations/beam5_h64/ascii/released_1layer_21m.jsonl",
+   "beam_check/generations/beam5_h64/ascii/released_1m.jsonl",
+   "beam_check/generations/beam5_h64/ascii/released_28m.jsonl",
+   "beam_check/generations/beam5_h64/ascii/released_2layers_33m.jsonl",
+   "beam_check/generations/beam5_h64/ascii/released_33m.jsonl",
+   "beam_check/generations/beam5_h64/ascii/released_3m.jsonl",
+   "beam_check/generations/beam5_h64/ascii/released_8m.jsonl",
+   "beam_check/generations/beam5_h64/pdf/gpt2_xl.jsonl",
+   "beam_check/generations/beam5_h64/pdf/released_1layer_21m.jsonl",
+   "beam_check/generations/beam5_h64/pdf/released_1m.jsonl",
+   "beam_check/generations/beam5_h64/pdf/released_28m.jsonl",
+   "beam_check/generations/beam5_h64/pdf/released_2layers_33m.jsonl",
+   "beam_check/generations/beam5_h64/pdf/released_33m.jsonl",
+   "beam_check/generations/beam5_h64/pdf/released_3m.jsonl",
+   "beam_check/generations/beam5_h64/pdf/released_8m.jsonl",
+   "beam_check/generations/beam5_long/ascii/gpt2_xl.jsonl",
+   "beam_check/generations/beam5_long/ascii/released_1layer_21m.jsonl",
+   "beam_check/generations/beam5_long/ascii/released_1m.jsonl",
+   "beam_check/generations/beam5_long/ascii/released_28m.jsonl",
+   "beam_check/generations/beam5_long/ascii/released_2layers_33m.jsonl",
+   "beam_check/generations/beam5_long/ascii/released_33m.jsonl",
+   "beam_check/generations/beam5_long/ascii/released_3m.jsonl",
+   "beam_check/generations/beam5_long/ascii/released_8m.jsonl",
+   "beam_check/generations/beam5_long/pdf/gpt2_xl.jsonl",
+   "beam_check/generations/beam5_long/pdf/released_1layer_21m.jsonl",
+   "beam_check/generations/beam5_long/pdf/released_1m.jsonl",
+   "beam_check/generations/beam5_long/pdf/released_28m.jsonl",
+   "beam_check/generations/beam5_long/pdf/released_2layers_33m.jsonl",
+   "beam_check/generations/beam5_long/pdf/released_33m.jsonl",
+   "beam_check/generations/beam5_long/pdf/released_3m.jsonl",
+   "beam_check/generations/beam5_long/pdf/released_8m.jsonl",
+   "beam_check/generations/greedy_h64_check/ascii/gpt2_xl.jsonl",
+   "beam_check/generations/greedy_h64_check/ascii/released_1layer_21m.jsonl",
+   "beam_check/generations/greedy_h64_check/ascii/released_1m.jsonl",
+   "beam_check/generations/greedy_h64_check/ascii/released_28m.jsonl",
+   "beam_check/generations/greedy_h64_check/ascii/released_2layers_33m.jsonl",
+   "beam_check/generations/greedy_h64_check/ascii/released_33m.jsonl",
+   "beam_check/generations/greedy_h64_check/ascii/released_3m.jsonl",
+   "beam_check/generations/greedy_h64_check/ascii/released_8m.jsonl",
+   "beam_check/generations/greedy_h64_check/pdf/gpt2_xl.jsonl",
+   "beam_check/generations/greedy_h64_check/pdf/released_1layer_21m.jsonl",
+   "beam_check/generations/greedy_h64_check/pdf/released_1m.jsonl",
+   "beam_check/generations/greedy_h64_check/pdf/released_28m.jsonl",
+   "beam_check/generations/greedy_h64_check/pdf/released_2layers_33m.jsonl",
+   "beam_check/generations/greedy_h64_check/pdf/released_33m.jsonl",
+   "beam_check/generations/greedy_h64_check/pdf/released_3m.jsonl",
+   "beam_check/generations/greedy_h64_check/pdf/released_8m.jsonl",
+   "beam_check/manifest.json"
+  ]
+ },
+ "decode_sweep": {
+  "commit_sha": "2b54e2195b79495fddebd05421fbe4a2dab7a043",
+  "duke_jobs": {
+   "setup_env_2023": "14044203",
+   "prepare": "14044204",
+   "generate_current": "14044205",
+   "generate_y2023": "14044206",
+   "aggregate": "14044207"
+  },
+  "status": "post hoc, exploratory, not registered",
+  "stacks": {
+   "current": {
+    "gpu": "NVIDIA RTX A5000",
+    "python": "3.12.12",
+    "tokenizers": "0.22.2",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6"
+   },
+   "y2023": {
+    "gpu": "NVIDIA RTX A5000",
+    "python": "3.10.19",
+    "tokenizers": "0.13.3",
+    "torch": "2.0.1+cu118",
+    "transformers": "4.29.2"
+   }
+  },
+  "files": [
+   "decode_sweep/generations.tar.xz",
+   "decode_sweep/generations_sha256.json",
+   "decode_sweep/manifests/current/gpt2_xl/10.json",
+   "decode_sweep/manifests/current/gpt2_xl/11.json",
+   "decode_sweep/manifests/current/gpt2_xl/12.json",
+   "decode_sweep/manifests/current/gpt2_xl/13.json",
+   "decode_sweep/manifests/current/gpt2_xl/14.json",
+   "decode_sweep/manifests/current/gpt2_xl/15.json",
+   "decode_sweep/manifests/current/gpt2_xl/16.json",
+   "decode_sweep/manifests/current/gpt2_xl/8.json",
+   "decode_sweep/manifests/current/gpt2_xl/9.json",
+   "decode_sweep/manifests/current/released_1layer_21m/6.json",
+   "decode_sweep/manifests/current/released_1m/1.json",
+   "decode_sweep/manifests/current/released_28m/4.json",
+   "decode_sweep/manifests/current/released_2layers_33m/7.json",
+   "decode_sweep/manifests/current/released_33m/5.json",
+   "decode_sweep/manifests/current/released_3m/2.json",
+   "decode_sweep/manifests/current/released_8m/3.json",
+   "decode_sweep/manifests/y2023/gpt2_xl/24.json",
+   "decode_sweep/manifests/y2023/released_1layer_21m/22.json",
+   "decode_sweep/manifests/y2023/released_1m/17.json",
+   "decode_sweep/manifests/y2023/released_28m/20.json",
+   "decode_sweep/manifests/y2023/released_2layers_33m/23.json",
+   "decode_sweep/manifests/y2023/released_33m/21.json",
+   "decode_sweep/manifests/y2023/released_3m/18.json",
+   "decode_sweep/manifests/y2023/released_8m/19.json",
+   "decode_sweep/plan/plan.json",
+   "decode_sweep/rank_bound/rank_bound_cells.csv",
+   "decode_sweep/rank_bound/rank_bound_summary.json",
+   "decode_sweep/score/manifest.json",
+   "decode_sweep/score/sweep_cells.csv",
+   "decode_sweep/score/sweep_summary.csv",
+   "decode_sweep/score/sweep_summary.json"
+  ],
+  "generations_tar_sha256": "416188ef10db83a17dc30af4d3fd5532e92017b6aa6dba33e009edb2485611e3"
+ },
+ "decode_sweep_ext": {
+  "commit_sha": "b9edc10163b645b5f60b4d7d6c13d9a3a8dbfe6e",
+  "duke_jobs": {
+   "smoke": "14048673",
+   "rank_bound_12arm": "14048675",
+   "prepare": "14049191",
+   "generate": "14049192",
+   "aggregate": "14049193"
+  },
+  "status": "post hoc, exploratory, not registered",
+  "files": [
+   "decode_sweep_ext/generations.tar.xz",
+   "decode_sweep_ext/generations_sha256.json",
+   "decode_sweep_ext/manifests/current/gpt2_xl/8.json",
+   "decode_sweep_ext/manifests/current/released_1layer_21m/6.json",
+   "decode_sweep_ext/manifests/current/released_1m/1.json",
+   "decode_sweep_ext/manifests/current/released_28m/4.json",
+   "decode_sweep_ext/manifests/current/released_2layers_33m/7.json",
+   "decode_sweep_ext/manifests/current/released_33m/5.json",
+   "decode_sweep_ext/manifests/current/released_3m/2.json",
+   "decode_sweep_ext/manifests/current/released_8m/3.json",
+   "decode_sweep_ext/manifests/y2023/gpt2_xl/16.json",
+   "decode_sweep_ext/manifests/y2023/released_1layer_21m/14.json",
+   "decode_sweep_ext/manifests/y2023/released_1m/9.json",
+   "decode_sweep_ext/manifests/y2023/released_28m/12.json",
+   "decode_sweep_ext/manifests/y2023/released_2layers_33m/15.json",
+   "decode_sweep_ext/manifests/y2023/released_33m/13.json",
+   "decode_sweep_ext/manifests/y2023/released_3m/10.json",
+   "decode_sweep_ext/manifests/y2023/released_8m/11.json",
+   "decode_sweep_ext/plan/plan.json",
+   "decode_sweep_ext/rank_bound_12arm/rank_bound_cells.csv",
+   "decode_sweep_ext/rank_bound_12arm/rank_bound_summary.json",
+   "decode_sweep_ext/score_ext/manifest.json",
+   "decode_sweep_ext/score_ext/sweep_cells.csv",
+   "decode_sweep_ext/score_ext/sweep_summary.csv",
+   "decode_sweep_ext/score_ext/sweep_summary.json"
+  ],
+  "generations_tar_sha256": "5ddcebdce3227d93888a62c3ba50b3431ae198146eaf6f8ec54bfa7efb6e1a70",
+  "stacks": {
+   "current": {
+    "gpu": "NVIDIA RTX A5000",
+    "python": "3.12.12",
+    "tokenizers": "0.22.2",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6"
+   },
+   "y2023": {
+    "gpu": "NVIDIA RTX A5000",
+    "python": "3.10.19",
+    "tokenizers": "0.13.3",
+    "torch": "2.0.1+cu118",
+    "transformers": "4.29.2"
+   }
+  },
+  "files_sha256": {
+   "decode_sweep_ext/generations.tar.xz": "5ddcebdce3227d93888a62c3ba50b3431ae198146eaf6f8ec54bfa7efb6e1a70",
+   "decode_sweep_ext/generations_sha256.json": "c576470936b92229ab79314bf20cc45b8df9ec2e97b80da3d0166e7909b65bd9",
+   "decode_sweep_ext/manifests/current/gpt2_xl/8.json": "3ffb2a754e2c6835a0e522c99d94ae795ae0c3fe6296f26fa587c9fb8e2c75fa",
+   "decode_sweep_ext/manifests/current/released_1layer_21m/6.json": "e6895c0c11ae9a81a09ea0d25f719b9bd6a951a8f5f08d11480da7c114d0d45f",
+   "decode_sweep_ext/manifests/current/released_1m/1.json": "644af42411abe789d7b8a763a258d778d56009676d6c3f3114b1e734ec6fc566",
+   "decode_sweep_ext/manifests/current/released_28m/4.json": "429b8bba32d7826e8429a95e6565942ec3d2e153aac8e1cc94820fbc818a4b81",
+   "decode_sweep_ext/manifests/current/released_2layers_33m/7.json": "809327af5d317fa0a3c8e2335095665bc729b927e6181644f75533bd8228c7f1",
+   "decode_sweep_ext/manifests/current/released_33m/5.json": "9d23c91c18ca64d81bd3da7e1641573f555aeb7baebb61d9fe6dc117a13ef706",
+   "decode_sweep_ext/manifests/current/released_3m/2.json": "c996d580dab7f7cb87403908ea5cba658793b20ccd3f077f5b24c742bd32bfb9",
+   "decode_sweep_ext/manifests/current/released_8m/3.json": "85d29a3133b7c305ac18b1514dba3dbc7e3616682b12b0850dcf2a7b11b5cc6c",
+   "decode_sweep_ext/manifests/y2023/gpt2_xl/16.json": "9918f47d486b9df3668e4e48f314e7b66bf8cdd1c9dc26bbb83b9cb492270bed",
+   "decode_sweep_ext/manifests/y2023/released_1layer_21m/14.json": "7bff3d50383be957665ee47dd8501423738245ad25910d093a55cdaab629ea83",
+   "decode_sweep_ext/manifests/y2023/released_1m/9.json": "14481d260f10f9c131acec0f255faf2568b877346e806431a311b0e4d9c2dea2",
+   "decode_sweep_ext/manifests/y2023/released_28m/12.json": "6fe4a5f63d7c16495dd5939127bb06e2b9663ef83230ccc5032d7b92cad7267d",
+   "decode_sweep_ext/manifests/y2023/released_2layers_33m/15.json": "080c69bb2733eda529f5e84baf77bc2d507cc4a23ccbc2344bc9367b548bf5c8",
+   "decode_sweep_ext/manifests/y2023/released_33m/13.json": "7f58fabcffcbf545cf429600945721f90b78a7fc7751402973faeddf34bcf100",
+   "decode_sweep_ext/manifests/y2023/released_3m/10.json": "90958b01eaecf5341527ca37dc50e21547f7c053bc5d654595dfcd89c9018192",
+   "decode_sweep_ext/manifests/y2023/released_8m/11.json": "947e932fb2097b7d9a788f275fd921bf78123fb32ba538613fb81a1adf77537a",
+   "decode_sweep_ext/plan/plan.json": "6d213ef33bbae617031af4cb08014e042a59b29bcedf8a048aed20ee7bcfa2a4",
+   "decode_sweep_ext/rank_bound_12arm/rank_bound_cells.csv": "da3d4b25841b06ff344065b4f95924641c684f0f866950d1bb6304266607305a",
+   "decode_sweep_ext/rank_bound_12arm/rank_bound_summary.json": "3e4dee820b72187e7506e32c72361e1bf88fc7d31705e5ce54bc6d400094507b",
+   "decode_sweep_ext/score_ext/manifest.json": "ed9935241b0155d93c941317d1404fca0ed2ca58aad986587d728be67fb9a565",
+   "decode_sweep_ext/score_ext/sweep_cells.csv": "b2a22cd340b0b8651979dc4c7ee00df67ad6555f78a6ef4d4144ec2791b48265",
+   "decode_sweep_ext/score_ext/sweep_summary.csv": "950325ff84419863e8c9badfd5a11476da883fb4f5317d29c0bc97207c0f8c57",
+   "decode_sweep_ext/score_ext/sweep_summary.json": "e062966c03222f4e7814550bcee0d2af032d89195bac90af5f40e7197b9f9a22"
+  }
+ },
+ "instruct_signature": {
+  "commit_sha": "2a682c66029f127c7b19c6aeab438e5288346dbf",
+  "duke_jobs": {
+   "prepare": "14054105",
+   "score": "14054106",
+   "score_a6000": "14054189",
+   "aggregate": "14054190"
+  },
+  "status": "post hoc, exploratory, not registered",
+  "gpu_per_task": {
+   "1": {
+    "model": "released_1m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "2": {
+    "model": "released_3m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "3": {
+    "model": "released_8m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "4": {
+    "model": "released_28m",
+    "gpu": "NVIDIA RTX A6000"
+   },
+   "5": {
+    "model": "released_33m",
+    "gpu": "NVIDIA RTX A6000"
+   },
+   "6": {
+    "model": "released_1layer_21m",
+    "gpu": "NVIDIA RTX A6000"
+   },
+   "7": {
+    "model": "released_2layers_33m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "8": {
+    "model": "instruct_1m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "9": {
+    "model": "instruct_3m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "10": {
+    "model": "instruct_8m",
+    "gpu": "NVIDIA RTX A6000"
+   },
+   "11": {
+    "model": "instruct_28m",
+    "gpu": "NVIDIA RTX A6000"
+   },
+   "12": {
+    "model": "instruct_33m",
+    "gpu": "NVIDIA RTX A5000"
+   }
+  },
+  "files_sha256": {
+   "instruct_signature/plan.json": "407fdfbe6c5ecfd35729abd50d026b73a4a66c83506961656d8a4e3da4c973bd",
+   "instruct_signature/scores/instruct_1m.json": "5dc57e91ada8fd20aae1147a2527e38f2049ddb71902225938330ae69b350e3a",
+   "instruct_signature/scores/instruct_28m.json": "fe42daa3ea113f7adf1ade21dfc866d0f5613d7302163a65206f4266e93bfa66",
+   "instruct_signature/scores/instruct_33m.json": "af02fd5cdb4f1a5eb15414efedae1ec43d88de8618ed50fdaddbd18426de0769",
+   "instruct_signature/scores/instruct_3m.json": "a554259a90ca3d03c5dd4fb02adbd3243473a1aa3e70873969b0d8b173d9ece4",
+   "instruct_signature/scores/instruct_8m.json": "6f7b979c4f9344275d8ba4ebf00e6a1fdbaa6764524650936317e39d25fb176b",
+   "instruct_signature/scores/released_1layer_21m.json": "16b6d0d615a7ad96d67be7d5c9206f8dc6aa49268eb1468680a338885d509b02",
+   "instruct_signature/scores/released_1m.json": "4a616b47a6c7a9259680561feface92799e40fd6a2e64f65975ae3395f40286c",
+   "instruct_signature/scores/released_28m.json": "39da17efa6a6a48f7ac85e7205545be63b0282ad53b97835716328ea749807ab",
+   "instruct_signature/scores/released_2layers_33m.json": "6716816d906ac14ae5f125a454f25456789e69d92e9503e644ca74030ae2ad65",
+   "instruct_signature/scores/released_33m.json": "f025a9b2411cb48524f0e91bf991b71e42dc4eba9463496b9b9fadc7763e1978",
+   "instruct_signature/scores/released_3m.json": "56b0e45dc258cdf6a44142ed4aeab53ec8203439fba5c44c65e7cc93b8eefa81",
+   "instruct_signature/scores/released_8m.json": "a02a84fbe98ce1fd97fe5ce59b8aba4f004fd3201f8889bc60844e55e6717ab2",
+   "instruct_signature/summary.csv": "308a9c0a14ada164b8c4e2088192b8ef816c9026b251d2ed18e9fce13bb41799",
+   "instruct_signature/summary.json": "4766f9d83f6ae9fb90e65a0a0c15858ac1594b7122519196ab4574bfa6163feb"
+  },
+  "files": [
+   "instruct_signature/plan.json",
+   "instruct_signature/scores/instruct_1m.json",
+   "instruct_signature/scores/instruct_28m.json",
+   "instruct_signature/scores/instruct_33m.json",
+   "instruct_signature/scores/instruct_3m.json",
+   "instruct_signature/scores/instruct_8m.json",
+   "instruct_signature/scores/released_1layer_21m.json",
+   "instruct_signature/scores/released_1m.json",
+   "instruct_signature/scores/released_28m.json",
+   "instruct_signature/scores/released_2layers_33m.json",
+   "instruct_signature/scores/released_33m.json",
+   "instruct_signature/scores/released_3m.json",
+   "instruct_signature/scores/released_8m.json",
+   "instruct_signature/summary.csv",
+   "instruct_signature/summary.json"
+  ]
+ },
+ "instruct_signature_v2": {
+  "commit_sha": "6b3afe08b23a650f705679764f67008c335d12ec",
+  "duke_jobs": {
+   "prepare": "14056020",
+   "score": "14056021",
+   "aggregate": "14056022"
+  },
+  "status": "post hoc, exploratory, not registered",
+  "gpu_per_task": {
+   "1": {
+    "model": "released_1m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "2": {
+    "model": "released_3m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "3": {
+    "model": "released_8m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "4": {
+    "model": "released_28m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "5": {
+    "model": "released_33m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "6": {
+    "model": "released_1layer_21m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "7": {
+    "model": "released_2layers_33m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "8": {
+    "model": "instruct_1m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "9": {
+    "model": "instruct_3m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "10": {
+    "model": "instruct_8m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "11": {
+    "model": "instruct_28m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "12": {
+    "model": "instruct_33m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "13": {
+    "model": "exp-20261109-ref-s661",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "14": {
+    "model": "exp-20261109-deep_narrow-s661",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "15": {
+    "model": "exp-20261109-shallow_wide-s661",
+    "gpu": "NVIDIA RTX A5000"
+   }
+  },
+  "files_sha256": {
+   "instruct_signature_v2/plan.json": "114b4addfd8f81cf4505c4b21e17171818a706a5a3d3e808280d63c013b043d0",
+   "instruct_signature_v2/scores/exp-20261109-deep_narrow-s661.json": "6fab7da660b6910abaa9da914ff14ea98926a69f5ba3ac554b3b4278937fc6d7",
+   "instruct_signature_v2/scores/exp-20261109-ref-s661.json": "c0c7d86959daccebfa71951fa760939f57dfc5ee2017e261c8f3530caa982894",
+   "instruct_signature_v2/scores/exp-20261109-shallow_wide-s661.json": "efdde75ec2c013c075f14ed334413fbf9e720dc5e154822e7f52ca1486d3e1e4",
+   "instruct_signature_v2/scores/instruct_1m.json": "40f577807f8748013677ccb8b52cf75252142a44649d6252bbef684f50e6eb55",
+   "instruct_signature_v2/scores/instruct_28m.json": "ac9f20f0c30dba62b5a5315c7a1b0d1ed1a1d25b86cd38fdff0ad44c39f3f3f9",
+   "instruct_signature_v2/scores/instruct_33m.json": "7ff58cbd01b3bf262e1a26be2002d73da60d08eff13929fb40ae36e83fea39ae",
+   "instruct_signature_v2/scores/instruct_3m.json": "06cd5a4ecaaf6eaf18af09da4a35c5293f393b19c1b4fedbcfdccd2272828387",
+   "instruct_signature_v2/scores/instruct_8m.json": "bb81477505699e4b2e81539b02e1e3bb1de37f1417a45d4fc5fd99a269360c44",
+   "instruct_signature_v2/scores/released_1layer_21m.json": "b056fc89507c6f1f948cfbc0372b9e4c783cd1dc79394d22f817c134b5efe68a",
+   "instruct_signature_v2/scores/released_1m.json": "ff9aeec4e6703ceebf60d2478652255e752e21bb43ec16bb85212e0bc53cd870",
+   "instruct_signature_v2/scores/released_28m.json": "4e8318ec5bb9c4f4149c472c242de74938c01bc7b14c877e36a22269a6204ec4",
+   "instruct_signature_v2/scores/released_2layers_33m.json": "bc623990d2cc1cbb28fe1098134a0c4a32ccd95d105d258ebf4bfc76cb5da5bf",
+   "instruct_signature_v2/scores/released_33m.json": "f0cb1ef25bb05ac8f318f6487b317dfc21a73c3ff27de225508069788af3f4d9",
+   "instruct_signature_v2/scores/released_3m.json": "15ef5b8a23c82f67878772b5531dd8bd5a9f77bf569099056ecb113d1ec3d163",
+   "instruct_signature_v2/scores/released_8m.json": "abc7b83cff50c7934d59e5afb0f3d740816e910890b24cf763e62ebe116a11a5",
+   "instruct_signature_v2/summary.csv": "32701c31d16a629bc7e5f48eaecebf6ebd9f6d627d52b5e58f922341a983cd07",
+   "instruct_signature_v2/summary.json": "098c56922f8bce81835b970953e889afa8e80c886499fdb2a930e8b7417bd4dc"
+  },
+  "files": [
+   "instruct_signature_v2/plan.json",
+   "instruct_signature_v2/scores/exp-20261109-deep_narrow-s661.json",
+   "instruct_signature_v2/scores/exp-20261109-ref-s661.json",
+   "instruct_signature_v2/scores/exp-20261109-shallow_wide-s661.json",
+   "instruct_signature_v2/scores/instruct_1m.json",
+   "instruct_signature_v2/scores/instruct_28m.json",
+   "instruct_signature_v2/scores/instruct_33m.json",
+   "instruct_signature_v2/scores/instruct_3m.json",
+   "instruct_signature_v2/scores/instruct_8m.json",
+   "instruct_signature_v2/scores/released_1layer_21m.json",
+   "instruct_signature_v2/scores/released_1m.json",
+   "instruct_signature_v2/scores/released_28m.json",
+   "instruct_signature_v2/scores/released_2layers_33m.json",
+   "instruct_signature_v2/scores/released_33m.json",
+   "instruct_signature_v2/scores/released_3m.json",
+   "instruct_signature_v2/scores/released_8m.json",
+   "instruct_signature_v2/summary.csv",
+   "instruct_signature_v2/summary.json"
+  ]
+ },
+ "shallow_wrapper": {
+  "commit_sha": "6b3afe08b23a650f705679764f67008c335d12ec",
+  "duke_jobs": {
+   "generate": "14056023",
+   "aggregate": "14056024"
+  },
+  "status": "post hoc, exploratory, not registered",
+  "gpu_per_task": {
+   "1": {
+    "model": "released_1layer_21m",
+    "gpu": "NVIDIA RTX A5000"
+   },
+   "2": {
+    "model": "released_2layers_33m",
+    "gpu": "NVIDIA RTX A5000"
+   }
+  },
+  "files_sha256": {
+   "shallow_wrapper/cells.csv": "168392f5005f358c0869d8394cc17320c77d5784ef89fc815ae68329a465e485",
+   "shallow_wrapper/scores/released_1layer_21m.json": "5f758f307f6fc860f8e8289d6803793a590b4d29ee0d5acf0a1eee42c797f619",
+   "shallow_wrapper/scores/released_2layers_33m.json": "50213d21d0c17b00f0eff8a0183ff42f8751522ea59bae0507acacb169f2d9d4",
+   "shallow_wrapper/summary.csv": "39d77e48aa07c4782d710342b6f71a3945cf8412e10b9b723b3b1b88f36554f2",
+   "shallow_wrapper/summary.json": "9b5363e807bd34ede353d073457217dfab49cadd4a52484ffdff223f14ed3a1b"
+  },
+  "files": [
+   "shallow_wrapper/cells.csv",
+   "shallow_wrapper/scores/released_1layer_21m.json",
+   "shallow_wrapper/scores/released_2layers_33m.json",
+   "shallow_wrapper/summary.csv",
+   "shallow_wrapper/summary.json"
+  ]
+ },
+ "gpt2xl_sampling": {
+  "commit_sha": "3d13d2e0b26380927ae06d0a25c998c555b335ea",
+  "duke_jobs": {
+   "array": "14070925",
+   "aggregate": "14070926"
+  },
+  "array_tasks": {
+   "1": "PDF",
+   "2": "ASCII",
+   "3": "pipeline check in the 2023 stack"
+  },
+  "status": "post hoc, exploratory, not registered",
+  "files": [
+   "gpt2xl_sampling/ascii/f10_r01_c08.json",
+   "gpt2xl_sampling/ascii/f10_r02_c08.json",
+   "gpt2xl_sampling/ascii/f10_r03_c08.json",
+   "gpt2xl_sampling/ascii/f10_r04_c08.json",
+   "gpt2xl_sampling/ascii/f10_r05_c08.json",
+   "gpt2xl_sampling/ascii/f10_r06_c08.json",
+   "gpt2xl_sampling/ascii/f10_r07_c08.json",
+   "gpt2xl_sampling/ascii/f10_r08_c08.json",
+   "gpt2xl_sampling/ascii/f10_r09_c08.json",
+   "gpt2xl_sampling/ascii/f11_r01_c08.json",
+   "gpt2xl_sampling/ascii/f11_r02_c08.json",
+   "gpt2xl_sampling/ascii/f11_r03_c08.json",
+   "gpt2xl_sampling/ascii/f11_r04_c08.json",
+   "gpt2xl_sampling/ascii/f11_r05_c08.json",
+   "gpt2xl_sampling/ascii/f11_r06_c08.json",
+   "gpt2xl_sampling/ascii/f9_r01_c08.json",
+   "gpt2xl_sampling/ascii/f9_r02_c08.json",
+   "gpt2xl_sampling/ascii/f9_r03_c08.json",
+   "gpt2xl_sampling/ascii/f9_r04_c08.json",
+   "gpt2xl_sampling/ascii/f9_r05_c08.json",
+   "gpt2xl_sampling/ascii/f9_r06_c08.json",
+   "gpt2xl_sampling/ascii/f9_r07_c08.json",
+   "gpt2xl_sampling/ascii/f9_r08_c08.json",
+   "gpt2xl_sampling/ascii/f9_r09_c08.json",
+   "gpt2xl_sampling/cells.csv",
+   "gpt2xl_sampling/pdf/f10_r01_c08.json",
+   "gpt2xl_sampling/pdf/f10_r02_c08.json",
+   "gpt2xl_sampling/pdf/f10_r03_c08.json",
+   "gpt2xl_sampling/pdf/f10_r04_c08.json",
+   "gpt2xl_sampling/pdf/f10_r05_c08.json",
+   "gpt2xl_sampling/pdf/f10_r06_c08.json",
+   "gpt2xl_sampling/pdf/f10_r07_c08.json",
+   "gpt2xl_sampling/pdf/f10_r08_c08.json",
+   "gpt2xl_sampling/pdf/f10_r09_c08.json",
+   "gpt2xl_sampling/pdf/f11_r01_c08.json",
+   "gpt2xl_sampling/pdf/f11_r02_c08.json",
+   "gpt2xl_sampling/pdf/f11_r03_c08.json",
+   "gpt2xl_sampling/pdf/f11_r04_c08.json",
+   "gpt2xl_sampling/pdf/f11_r05_c08.json",
+   "gpt2xl_sampling/pdf/f11_r06_c08.json",
+   "gpt2xl_sampling/pdf/f9_r01_c08.json",
+   "gpt2xl_sampling/pdf/f9_r02_c08.json",
+   "gpt2xl_sampling/pdf/f9_r03_c08.json",
+   "gpt2xl_sampling/pdf/f9_r04_c08.json",
+   "gpt2xl_sampling/pdf/f9_r05_c08.json",
+   "gpt2xl_sampling/pdf/f9_r06_c08.json",
+   "gpt2xl_sampling/pdf/f9_r07_c08.json",
+   "gpt2xl_sampling/pdf/f9_r08_c08.json",
+   "gpt2xl_sampling/pdf/f9_r09_c08.json",
+   "gpt2xl_sampling/pipeline.json",
+   "gpt2xl_sampling/summary.json"
+  ],
+  "files_sha256": {
+   "gpt2xl_sampling/ascii/f10_r01_c08.json": "369a86d8d87aa60080d6515f3ad160f6cfdcfed652fc1bd8947f32c1b1673787",
+   "gpt2xl_sampling/ascii/f10_r02_c08.json": "0adb766d8e29c6952cfac30ed58c5e16a7d87136e4008d2840623494bca744de",
+   "gpt2xl_sampling/ascii/f10_r03_c08.json": "461fea97cd90c140cd5a142347b716f71a79b2d0c70023d46feb4e8de0fb06ee",
+   "gpt2xl_sampling/ascii/f10_r04_c08.json": "438748f061428e21d8d7e9dc35e66e345ec84cf4b3ab93c62dd65dcb10aa30da",
+   "gpt2xl_sampling/ascii/f10_r05_c08.json": "0e9b907293e3683b0934167130347e5bf007fdf393fa8d11338e4d4bc0ee8951",
+   "gpt2xl_sampling/ascii/f10_r06_c08.json": "b0047f88e4e9a4f79df8a5aab2af2da88e62e976996ce4888d9b250ee15a7a05",
+   "gpt2xl_sampling/ascii/f10_r07_c08.json": "29ce3b70f917e9b1649ae83f9f8e248f06d99c57337b244dc4cf39273c793435",
+   "gpt2xl_sampling/ascii/f10_r08_c08.json": "2ae765e8e2e1961591ecee50fadea5765fb164d31ef47f444a8013e535096a87",
+   "gpt2xl_sampling/ascii/f10_r09_c08.json": "46e09e5e50ee505ec233314b29641c263f67b3d35d8a129690ce5d6569930801",
+   "gpt2xl_sampling/ascii/f11_r01_c08.json": "058fe5114a54e375a0c88075b20c74f1ebb7818b1df942cf6ff11670ec313247",
+   "gpt2xl_sampling/ascii/f11_r02_c08.json": "d5369fbabb8c1e82bb52cb33daaf4c7e7403c2a71befee8fd763faddd4a53d60",
+   "gpt2xl_sampling/ascii/f11_r03_c08.json": "14b7da6b7f07df99cb9ef8c4d3eacc19410658a074b963c9d4446638eec09b33",
+   "gpt2xl_sampling/ascii/f11_r04_c08.json": "e527554851837e5cc12606c0e907755cd5bdc0d303488b5a036d2d70c19b130e",
+   "gpt2xl_sampling/ascii/f11_r05_c08.json": "7b370c665b6b05dc773f2fccd192bb10e583310604365074bf4ca396b3a3a7d5",
+   "gpt2xl_sampling/ascii/f11_r06_c08.json": "4135d4ba8b06f73318cdfc0099db2b9dfbe54aa7511cf5de215b7751ec5df926",
+   "gpt2xl_sampling/ascii/f9_r01_c08.json": "d4fac7deffed0abb28e02b9116fe7f0f89d636cbbd4aaf06eb94ed8e0dade3fe",
+   "gpt2xl_sampling/ascii/f9_r02_c08.json": "9176cab5ff5c3cf852802d0e9d5692b6d5ce757ac46186f0cca9ad7e742e430e",
+   "gpt2xl_sampling/ascii/f9_r03_c08.json": "a91a61a7fd1324da9d638ef28e9fc0694f5828dceeb42923f383d3dcd8828d82",
+   "gpt2xl_sampling/ascii/f9_r04_c08.json": "2af0b08351adb7d3b1dc9cf470115d7b166d4dadb4fde10f97e0dee20023e886",
+   "gpt2xl_sampling/ascii/f9_r05_c08.json": "8f2bfc2b0ee0c3f1cb9cdf00c1448f2408ae2c1a98a0de165393a95d9106497b",
+   "gpt2xl_sampling/ascii/f9_r06_c08.json": "8ceee6b4260805faa09f26e3ef9a295a4d04607cfe4fa38ee15fe1e4914df830",
+   "gpt2xl_sampling/ascii/f9_r07_c08.json": "a565742ab6a377f86a66dcb400b2f1e5025aaa5056b4d0671acea36fd14b9213",
+   "gpt2xl_sampling/ascii/f9_r08_c08.json": "672e7038cb4bdc098cc6e3e716a6db60d27d32228c343e85eaf9c6cb66127155",
+   "gpt2xl_sampling/ascii/f9_r09_c08.json": "629d4a2eeba056f513b3f818fabafae4715a7dda2dee6b43bac80a2113f243cd",
+   "gpt2xl_sampling/cells.csv": "248a336aca509cb8a19a964668d950119f9500cc59c12951a3f82dac7b55547e",
+   "gpt2xl_sampling/pdf/f10_r01_c08.json": "3f90f0093ecfc97267e7b4596a2bef6d11b90013fde741b13d9ab80ab398dfe6",
+   "gpt2xl_sampling/pdf/f10_r02_c08.json": "59218a14d1201e80bcb4a957df4346650e1a316dc7d9ef22290a705c44c8ebee",
+   "gpt2xl_sampling/pdf/f10_r03_c08.json": "34a2e08752302100007e778b2f9d9a4cc27148d01f03842e7f5532c52a8e8dab",
+   "gpt2xl_sampling/pdf/f10_r04_c08.json": "b23c483d6abc3ddaaff78e245357f2dd8357bf75f94c1b3ea7684be91320b5eb",
+   "gpt2xl_sampling/pdf/f10_r05_c08.json": "0ffe5010442d596db3876df72fc8afeede929b5cdbe8c1d1ac10b64739499341",
+   "gpt2xl_sampling/pdf/f10_r06_c08.json": "a63523825b1ec30d1a4913e670ab814e87975c721b6bc25799d44901d71c1eaa",
+   "gpt2xl_sampling/pdf/f10_r07_c08.json": "5c46c0de95d7838d9a10a741771e49daaf81d3e532b56cf32f72a038bc88a586",
+   "gpt2xl_sampling/pdf/f10_r08_c08.json": "61e8ec147b1a063e26c52caf5e8e6c28b77e145a8c6fe2e8903b6401ca84d614",
+   "gpt2xl_sampling/pdf/f10_r09_c08.json": "c4b534e36712ef0b0f0db727b2be0aa9f4b6792c82e5335e71f890f757092abe",
+   "gpt2xl_sampling/pdf/f11_r01_c08.json": "8c3a8b4b3e7c1e748b02f0078aef4a5b7cd553ddffb639be50ef74d2bc7fb1a4",
+   "gpt2xl_sampling/pdf/f11_r02_c08.json": "13b39b28379d44c89a90b2f30543cc23fbfa598cb394476edbaf04742f6b944c",
+   "gpt2xl_sampling/pdf/f11_r03_c08.json": "f53ed35ac0fc5eb3f1afdd078dc11ff431362c0f6bf32f03c1ee33708d4abd8c",
+   "gpt2xl_sampling/pdf/f11_r04_c08.json": "f97fefa9e7b874e75a63a0143346d6515987afac2b2c3924115f99d052ab857f",
+   "gpt2xl_sampling/pdf/f11_r05_c08.json": "f35c2bcaf016215e652847e4471c1f388ca3caf1b935d6d19d459ef001b63fae",
+   "gpt2xl_sampling/pdf/f11_r06_c08.json": "c7f023a7fb2a474265b11d4c2e2f18ef2788adcde801d98102234014a7604343",
+   "gpt2xl_sampling/pdf/f9_r01_c08.json": "41864dda50682415a4fbc4d57c074bcfa3a13d7e2c162c715bfdd0c3c76873dc",
+   "gpt2xl_sampling/pdf/f9_r02_c08.json": "a93fe7eceffd52ab6a3e12a9b225d7e6b0077c2cfe15c68f3e4a24aa9e73e4be",
+   "gpt2xl_sampling/pdf/f9_r03_c08.json": "e6414b3669467667d641aa6a81c0ebddee58dc99d7346adaa5d91ba5e4cc4eb8",
+   "gpt2xl_sampling/pdf/f9_r04_c08.json": "02255494bcbbd630569745483f1093b1225deae553af19f799125a4f406760d7",
+   "gpt2xl_sampling/pdf/f9_r05_c08.json": "97633e1d547b6c85aa4e2acedce745cce02b56c3e7f9bec9716d1c4e9267c62d",
+   "gpt2xl_sampling/pdf/f9_r06_c08.json": "b33a4fbe1e4454baa83937f7e2c471f0eb4ec867be5047eae36ab3f1d033238f",
+   "gpt2xl_sampling/pdf/f9_r07_c08.json": "36a185d7624dc861fb79a105ec66a7e6a2814a0d3a938921bd74020e8ad46806",
+   "gpt2xl_sampling/pdf/f9_r08_c08.json": "e4496392946067fab2ea965e5b0df7cee16330dce8d097545f7816a2efd4f8cf",
+   "gpt2xl_sampling/pdf/f9_r09_c08.json": "bf8b85e1f8e8abe5b954c37c79a1fb21cca85897aee3191651636470ca27585b",
+   "gpt2xl_sampling/pipeline.json": "bd0b51b4b05f3ede503be76304db0667ddcdb1b58f06a83b495f7fc72ec4c323",
+   "gpt2xl_sampling/summary.json": "ec9524279ee859def97beadb0b1c5ffcd7295c45649c69fe438aef4be66a863e"
+  }
+ }
+}

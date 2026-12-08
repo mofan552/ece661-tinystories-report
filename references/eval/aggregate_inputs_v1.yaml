@@ -1,0 +1,979 @@
+schema_version: 1
+root: ${TS_INPUT_ROOT}
+frozen_date: '2026-11-09'
+model_identities:
+  released_1m: {family: released_standard, condition: released_1m, seed: null}
+  released_3m: {family: released_standard, condition: released_3m, seed: null}
+  released_8m: {family: released_standard, condition: released_8m, seed: null}
+  released_28m: {family: released_standard, condition: released_28m, seed: null}
+  released_33m: {family: released_standard, condition: released_33m, seed: null}
+  released_1layer_21m: {family: released_shallow, condition: released_1layer_21m, seed: null}
+  released_2layers_33m: {family: released_shallow, condition: released_2layers_33m, seed: null}
+  gpt2_xl: {family: gpt2_xl_e1_only, condition: gpt2_xl, seed: null}
+  exp-20261109-deep_narrow-s661: {family: ours, condition: deep_narrow, seed: 661}
+  exp-20261109-deep_narrow-s662: {family: ours, condition: deep_narrow, seed: 662}
+  exp-20261109-deep_narrow-s663: {family: ours, condition: deep_narrow, seed: 663}
+  exp-20261109-deep_narrow-s664: {family: ours, condition: deep_narrow, seed: 664}
+  exp-20261109-deep_narrow-s665: {family: ours, condition: deep_narrow, seed: 665}
+  exp-20261109-ref-s661: {family: ours, condition: ref, seed: 661}
+  exp-20261109-ref-s662: {family: ours, condition: ref, seed: 662}
+  exp-20261109-ref-s663: {family: ours, condition: ref, seed: 663}
+  exp-20261109-ref-s664: {family: ours, condition: ref, seed: 664}
+  exp-20261109-ref-s665: {family: ours, condition: ref, seed: 665}
+  exp-20261109-shallow_wide-s661: {family: ours, condition: shallow_wide, seed: 661}
+  exp-20261109-shallow_wide-s662: {family: ours, condition: shallow_wide, seed: 662}
+  exp-20261109-shallow_wide-s663: {family: ours, condition: shallow_wide, seed: 663}
+  exp-20261109-shallow_wide-s664: {family: ours, condition: shallow_wide, seed: 664}
+  exp-20261109-shallow_wide-s665: {family: ours, condition: shallow_wide, seed: 665}
+  exp-20261110-deep_narrow-topk-s661: {family: ours, condition: deep_narrow-topk, seed: 661}
+  exp-20261110-deep_narrow-topk-s662: {family: ours, condition: deep_narrow-topk, seed: 662}
+  exp-20261110-deep_narrow-topk-s663: {family: ours, condition: deep_narrow-topk, seed: 663}
+  exp-20261110-deep_narrow-topk-s664: {family: ours, condition: deep_narrow-topk, seed: 664}
+  exp-20261110-deep_narrow-topk-s665: {family: ours, condition: deep_narrow-topk, seed: 665}
+  exp-20261110-ref-rand-s661: {family: ours, condition: ref-rand, seed: 661}
+  exp-20261110-ref-rand-s662: {family: ours, condition: ref-rand, seed: 662}
+  exp-20261110-ref-rand-s663: {family: ours, condition: ref-rand, seed: 663}
+  exp-20261110-ref-rand-s664: {family: ours, condition: ref-rand, seed: 664}
+  exp-20261110-ref-rand-s665: {family: ours, condition: ref-rand, seed: 665}
+  exp-20261110-ref-topk-s661: {family: ours, condition: ref-topk, seed: 661}
+  exp-20261110-ref-topk-s662: {family: ours, condition: ref-topk, seed: 662}
+  exp-20261110-ref-topk-s663: {family: ours, condition: ref-topk, seed: 663}
+  exp-20261110-ref-topk-s664: {family: ours, condition: ref-topk, seed: 664}
+  exp-20261110-ref-topk-s665: {family: ours, condition: ref-topk, seed: 665}
+  exp-20261110-shallow_wide-topk-s661: {family: ours, condition: shallow_wide-topk, seed: 661}
+  exp-20261110-shallow_wide-topk-s662: {family: ours, condition: shallow_wide-topk, seed: 662}
+  exp-20261110-shallow_wide-topk-s663: {family: ours, condition: shallow_wide-topk, seed: 663}
+  exp-20261110-shallow_wide-topk-s664: {family: ours, condition: shallow_wide-topk, seed: 664}
+  exp-20261110-shallow_wide-topk-s665: {family: ours, condition: shallow_wide-topk, seed: 665}
+expected:
+  training_runs: 35
+  e3_models: 42
+  seeds:
+  - 661
+  - 662
+  - 663
+  - 664
+  - 665
+training_final:
+  path: key-results/p006_p007_training_final/final_losses.csv
+  kind: csv
+  expected_count: 35
+  sha256: 829c3ef0af38b349a4a5efa96eb72b3ee789da9b4c9e8a485d7e3c613ded8539
+curves:
+- path: runs/train-final-pull/exp-20261109-deep_narrow-s661/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 6694106aa7237c3a94b63e48de88edfae581d03f82c64d49f0155a0fa83867c8
+  model: exp-20261109-deep_narrow-s661
+- path: runs/train-final-pull/exp-20261109-deep_narrow-s662/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 1f9d0901f2911fa3b8260c3dc859524feeca73518e6cc997dd92f4ce4f65ace1
+  model: exp-20261109-deep_narrow-s662
+- path: runs/train-final-pull/exp-20261109-deep_narrow-s663/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: b481f45ce97cdcb68f13682e9652165c9c9a386006601d1dabd04c2a895b168a
+  model: exp-20261109-deep_narrow-s663
+- path: runs/train-final-pull/exp-20261109-deep_narrow-s664/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: ccc1a15cf4f3f74afc6d32b537bf02a4ee4d8c7a4ff8880b6433b2ce37a0df6a
+  model: exp-20261109-deep_narrow-s664
+- path: runs/train-final-pull/exp-20261109-deep_narrow-s665/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 31f390c1322597d1e1c87303cf54f0c1a6b4896789996287c7fb63ce07329b24
+  model: exp-20261109-deep_narrow-s665
+- path: runs/train-final-pull/exp-20261109-ref-s661/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 14a225d363e4f78a708dd20483a8d195af3817d21f2be977608aa573762cc7aa
+  model: exp-20261109-ref-s661
+- path: runs/train-final-pull/exp-20261109-ref-s662/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 450839c8fe5be6c3ad4a86ee9f2b17166965ffa58b3e1507c97cff05bb3b0887
+  model: exp-20261109-ref-s662
+- path: runs/train-final-pull/exp-20261109-ref-s663/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: cab641b9dd6d77f63c83507c2164822269cf690c0e2c7c6734bf73eaf814f68d
+  model: exp-20261109-ref-s663
+- path: runs/train-final-pull/exp-20261109-ref-s664/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 741b43f16858e35990a76eba1133f94cbd9ea7bf988836bcc19b6e9dc1ffb2a8
+  model: exp-20261109-ref-s664
+- path: runs/train-final-pull/exp-20261109-ref-s665/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: b8fc3ac06d2cf3a8952c6a1aa611db731edd1d7309210a55882220fd5048c021
+  model: exp-20261109-ref-s665
+- path: runs/train-final-pull/exp-20261109-shallow_wide-s661/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 8e275e4cd14b3d1d0854038156b09b6e463642cb1676db24c690eeed0ea97e06
+  model: exp-20261109-shallow_wide-s661
+- path: runs/train-final-pull/exp-20261109-shallow_wide-s662/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 0fd8f40a010e17da0ae9e1bbcd9fbf4117c6cc5cef78f8fcf4dda60f05524118
+  model: exp-20261109-shallow_wide-s662
+- path: runs/train-final-pull/exp-20261109-shallow_wide-s663/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: a3b476a05f285ad26bc51b3006ef7d7dfb946b82253901431c782f6a167a5193
+  model: exp-20261109-shallow_wide-s663
+- path: runs/train-final-pull/exp-20261109-shallow_wide-s664/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: d742614846e23a55a27b668dda7bd3ff662ddf5b095e06caca248fb2b6d1478c
+  model: exp-20261109-shallow_wide-s664
+- path: runs/train-final-pull/exp-20261109-shallow_wide-s665/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 949ffa67ed618c6e3f77228a8cd8ec71d7fe9a194bdd424c04dd150da6830995
+  model: exp-20261109-shallow_wide-s665
+- path: runs/train-final-pull/exp-20261110-deep_narrow-topk-s661/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 849fe21e317ba19a0cd8704eb6a0c156a77476eb82623fc992b549a4fbd22372
+  model: exp-20261110-deep_narrow-topk-s661
+- path: runs/train-final-pull/exp-20261110-deep_narrow-topk-s662/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: b52cf06713767860ba5545c22f0593678218b9787a9dc7a815d8c11467ca3204
+  model: exp-20261110-deep_narrow-topk-s662
+- path: runs/train-final-pull/exp-20261110-deep_narrow-topk-s663/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 19f664aa596f63defc47dd8aa42b9a6b024898599e290bd21acce2d4e036179a
+  model: exp-20261110-deep_narrow-topk-s663
+- path: runs/train-final-pull/exp-20261110-deep_narrow-topk-s664/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: a63ee9fa84b3e14670e60801831a0355efd6edbfff6b951f3f13e923faa2a7f7
+  model: exp-20261110-deep_narrow-topk-s664
+- path: runs/train-final-pull/exp-20261110-deep_narrow-topk-s665/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 8107a073187eb76a7986632da6ac119e1caf7eb644667e0f283fb11082d29368
+  model: exp-20261110-deep_narrow-topk-s665
+- path: runs/train-final-pull/exp-20261110-ref-rand-s661/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 2d10c2b545c2ceb4cc6ce19bda3b4c1ed436726a4c270c53a1b4d1607c9e044d
+  model: exp-20261110-ref-rand-s661
+- path: runs/train-final-pull/exp-20261110-ref-rand-s662/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: a1b1324cd75cf4a92255b4cb2b69d6f030081231961310cfc818aa017a83f819
+  model: exp-20261110-ref-rand-s662
+- path: runs/train-final-pull/exp-20261110-ref-rand-s663/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 202449eb7a5440b9bfaa916318a1abe8abc503d9ed4b48fcf90261532068c3d0
+  model: exp-20261110-ref-rand-s663
+- path: runs/train-final-pull/exp-20261110-ref-rand-s664/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: c1c9e3f787092c989fe6b0b0f8443bd0a32eb5df0af94f0cce69aba7727e5140
+  model: exp-20261110-ref-rand-s664
+- path: runs/train-final-pull/exp-20261110-ref-rand-s665/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: ae3511ad593ae3586010310141e0b912ced1179660fb1955873d971e1bb4f736
+  model: exp-20261110-ref-rand-s665
+- path: runs/train-final-pull/exp-20261110-ref-topk-s661/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: b294c67863ebc10c8a3d59247c8a1849bd061fa7bb9b3d063b041f38b8b458b3
+  model: exp-20261110-ref-topk-s661
+- path: runs/train-final-pull/exp-20261110-ref-topk-s662/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: c1fcbe0688ebdcefcb71ec9cf1be00b8587df072d55994446dc7dc01c163bd58
+  model: exp-20261110-ref-topk-s662
+- path: runs/train-final-pull/exp-20261110-ref-topk-s663/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 388bbe52f284f074e6ddbeb5824628ece23b5f6ea07267ecd757636083ab3726
+  model: exp-20261110-ref-topk-s663
+- path: runs/train-final-pull/exp-20261110-ref-topk-s664/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: f5dd2d386eb4d3b13741f0914597e76f8993b19f0bf36a0ad310a79309ebacf7
+  model: exp-20261110-ref-topk-s664
+- path: runs/train-final-pull/exp-20261110-ref-topk-s665/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: f3ce3db93bcdcb00b8855f06d04d4505cac900bae6b5b8a657558092c989f2bb
+  model: exp-20261110-ref-topk-s665
+- path: runs/train-final-pull/exp-20261110-shallow_wide-topk-s661/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: e816141aae6ef0346f957a4a43128155782eea606ad87964886f64879e0dd25f
+  model: exp-20261110-shallow_wide-topk-s661
+- path: runs/train-final-pull/exp-20261110-shallow_wide-topk-s662/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 03e29c3d748243f554f06c5e05654128298082378d61aee142ef41e97826724a
+  model: exp-20261110-shallow_wide-topk-s662
+- path: runs/train-final-pull/exp-20261110-shallow_wide-topk-s663/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: b59c1708e6338d6c1e436b53fbc58b43828aa30cc9ab0910297dd6812486be43
+  model: exp-20261110-shallow_wide-topk-s663
+- path: runs/train-final-pull/exp-20261110-shallow_wide-topk-s664/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 80ce4c4a359a58a0426b54a2b8e97337d8860c9b39849069cb4d838fcf2be691
+  model: exp-20261110-shallow_wide-topk-s664
+- path: runs/train-final-pull/exp-20261110-shallow_wide-topk-s665/metrics.jsonl
+  kind: jsonl
+  expected_count: 4293
+  sha256: 8fc373546abbe1b3e0bc9abb2a9e1f96e212c1fc220276882cb90e537f003226
+  model: exp-20261110-shallow_wide-topk-s665
+e3:
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s661/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 32ae8bfe51a7816ecd4f569eaa9a18518f0ce126d0b43b95e50fb89734b73b46
+  model: exp-20261109-deep_narrow-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s662/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 41215832ecf513ae842bf6f0b8ff715e2088710748358f55b29e216d516f62ad
+  model: exp-20261109-deep_narrow-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s663/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 775865e62873a32ad52d6d87e2805735183d3f1c326ee80131184da642bb1a39
+  model: exp-20261109-deep_narrow-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s664/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: c299e944163ceb5faba2f815e7488f2c51a38adf79b78b1ea11a41db06f46395
+  model: exp-20261109-deep_narrow-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s665/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: fcac6f7533e7e854fff8a06fa0884d73575eb4cd89040a952908692efb462862
+  model: exp-20261109-deep_narrow-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s661/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: f803c96294160cf99f607ec03affcd0b4c317ed13dd03c1785adf0ebce1a0805
+  model: exp-20261109-ref-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s662/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: e2d8989b47d0ccc3944fbe7e56c0e919aa60304c3a2b2a4e3460e286b179b524
+  model: exp-20261109-ref-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s663/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 88803b698e2c20c8d0f846a91f07cf6cf264b050a988278a813883db43378388
+  model: exp-20261109-ref-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s664/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 4384e6c9501d10dc673680e73fc0a25d3bc1c25eb6e8bd1b57818c148720de36
+  model: exp-20261109-ref-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s665/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 0ac9f216ba45189e2d6d8095ccb8c90a21c5ef9a6dbf0914de3557d7f4ffc461
+  model: exp-20261109-ref-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s661/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 4012cadb92f67fa96669265c3f8af625be137a9d8363408d73a721bf39508a92
+  model: exp-20261109-shallow_wide-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s662/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 5059b5921516c352f170d8353758c52f3f409e7f4c7338a13ee673c7acb40ade
+  model: exp-20261109-shallow_wide-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s663/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: b87aea2331766c9eb5aca5df747fdc84328b5c862490d560acc78aa16197cac3
+  model: exp-20261109-shallow_wide-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s664/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: d916caab9ea516108f9d71ca490735899c7e0fd1c3121497324ee12adce59ae0
+  model: exp-20261109-shallow_wide-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s665/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: e02dc728cdf8135edfc8f58bcc0169d6799690674f4ba27b1614ffaa212f47f8
+  model: exp-20261109-shallow_wide-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s661/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 1abe0b6f75d27bfbe058a22fb846324f545fa15684b58ee95048c95740314948
+  model: exp-20261110-deep_narrow-topk-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s662/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: a850f97cbf94be953a88cdf81169dcc68899bc1d4dbf9ab62fcc34b53f9d5f96
+  model: exp-20261110-deep_narrow-topk-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s663/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 67667177a78c58a5fe53ef25a59bc935e1a8b544d9783cf84a042c4e1941a1b5
+  model: exp-20261110-deep_narrow-topk-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s664/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 22f9b50d33fe8030f2ffcccfe402b0aeb12031e0b3978dac6231dda5eb807c5c
+  model: exp-20261110-deep_narrow-topk-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s665/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: ea76818d7c1fbe779d4c953752046d82db5e45e9102942fab8ea501c13e3640f
+  model: exp-20261110-deep_narrow-topk-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s661/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 83b61d6ee4572526222fad023760433cbb022b0601fbcf0a0e8e80282ecbf422
+  model: exp-20261110-ref-rand-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s662/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 594a20ea114a9ab237b548a2b5e3426bc8e36031cf247538da88fdb93243bbc2
+  model: exp-20261110-ref-rand-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s663/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: c3e6336fe346ce161c85e677a87ab99dbfa6ed2e1600080d0acecd8c15cbaf65
+  model: exp-20261110-ref-rand-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s664/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 1b2736703e230d7d5f2d2889a5d11ca04610799139815188a92b4115c12e1de5
+  model: exp-20261110-ref-rand-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s665/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 71fbf6785cf4ce87a6a03763932e45ffcaa4346d4289fdefe24517ea7ef67f34
+  model: exp-20261110-ref-rand-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s661/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 635cbdd52bf359b2e50f57c971a53455dd7cdb73c06eeb59b7a1ed94eda09917
+  model: exp-20261110-ref-topk-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s662/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 5cee814491ed07fbb886b519bb81311524131239570067cc2171c1535cd95a49
+  model: exp-20261110-ref-topk-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s663/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 15a1071c6f6a1c695e694edc8ceb653b100da668fc1218fc6e44cf2227e476d2
+  model: exp-20261110-ref-topk-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s664/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: c95af66ec6ffebb0741d90b583bfe07223d7a69e69c2b804b7443dec08cc6e80
+  model: exp-20261110-ref-topk-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s665/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: ae5f9a3579b821369d761f1182f4fa54353c7a2b70488e1c715692325386b4a9
+  model: exp-20261110-ref-topk-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s661/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 2ebf0c1b800fc3a713b8497a72cbd074717fedd13d85082ced57609329f1399d
+  model: exp-20261110-shallow_wide-topk-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s662/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 6438eac1481dbea924949c1d7297068095685abb9e3238f5cb0ad257f1898d76
+  model: exp-20261110-shallow_wide-topk-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s663/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 532a28dd7cc8d07c820fd181ee85d8553e5972c87b557a3342b8789d53736c8e
+  model: exp-20261110-shallow_wide-topk-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s664/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: d4bfcba7bda9ed77823aaf129514a4542ad7e0ce17bdb1bd6791f7ccd140c57d
+  model: exp-20261110-shallow_wide-topk-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s665/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 7587d2a20edde5fb371cfd38f036dbfeee9ed256fb8dd84f48143e599802aa27
+  model: exp-20261110-shallow_wide-topk-s665
+- path: runs/eval-20261109-token-loss/outputs/released_1m/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 0e1edaa6ffd4a19abb2f581fcb4029b7a8b9ae6199817a1319a927eb0bbeecf8
+  model: released_1m
+- path: runs/eval-20261109-token-loss/outputs/released_3m/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 7fc2ef3d878f3f84b2155376cc481e7b9e4dc6c81d4b821511523de876397e16
+  model: released_3m
+- path: runs/eval-20261109-token-loss/outputs/released_8m/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 00bbdff1c426e6e3cffed54c1964412fa19a82c32cd3d49ec629cad80439e5c0
+  model: released_8m
+- path: runs/eval-20261109-token-loss/outputs/released_28m/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: c3a84fd97b891677b9bff422f894fa1347bae10f9a87e0e8f391b78e3a2fd4fd
+  model: released_28m
+- path: runs/eval-20261109-token-loss/outputs/released_33m/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 12f84fb788a24605adfd90c5d948afc480739820200f41e3bf4a3dbb79e973d8
+  model: released_33m
+- path: runs/eval-20261109-token-loss/outputs/released_1layer_21m/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: 135e8744ad687b2b637b4bc9afd7b7ace125652894018d330b5baa564636cf84
+  model: released_1layer_21m
+- path: runs/eval-20261109-token-loss/outputs/released_2layers_33m/summary.csv
+  kind: csv
+  expected_count: 60
+  sha256: c8f4c7f1e0f5e887dc6bef038d0f73de3a8d08904655900770ec8facdce81d6f
+  model: released_2layers_33m
+e3_metadata:
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s661/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-deep_narrow-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s662/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-deep_narrow-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s663/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-deep_narrow-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s664/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-deep_narrow-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-deep_narrow-s665/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-deep_narrow-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s661/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-ref-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s662/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-ref-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s663/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-ref-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s664/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-ref-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-ref-s665/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-ref-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s661/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-shallow_wide-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s662/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-shallow_wide-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s663/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-shallow_wide-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s664/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-shallow_wide-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261109-shallow_wide-s665/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261109-shallow_wide-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s661/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-deep_narrow-topk-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s662/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-deep_narrow-topk-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s663/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-deep_narrow-topk-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s664/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-deep_narrow-topk-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-deep_narrow-topk-s665/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-deep_narrow-topk-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s661/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-rand-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s662/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-rand-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s663/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-rand-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s664/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-rand-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-rand-s665/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-rand-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s661/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-topk-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s662/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-topk-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s663/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-topk-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s664/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-topk-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-ref-topk-s665/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-ref-topk-s665
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s661/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-shallow_wide-topk-s661
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s662/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-shallow_wide-topk-s662
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s663/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-shallow_wide-topk-s663
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s664/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-shallow_wide-topk-s664
+- path: runs/eval-20261109-token-loss/outputs/exp-20261110-shallow_wide-topk-s665/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: exp-20261110-shallow_wide-topk-s665
+- path: runs/eval-20261109-token-loss/outputs/released_1m/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: released_1m
+- path: runs/eval-20261109-token-loss/outputs/released_3m/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: released_3m
+- path: runs/eval-20261109-token-loss/outputs/released_8m/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: released_8m
+- path: runs/eval-20261109-token-loss/outputs/released_28m/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: released_28m
+- path: runs/eval-20261109-token-loss/outputs/released_33m/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: released_33m
+- path: runs/eval-20261109-token-loss/outputs/released_1layer_21m/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: released_1layer_21m
+- path: runs/eval-20261109-token-loss/outputs/released_2layers_33m/groups.json
+  kind: file
+  expected_count: 1
+  sha256: 5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d
+  model: released_2layers_33m
+judges:
+- task: e1
+  cohort: released
+  expected_models: 8
+  files:
+    items:
+      path: runs/eval-20261109-judge_e1_released/items.jsonl
+      kind: jsonl
+      expected_count: 432
+      sha256: 546c1740043de3192edbfaee78801265e5d6344a358835a5a7da38ac4d945db9
+    key:
+      path: runs/eval-20261109-judge_e1_released/key.json
+      kind: file
+      expected_count: 1
+      sha256: 9773e8d3582f444ba874b9b024b163400cc842c9945f024ffe6149c3a1c0e665
+    primary:
+      path: runs/eval-20261109-judge_e1_released/verdicts/gemini-3.8-flash-high.json
+      kind: verdicts
+      expected_count: 432
+      sha256: b4d9dfc373dc8ee434124ba3461beec1b592eb9031a30819d21bdfbad63819ef
+    secondary:
+      path: runs/eval-20261109-judge_e1_released/verdicts/claude-cli/claude-sonnet-5-5.json
+      kind: verdicts
+      expected_count: 432
+      sha256: null
+    report:
+      path: runs/eval-20261109-judge_e1_released/report.json
+      kind: file
+      expected_count: 1
+      sha256: null
+      observed_legacy_sha256: 9999dc6315140a08d8462f3445788452301efebe2d1ec9dc559a50be0bfc9a06
+    final:
+      path: runs/eval-20261109-judge_e1_released/final.jsonl
+      kind: jsonl
+      expected_count: 432
+      sha256: null
+      observed_legacy_sha256: 22017daabd04931401fbcf0590c1835ef242e85a72a16e9b3818b24f7396ceb0
+    agy_secondary:
+      path: runs/eval-20261109-judge_e1_released/verdicts/claude-sonnet-5-5-medium.json
+      kind: verdicts
+      expected_count: 432
+      sha256: 073978ccc5f803dd27a7078748f16712cc47be35f9c3eac659eb97c936699e1e
+    adjudicator:
+      path: runs/eval-20261109-judge_e1_released/verdicts/gemini-4-argon-high__dual.json
+      kind: verdicts
+      expected_count: null
+      sha256: null
+  protocol: dual
+- task: e1
+  cohort: ours
+  expected_models: 35
+  files:
+    items:
+      path: runs/eval-20261109-judge_e1_ours/items.jsonl
+      kind: jsonl
+      expected_count: 1890
+      sha256: 83c4748d7152fd2f7fa90a81985de1a8473d9fde50ef9b1e1c64abcdb6b95264
+    key:
+      path: runs/eval-20261109-judge_e1_ours/key.json
+      kind: file
+      expected_count: 1
+      sha256: 0527fb3f8b9fc0f7d4de0412eb44081beb6168cc4cac8aed8458c65500974c81
+    primary:
+      path: runs/eval-20261109-judge_e1_ours/verdicts/gemini-3.8-flash-high.json
+      kind: verdicts
+      expected_count: 1890
+      sha256: null
+      observed_sha256_at_freeze: 5a797be3d75434685c1a5986fa54653e030d4182029319d61c9a9c55694744f4
+      freeze_status: in_progress
+    secondary:
+      path: runs/eval-20261109-judge_e1_ours/verdicts/claude-cli/claude-sonnet-5-5.json
+      kind: verdicts
+      expected_count: 1890
+      sha256: null
+    report:
+      path: runs/eval-20261109-judge_e1_ours/report.json
+      kind: file
+      expected_count: 1
+      sha256: null
+    final:
+      path: runs/eval-20261109-judge_e1_ours/final.jsonl
+      kind: jsonl
+      expected_count: 1890
+      sha256: null
+    audit:
+      path: runs/eval-20261109-judge_e1_ours/audit_subset.json
+      kind: file
+      expected_count: 1
+      sha256: d11ace2974d728ccc938a6e2e9f929188e136e790c0cd612881c1b04dbe02563
+    agy_secondary:
+      path: runs/eval-20261109-judge_e1_ours/verdicts/claude-sonnet-5-5-medium__audit.json
+      kind: verdicts
+      expected_count: null
+      sha256: null
+    adjudicator:
+      path: runs/eval-20261109-judge_e1_ours/verdicts/gemini-4-argon-high__dual.json
+      kind: verdicts
+      expected_count: null
+      sha256: null
+  protocol: dual
+- task: c9
+  cohort: released
+  expected_models: 7
+  files:
+    items:
+      path: runs/eval-20261109-judge_c9_released/items.jsonl
+      kind: jsonl
+      expected_count: 1050
+      sha256: 6da8d32c408912ef219b541c818dd1bdbf7f371b4788e03a5ca5b9c53b3b1f65
+    key:
+      path: runs/eval-20261109-judge_c9_released/key.json
+      kind: file
+      expected_count: 1
+      sha256: acea1541d8f86d79819376980b13beb43d806e8405a2ffabaddfe535e0c73c49
+    primary:
+      path: runs/eval-20261109-judge_c9_released/verdicts/gemini-3.8-flash-high.json
+      kind: verdicts
+      expected_count: 1050
+      sha256: 49b7bc1e36ccadb01cf6b999b882fa3ef1df23e44fdfb0112922fec1677459db
+    secondary:
+      path: runs/eval-20261109-judge_c9_released/verdicts/claude-cli/claude-sonnet-5-5.json
+      kind: verdicts
+      expected_count: 1050
+      sha256: null
+    report:
+      path: runs/eval-20261109-judge_c9_released/report.json
+      kind: file
+      expected_count: 1
+      sha256: null
+    final:
+      path: runs/eval-20261109-judge_c9_released/final.jsonl
+      kind: jsonl
+      expected_count: 1050
+      sha256: null
+    audit:
+      path: runs/eval-20261109-judge_c9_released/audit_subset.json
+      kind: file
+      expected_count: 1
+      sha256: 5c867653b184227246fb69ff962716a75575a306058141d237d48967fdb3242a
+    agy_secondary:
+      path: runs/eval-20261109-judge_c9_released/verdicts/claude-sonnet-5-5-medium__audit.json
+      kind: verdicts
+      expected_count: null
+      sha256: null
+    adjudicator:
+      path: runs/eval-20261109-judge_c9_released/verdicts/gemini-4-argon-high__dual.json
+      kind: verdicts
+      expected_count: null
+      sha256: null
+  protocol: dual
+- task: c9
+  cohort: ours
+  expected_models: 35
+  files:
+    items:
+      path: runs/eval-20261109-judge_c9_ours/items.jsonl
+      kind: jsonl
+      expected_count: 5250
+      sha256: 391206d8142701bf3c3575424c86652f5335f72531bddad98713fffaab49b445
+    key:
+      path: runs/eval-20261109-judge_c9_ours/key.json
+      kind: file
+      expected_count: 1
+      sha256: 31d1a6690adbef975f63cd14dcdfdf9b6b6ed6db0e9c0e32cf1dd2a07e7c5e12
+    primary:
+      path: runs/eval-20261109-judge_c9_ours/verdicts/gemini-3.8-flash-high.json
+      kind: verdicts
+      expected_count: 5250
+      sha256: null
+      observed_sha256_at_freeze: b993013cdce2e4743f7bef38d0672ae949e90cd982a97593aa4cec6dc6d0bb41
+      freeze_status: in_progress
+    secondary:
+      path: runs/eval-20261109-judge_c9_ours/verdicts/claude-cli/claude-sonnet-5-5.json
+      kind: verdicts
+      expected_count: 5250
+      sha256: null
+    report:
+      path: runs/eval-20261109-judge_c9_ours/report.json
+      kind: file
+      expected_count: 1
+      sha256: null
+    final:
+      path: runs/eval-20261109-judge_c9_ours/final.jsonl
+      kind: jsonl
+      expected_count: 5250
+      sha256: null
+    audit:
+      path: runs/eval-20261109-judge_c9_ours/audit_subset.json
+      kind: file
+      expected_count: 1
+      sha256: bde347ca32e531398136453e4404d91d8e2a5cc8ca6d1df3c0baf994a5d911a1
+    agy_secondary:
+      path: runs/eval-20261109-judge_c9_ours/verdicts/claude-sonnet-5-5-medium__audit.json
+      kind: verdicts
+      expected_count: null
+      sha256: null
+    adjudicator:
+      path: runs/eval-20261109-judge_c9_ours/verdicts/gemini-4-argon-high__dual.json
+      kind: verdicts
+      expected_count: null
+      sha256: null
+  protocol: dual
+overlap:
+- path: runs/eval-20261109-overlap-released/outputs
+  cohort: released
+  models:
+  - released_1m
+  - released_3m
+  - released_8m
+  - released_28m
+  - released_33m
+  - released_1layer_21m
+  - released_2layers_33m
+  expected_tables_per_model: 6
+  frozen_files: {}
+- path: runs/eval-20261109-overlap-ours/outputs
+  cohort: ours
+  models:
+  - exp-20261109-deep_narrow-s661
+  - exp-20261109-deep_narrow-s662
+  - exp-20261109-deep_narrow-s663
+  - exp-20261109-deep_narrow-s664
+  - exp-20261109-deep_narrow-s665
+  - exp-20261109-ref-s661
+  - exp-20261109-ref-s662
+  - exp-20261109-ref-s663
+  - exp-20261109-ref-s664
+  - exp-20261109-ref-s665
+  - exp-20261109-shallow_wide-s661
+  - exp-20261109-shallow_wide-s662
+  - exp-20261109-shallow_wide-s663
+  - exp-20261109-shallow_wide-s664
+  - exp-20261109-shallow_wide-s665
+  - exp-20261110-deep_narrow-topk-s661
+  - exp-20261110-deep_narrow-topk-s662
+  - exp-20261110-deep_narrow-topk-s663
+  - exp-20261110-deep_narrow-topk-s664
+  - exp-20261110-deep_narrow-topk-s665
+  - exp-20261110-ref-rand-s661
+  - exp-20261110-ref-rand-s662
+  - exp-20261110-ref-rand-s663
+  - exp-20261110-ref-rand-s664
+  - exp-20261110-ref-rand-s665
+  - exp-20261110-ref-topk-s661
+  - exp-20261110-ref-topk-s662
+  - exp-20261110-ref-topk-s663
+  - exp-20261110-ref-topk-s664
+  - exp-20261110-ref-topk-s665
+  - exp-20261110-shallow_wide-topk-s661
+  - exp-20261110-shallow_wide-topk-s662
+  - exp-20261110-shallow_wide-topk-s663
+  - exp-20261110-shallow_wide-topk-s664
+  - exp-20261110-shallow_wide-topk-s665
+  expected_tables_per_model: 6
+  frozen_files: {}
+auxiliary:
+  design:
+    path: notes/evaluation/evaluation_design_amendment_v2.md
+    kind: file
+    expected_count: 1
+    # Registry binds the design as amended through the 2026-11-10 runtime-change addendum;
+    # earlier hash 019a5936... was the pre-amendment version.
+    sha256: e1eac4d61db77d8a6e04bbc10fdd01dc058935d97a37a4f4510e085dbee03963
+  workplan:
+    path: notes/aggregation/final_aggregation_plan_for_both_reports.md
+    kind: file
+    expected_count: 1
+    sha256: 2a5f693fc97c72571f7352f92d2e3b83c548b1e8d4d9f52c715384bfd14f2c22
+  practical_threshold:
+    path: notes/planning/main_run_plan_v1.md
+    kind: file
+    expected_count: 1
+    sha256: d573d1863101cfb30ea82977b47fa9fa11a4181d002f370fea4974ec152d695d
+  filtering_facts:
+    path: notes/filtering/vocab_filtering_facts_v01.md
+    kind: file
+    expected_count: 1
+    sha256: 64c90c4484785d06eb77a73a7e4b7296ede4f8cc3e9cb9854bf8fe2874076157
+  filter_report:
+    path: data/filtered_topk/filter_report.json
+    kind: file
+    expected_count: 1
+    sha256: null
+  e3_provenance:
+    path: key-results/p005_e3_released/provenance.json
+    kind: file
+    expected_count: 1
+    sha256: 3714ca5bd680ea3f1e034706e0171686cb3ace2c214266c2c8030b9fef2a65e5
+  released_family:
+    path: key-results/p005_e3_released/summary.md
+    kind: file
+    expected_count: 1
+    sha256: 83db95b945d6ae7872bf333b510f6c97aff1f2175940d0b7b4657f03f37f68be
+  train_code:
+    path: code/main/tinystories/train.py
+    kind: file
+    expected_count: 1
+    sha256: 4ada5d5ef109c0e15ded8a2698b93fdb07e04833b69830b05c30edc86fb5c620
+  sampling_code:
+    path: code/main/tinystories/training_utils.py
+    kind: file
+    expected_count: 1
+    sha256: 5cbf890f722ba53e898adff49e05d5f9ef24e7da648f607ebbd1c537904ac3ba
+  ref_config:
+    path: code/main/configs/main_ref.yaml
+    kind: file
+    expected_count: 1
+    sha256: 2a5e2be08c304faa7752650d5c469296c046ac0d3990fd501bfd2382e37a3232
+  deep_narrow_config:
+    path: code/main/configs/main_deep_narrow.yaml
+    kind: file
+    expected_count: 1
+    sha256: 6876a1d1d07286dae66dad1434145839813fb85e52b38a5346c8b274c920c225
+  shallow_wide_config:
+    path: code/main/configs/main_shallow_wide.yaml
+    kind: file
+    expected_count: 1
+    sha256: f538bac9637eca762a509b760575f3b2ea6855cc31ef38a5199f15b1ab83dba8
+snapshot_policy: Completed inputs are SHA256-pinned; ongoing judge checkpoints record
+  observed SHA256 only and must reach their expected count before use.

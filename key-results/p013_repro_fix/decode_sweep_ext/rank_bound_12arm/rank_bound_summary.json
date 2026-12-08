@@ -1,0 +1,137 @@
+{
+  "above_50_definition": "max rank >50 in every selected arm",
+  "arms": [
+    "as_printed_B1_bos_off_full",
+    "as_printed_B1_bos_off_top10k",
+    "as_printed_B2_bos_off_full",
+    "as_printed_B2_bos_off_top10k",
+    "as_printed_B3_bos_off_full",
+    "as_printed_B3_bos_off_top10k",
+    "ascii_B1_bos_off_full",
+    "ascii_B1_bos_off_top10k",
+    "ascii_B2_bos_off_full",
+    "ascii_B2_bos_off_top10k",
+    "ascii_B3_bos_off_full",
+    "ascii_B3_bos_off_top10k"
+  ],
+  "best_arm_tie_break": "first arm in selected order",
+  "columns": {
+    "1M 8 layers": {
+      "flagged": 1,
+      "flagged_above_50": 1,
+      "flagged_and_ever_matched": 0,
+      "matched": 20,
+      "matched_and_flagged": 0,
+      "unmatched": 4,
+      "unmatched_above_50": 1,
+      "unmatched_inside": 3,
+      "unmatched_outside": 1
+    },
+    "2.5M 8 layers": {
+      "flagged": 0,
+      "flagged_above_50": 0,
+      "flagged_and_ever_matched": 0,
+      "matched": 23,
+      "matched_and_flagged": 0,
+      "unmatched": 1,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 1,
+      "unmatched_outside": 0
+    },
+    "21M 1 layer": {
+      "flagged": 2,
+      "flagged_above_50": 0,
+      "flagged_and_ever_matched": 0,
+      "matched": 1,
+      "matched_and_flagged": 0,
+      "unmatched": 23,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 21,
+      "unmatched_outside": 2
+    },
+    "28M 8 layers": {
+      "flagged": 0,
+      "flagged_above_50": 0,
+      "flagged_and_ever_matched": 0,
+      "matched": 20,
+      "matched_and_flagged": 0,
+      "unmatched": 4,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 4,
+      "unmatched_outside": 0
+    },
+    "33M 2 layers": {
+      "flagged": 2,
+      "flagged_above_50": 0,
+      "flagged_and_ever_matched": 0,
+      "matched": 5,
+      "matched_and_flagged": 0,
+      "unmatched": 19,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 17,
+      "unmatched_outside": 2
+    },
+    "33M 4 layers": {
+      "flagged": 0,
+      "flagged_above_50": 0,
+      "flagged_and_ever_matched": 0,
+      "matched": 21,
+      "matched_and_flagged": 0,
+      "unmatched": 3,
+      "unmatched_above_50": 0,
+      "unmatched_inside": 3,
+      "unmatched_outside": 0
+    },
+    "8.3M 8 layers": {
+      "flagged": 1,
+      "flagged_above_50": 1,
+      "flagged_and_ever_matched": 0,
+      "matched": 19,
+      "matched_and_flagged": 0,
+      "unmatched": 5,
+      "unmatched_above_50": 1,
+      "unmatched_inside": 4,
+      "unmatched_outside": 1
+    },
+    "GPT2-XL (1.5B)": {
+      "flagged": 10,
+      "flagged_above_50": 2,
+      "flagged_and_ever_matched": 0,
+      "matched": 4,
+      "matched_and_flagged": 0,
+      "unmatched": 20,
+      "unmatched_above_50": 2,
+      "unmatched_inside": 10,
+      "unmatched_outside": 10
+    }
+  },
+  "justification": "A cell is flagged when every selected arm has a printed-token rank above 10. Exclusion from a vocabulary mask counts as infinite rank. The diagnostic assumes the scored prefix, tokenization, ordering and tie handling apply.",
+  "per_token_sha256": {
+    "as_printed_B1_bos_off_full": "f66bbb28e7bdd8f33d65072a0ecbd612a77d1f9ec8a90d6c3fd68f89d60ce1ae",
+    "as_printed_B1_bos_off_top10k": "00597dfda98b19dbffb077b60fc048de4f683764aee34c630f290a5b448c6469",
+    "as_printed_B2_bos_off_full": "98b7c0fb35fe2362190284fd293ff1ea31f8a738dbb5a0ece3158f83b59eea65",
+    "as_printed_B2_bos_off_top10k": "824352ce169983afc9846e7c6bdcda560602704f72c1eb5fe50196e91cf65166",
+    "as_printed_B3_bos_off_full": "42fe163c6ef0dcfab9754f10ff21965542551f21c02ec6629a4057d7b4e3c658",
+    "as_printed_B3_bos_off_top10k": "9466cab1b2085abc0ad23bf07ff3a76162f591c33b85022a9644502b2f5ceab6",
+    "ascii_B1_bos_off_full": "2ebc86e8985644ad6ace0c2d0a08fe7dfc6ec0836af18b33ae572fa235bddc1e",
+    "ascii_B1_bos_off_top10k": "1e58c2e2a7139701f77d618c44180baaa19b42e2412c474f173b187744ea57ce",
+    "ascii_B2_bos_off_full": "a92eefcc7d49dccf53a8ba6ec4f17f9c4503306facc94c7fe5de8c90541d3b0f",
+    "ascii_B2_bos_off_top10k": "f131e8de0135e2af27863d2f0e92b51dbee1fc3b672233ab62b4ad3940b240a4",
+    "ascii_B3_bos_off_full": "59c36545af6832ca9160737d0ea06e99df34051d6f07ebd12fff38fb67b2baf7",
+    "ascii_B3_bos_off_top10k": "441d1fb6fcdda611f60fcf9972c9b5adfd4041a04bb8b112d59b5a37d40bbe2d"
+  },
+  "status": "post hoc, exploratory, not registered",
+  "sweep_cells_sha256": "2af074c8b88be7ea4fa90b49b0f5119f404bac3d1fa54d9b2b590fbfb82a896f",
+  "totals": {
+    "flagged": 16,
+    "flagged_above_50": 4,
+    "flagged_and_ever_matched": 0,
+    "matched": 113,
+    "matched_and_flagged": 0,
+    "unmatched": 79,
+    "unmatched_above_50": 4,
+    "unmatched_inside": 63,
+    "unmatched_outside": 16
+  },
+  "unreachable_rank": "inf"
+}

@@ -1,0 +1,419 @@
+{
+  "boundary_details": "Duke-only D3 teacher-forced likelihood, dry-run unless --apply.\n\nBoundary rule (fixed, never selected by likelihood): E1 prepare_item encodes the\nunchanged prompt with add_special_tokens=False, and decode_batch appends generated\nIDs to that immutable prefix. Here we independently encode the printed continuation\nwith add_special_tokens=False and concatenate the two ID lists. No whitespace is\ninserted, removed or normalised; no BOS/EOS is added; prompt+text is NEVER jointly\nretokenised. A printed suffix starting mid-word or lacking a leading space therefore\nstays exactly that suffix, even if joint BPE would merge across the boundary. This\nliteral-text convention cannot recover whitespace lost in PDF extraction, so its\nlikelihood is conditional on the extracted text, not reconstructed author tokens.\nControls use stored generated_token_ids (not re-encoded completion text), truncated\nto the printed target token count, retaining EOS if reached. Short controls are\nreported without padding. Each nonempty span uses one full causal forward pass.\n\nPositions/first_non_argmax_index are zero-based continuation indices; no divergence\nis CSV blank/JSON null. Rank is one-based, descending logit, ascending token ID for\nties, matching torch.argmax. Column means/shares pool tokens, all_argmax shares pool\ncells, and medians pool only non-argmax tokens. Means use log_softmax directly to\navoid probability underflow. Printed and control summaries have separate source rows.\n",
+  "boundary_rule": "independent_literal_encoding_no_added_space_v1",
+  "commit_sha": "0f8063c22084f42d0214e6792c8197436c54dfa7",
+  "fingerprint": "c02fbf72bc3c70223a0247116d19889e6623beb5dc8c8f503eabc3d3d4a512c9",
+  "inputs": {
+    "boundary_rule": "independent_literal_encoding_no_added_space_v1",
+    "commit_sha": "0f8063c22084f42d0214e6792c8197436c54dfa7",
+    "context_ceiling": 512,
+    "dtype": "fp32",
+    "files": {
+      "cells": {
+        "bytes": 185280,
+        "path": "/cluster/storage/userid/ece661_tinystories/code/0f8063c22084f42d0214e6792c8197436c54dfa7/references/eval/paper_fig9_11_cells_v1.json",
+        "sha256": "c7cdb9d5758315bf44f23c1e49214f6e054947972cfb42887d0a8a0cbe71bda8"
+      },
+      "columns": {
+        "bytes": 1941,
+        "path": "/cluster/storage/userid/ece661_tinystories/code/0f8063c22084f42d0214e6792c8197436c54dfa7/references/eval/paper_fig_columns_v1.yaml",
+        "sha256": "380bbb13529e5fba62a5a0726df68f49a356c3b9abff86e450c244a2c8db6ae2"
+      },
+      "data_config": {
+        "bytes": 566,
+        "path": "/cluster/storage/userid/ece661_tinystories/code/0f8063c22084f42d0214e6792c8197436c54dfa7/code/main/configs/data.yaml",
+        "sha256": "4210121a85389b964e596e07ffdc4613dea2f3aedaad53324cac0d6923848c53"
+      },
+      "greedy:gpt2_xl": {
+        "bytes": 73298,
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/gpt2_xl/e1.jsonl",
+        "sha256": "ff6479e94d444ac14deda11bb49f09fb0137131be8407b1cffc8028e883aac45"
+      },
+      "greedy:released_1layer_21m": {
+        "bytes": 72515,
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_1layer_21m/e1.jsonl",
+        "sha256": "6e3581d68c85b4e23c361001550e2525ab673c7075040c04f5f43e3d4a0c216a"
+      },
+      "greedy:released_1m": {
+        "bytes": 71998,
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_1m/e1.jsonl",
+        "sha256": "1dc80ccb077e465899b55348d069099434618cc925248e23f0024617fd36136e"
+      },
+      "greedy:released_28m": {
+        "bytes": 72631,
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_28m/e1.jsonl",
+        "sha256": "2cf5c724c2335e014ee0a306d58c9c11f6ae4aa5d9a775578a0c94428a5f92ff"
+      },
+      "greedy:released_2layers_33m": {
+        "bytes": 72140,
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_2layers_33m/e1.jsonl",
+        "sha256": "7bbcce9fedacf2c208a5c7238f7acc2c78a3dca4961300acb164f1176aa7e521"
+      },
+      "greedy:released_33m": {
+        "bytes": 72233,
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_33m/e1.jsonl",
+        "sha256": "257b1e68a4732c43ea35e283ea3a7a66ed1ac0444dd7a45f0f5a17750fc643c8"
+      },
+      "greedy:released_3m": {
+        "bytes": 71165,
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_3m/e1.jsonl",
+        "sha256": "ed5e87b8f9d4d5a3984dd85b7e5132d131a869edcdc2cde92c0492403f802b4d"
+      },
+      "greedy:released_8m": {
+        "bytes": 73176,
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_8m/e1.jsonl",
+        "sha256": "4f770c55ee83e8ff9d8a67e843a2b659ca9292b089114e47dd4a86ef014b2076"
+      },
+      "prompt_freeze": {
+        "bytes": 1007,
+        "path": "/cluster/storage/userid/ece661_tinystories/code/0f8063c22084f42d0214e6792c8197436c54dfa7/references/eval/freeze_v1.json",
+        "sha256": "6811dfb28b95bebc9387de3f35eec18980f507820b4cbd7aab28302f8883b111"
+      },
+      "prompts": {
+        "bytes": 4860,
+        "path": "/cluster/storage/userid/ece661_tinystories/code/0f8063c22084f42d0214e6792c8197436c54dfa7/references/eval/fig9_11_prompts.yaml",
+        "sha256": "0046aa4f42cc5ff1ade740b0c7b810031ff24050396d4a8eb5b5d8a157a1e916"
+      },
+      "registry": {
+        "bytes": 9266,
+        "path": "/cluster/storage/userid/ece661_tinystories/code/0f8063c22084f42d0214e6792c8197436c54dfa7/code/main/configs/eval_models.yaml",
+        "sha256": "87e13ef404f03126093d7acb7511c0d0a011d2efff847a2fc544e236c634513b"
+      }
+    },
+    "models": {
+      "gpt2_xl": {
+        "name": "openai-community/gpt2-xl",
+        "revision": "15ea56dee5df4983c59b2538573817e1667135e2"
+      },
+      "released_1layer_21m": {
+        "name": "roneneldan/TinyStories-1Layer-21M",
+        "revision": "0d983335d1447a805aa0f4c0c440e257a0a87f44"
+      },
+      "released_1m": {
+        "name": "roneneldan/TinyStories-1M",
+        "revision": "77f1b168e219585646439073245fe87e56b3023e"
+      },
+      "released_28m": {
+        "name": "roneneldan/TinyStories-28M",
+        "revision": "52dabea9997faf578489d619249616926e54ed18"
+      },
+      "released_2layers_33m": {
+        "name": "roneneldan/TinyStories-2Layers-33M",
+        "revision": "f9cb5b1e9f9664843c179b9f7115d610c6df1be0"
+      },
+      "released_33m": {
+        "name": "roneneldan/TinyStories-33M",
+        "revision": "2ad0a164221b7c4d21cac7c46aec74f6f98dbfc8"
+      },
+      "released_3m": {
+        "name": "roneneldan/TinyStories-3M",
+        "revision": "cfaf26ec85ecdfc1bd7c2638104cce55cb67f894"
+      },
+      "released_8m": {
+        "name": "roneneldan/TinyStories-8M",
+        "revision": "8612e3b15c66ffa94eaa6ee0de5c96edd2d630af"
+      }
+    },
+    "seed": 661,
+    "specs": [
+      {
+        "key": "released_1m",
+        "kind": "released",
+        "name": "roneneldan/TinyStories-1M",
+        "revision": "77f1b168e219585646439073245fe87e56b3023e",
+        "sets": [
+          "e1",
+          "e2",
+          "c9"
+        ]
+      },
+      {
+        "key": "released_3m",
+        "kind": "released",
+        "name": "roneneldan/TinyStories-3M",
+        "revision": "cfaf26ec85ecdfc1bd7c2638104cce55cb67f894",
+        "sets": [
+          "e1",
+          "e2",
+          "c9"
+        ]
+      },
+      {
+        "key": "released_8m",
+        "kind": "released",
+        "name": "roneneldan/TinyStories-8M",
+        "revision": "8612e3b15c66ffa94eaa6ee0de5c96edd2d630af",
+        "sets": [
+          "e1",
+          "e2",
+          "c9"
+        ]
+      },
+      {
+        "key": "released_28m",
+        "kind": "released",
+        "name": "roneneldan/TinyStories-28M",
+        "revision": "52dabea9997faf578489d619249616926e54ed18",
+        "sets": [
+          "e1",
+          "e2",
+          "c9"
+        ]
+      },
+      {
+        "key": "released_33m",
+        "kind": "released",
+        "name": "roneneldan/TinyStories-33M",
+        "revision": "2ad0a164221b7c4d21cac7c46aec74f6f98dbfc8",
+        "sets": [
+          "e1",
+          "e2",
+          "c9"
+        ]
+      },
+      {
+        "key": "released_1layer_21m",
+        "kind": "released",
+        "name": "roneneldan/TinyStories-1Layer-21M",
+        "revision": "0d983335d1447a805aa0f4c0c440e257a0a87f44",
+        "sets": [
+          "e1",
+          "e2",
+          "c9"
+        ]
+      },
+      {
+        "key": "released_2layers_33m",
+        "kind": "released",
+        "name": "roneneldan/TinyStories-2Layers-33M",
+        "revision": "f9cb5b1e9f9664843c179b9f7115d610c6df1be0",
+        "sets": [
+          "e1",
+          "e2",
+          "c9"
+        ]
+      },
+      {
+        "key": "gpt2_xl",
+        "kind": "released",
+        "name": "openai-community/gpt2-xl",
+        "revision": "15ea56dee5df4983c59b2538573817e1667135e2",
+        "sets": [
+          "e1"
+        ]
+      }
+    ]
+  },
+  "model_revisions": {
+    "gpt2_xl": {
+      "name": "openai-community/gpt2-xl",
+      "revision": "15ea56dee5df4983c59b2538573817e1667135e2"
+    },
+    "released_1layer_21m": {
+      "name": "roneneldan/TinyStories-1Layer-21M",
+      "revision": "0d983335d1447a805aa0f4c0c440e257a0a87f44"
+    },
+    "released_1m": {
+      "name": "roneneldan/TinyStories-1M",
+      "revision": "77f1b168e219585646439073245fe87e56b3023e"
+    },
+    "released_28m": {
+      "name": "roneneldan/TinyStories-28M",
+      "revision": "52dabea9997faf578489d619249616926e54ed18"
+    },
+    "released_2layers_33m": {
+      "name": "roneneldan/TinyStories-2Layers-33M",
+      "revision": "f9cb5b1e9f9664843c179b9f7115d610c6df1be0"
+    },
+    "released_33m": {
+      "name": "roneneldan/TinyStories-33M",
+      "revision": "2ad0a164221b7c4d21cac7c46aec74f6f98dbfc8"
+    },
+    "released_3m": {
+      "name": "roneneldan/TinyStories-3M",
+      "revision": "cfaf26ec85ecdfc1bd7c2638104cce55cb67f894"
+    },
+    "released_8m": {
+      "name": "roneneldan/TinyStories-8M",
+      "revision": "8612e3b15c66ffa94eaa6ee0de5c96edd2d630af"
+    }
+  },
+  "outputs": {
+    "per_cell.csv": {
+      "bytes": 40842,
+      "sha256": "efdea6f9dc8b94afcb9bb0238e5f595830550e746c12bda0f1632e1d056dd4f8"
+    },
+    "per_column.csv": {
+      "bytes": 2738,
+      "sha256": "2c4910581fb082e37692fe18368369c0db9c5e36fb55868d3322e3c0e6952015"
+    },
+    "per_token.csv": {
+      "bytes": 481868,
+      "sha256": "d1fa6d7a54410dd003101439497dd6ae6702f0b497b36189ca2c0f5289801d5c"
+    }
+  },
+  "printed_cells": 192,
+  "schema_version": 1,
+  "status": "done",
+  "tokenizer_verification": {
+    "gpt2_xl": {
+      "actual": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "status": "gpt2_xl_e1_only",
+      "tokenizer_source": {
+        "name": "openai-community/gpt2-xl",
+        "revision": "15ea56dee5df4983c59b2538573817e1667135e2"
+      }
+    },
+    "released_1layer_21m": {
+      "actual": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "pinned": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "released_source": {
+        "name": "roneneldan/TinyStories-1Layer-21M",
+        "revision": "0d983335d1447a805aa0f4c0c440e257a0a87f44"
+      },
+      "status": "equal_to_pinned",
+      "tokenizer_source": {
+        "name": "EleutherAI/gpt-neo-125M",
+        "revision": "21def0189f5705e2521767faed922f1f15e7d7db"
+      }
+    },
+    "released_1m": {
+      "actual": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "pinned": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "released_source": {
+        "name": "roneneldan/TinyStories-1M",
+        "revision": "77f1b168e219585646439073245fe87e56b3023e"
+      },
+      "status": "equal_to_pinned",
+      "tokenizer_source": {
+        "name": "EleutherAI/gpt-neo-125M",
+        "revision": "21def0189f5705e2521767faed922f1f15e7d7db"
+      }
+    },
+    "released_28m": {
+      "actual": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "pinned": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "released_source": {
+        "name": "roneneldan/TinyStories-28M",
+        "revision": "52dabea9997faf578489d619249616926e54ed18"
+      },
+      "status": "equal_to_pinned",
+      "tokenizer_source": {
+        "name": "EleutherAI/gpt-neo-125M",
+        "revision": "21def0189f5705e2521767faed922f1f15e7d7db"
+      }
+    },
+    "released_2layers_33m": {
+      "actual": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "pinned": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "released_source": {
+        "name": "roneneldan/TinyStories-2Layers-33M",
+        "revision": "f9cb5b1e9f9664843c179b9f7115d610c6df1be0"
+      },
+      "status": "equal_to_pinned",
+      "tokenizer_source": {
+        "name": "EleutherAI/gpt-neo-125M",
+        "revision": "21def0189f5705e2521767faed922f1f15e7d7db"
+      }
+    },
+    "released_33m": {
+      "actual": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "pinned": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "released_source": {
+        "name": "roneneldan/TinyStories-33M",
+        "revision": "2ad0a164221b7c4d21cac7c46aec74f6f98dbfc8"
+      },
+      "status": "equal_to_pinned",
+      "tokenizer_source": {
+        "name": "EleutherAI/gpt-neo-125M",
+        "revision": "21def0189f5705e2521767faed922f1f15e7d7db"
+      }
+    },
+    "released_3m": {
+      "actual": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "pinned": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "released_source": {
+        "name": "roneneldan/TinyStories-3M",
+        "revision": "cfaf26ec85ecdfc1bd7c2638104cce55cb67f894"
+      },
+      "status": "equal_to_pinned",
+      "tokenizer_source": {
+        "name": "EleutherAI/gpt-neo-125M",
+        "revision": "21def0189f5705e2521767faed922f1f15e7d7db"
+      }
+    },
+    "released_8m": {
+      "actual": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "pinned": {
+        "eos_token_id": 50256,
+        "merges_sha256": "980ca8f2d4b0964c87a762e901db0656ce92d3f1ecd940b25ba97463da5c68fa",
+        "vocab_sha256": "71cca498f566a6fce90612118ffe70ec265ffdc746e7e6743a2253d346af4d30"
+      },
+      "released_source": {
+        "name": "roneneldan/TinyStories-8M",
+        "revision": "8612e3b15c66ffa94eaa6ee0de5c96edd2d630af"
+      },
+      "status": "equal_to_pinned",
+      "tokenizer_source": {
+        "name": "EleutherAI/gpt-neo-125M",
+        "revision": "21def0189f5705e2521767faed922f1f15e7d7db"
+      }
+    }
+  }
+}

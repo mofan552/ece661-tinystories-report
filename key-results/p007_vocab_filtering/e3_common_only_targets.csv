@@ -1,0 +1,61 @@
+model,condition,seed,family,metric,value,units,target_count,story_count,status
+exp-20261109-ref-s661,ref,661,ours,e3/common_only/common/all,1.4219249864507584,nats/token,2182779,11448,complete
+exp-20261109-ref-s661,ref,661,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s661,ref,661,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s661,ref,661,ours,e3/common_only/eos/all,0.16055914126254411,nats/token,11335,11335,complete
+exp-20261109-ref-s662,ref,662,ours,e3/common_only/common/all,1.4287029286977748,nats/token,2182779,11448,complete
+exp-20261109-ref-s662,ref,662,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s662,ref,662,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s662,ref,662,ours,e3/common_only/eos/all,0.15891788518002867,nats/token,11335,11335,complete
+exp-20261109-ref-s663,ref,663,ours,e3/common_only/common/all,1.423636566047227,nats/token,2182779,11448,complete
+exp-20261109-ref-s663,ref,663,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s663,ref,663,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s663,ref,663,ours,e3/common_only/eos/all,0.11210890114964711,nats/token,11335,11335,complete
+exp-20261109-ref-s664,ref,664,ours,e3/common_only/common/all,1.423199508516437,nats/token,2182779,11448,complete
+exp-20261109-ref-s664,ref,664,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s664,ref,664,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s664,ref,664,ours,e3/common_only/eos/all,0.1196650050314292,nats/token,11335,11335,complete
+exp-20261109-ref-s665,ref,665,ours,e3/common_only/common/all,1.42045083354751,nats/token,2182779,11448,complete
+exp-20261109-ref-s665,ref,665,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s665,ref,665,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261109-ref-s665,ref,665,ours,e3/common_only/eos/all,0.10075864518430194,nats/token,11335,11335,complete
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e3/common_only/common/all,1.422729694577417,nats/token,2182779,11448,complete
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e3/common_only/eos/all,0.1436242142699603,nats/token,11335,11335,complete
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e3/common_only/common/all,1.4285985892296014,nats/token,2182779,11448,complete
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e3/common_only/eos/all,0.11595287213622078,nats/token,11335,11335,complete
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e3/common_only/common/all,1.4272523695710835,nats/token,2182779,11448,complete
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e3/common_only/eos/all,0.1394690420641266,nats/token,11335,11335,complete
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e3/common_only/common/all,1.425073495759305,nats/token,2182779,11448,complete
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e3/common_only/eos/all,0.08782381210024261,nats/token,11335,11335,complete
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e3/common_only/common/all,1.4216869870930589,nats/token,2182779,11448,complete
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e3/common_only/eos/all,0.14071727158689898,nats/token,11335,11335,complete
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e3/common_only/common/all,1.4154916736875331,nats/token,2182779,11448,complete
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e3/common_only/eos/all,0.10885110458824988,nats/token,11335,11335,complete
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e3/common_only/common/all,1.4183669075064402,nats/token,2182779,11448,complete
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e3/common_only/eos/all,0.10088254628225629,nats/token,11335,11335,complete
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e3/common_only/common/all,1.4177814153425519,nats/token,2182779,11448,complete
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e3/common_only/eos/all,0.12839556855149978,nats/token,11335,11335,complete
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e3/common_only/common/all,1.4168287307143783,nats/token,2182779,11448,complete
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e3/common_only/eos/all,0.09238832639501544,nats/token,11335,11335,complete
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e3/common_only/common/all,1.418750821773528,nats/token,2182779,11448,complete
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e3/common_only/rare_observed/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e3/common_only/unseen_in_train/all,,nats/token,0,0,undefined: empty stratum
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e3/common_only/eos/all,0.12276303863861932,nats/token,11335,11335,complete

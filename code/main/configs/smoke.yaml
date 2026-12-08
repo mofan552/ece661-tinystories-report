@@ -1,0 +1,22 @@
+model:
+  n_layer: 4
+  d_model: 16
+  n_head: 16
+  max_position_embeddings: 2048
+  window_size: 256
+token_budget: 2000000
+batch_tokens: 8192
+micro_batch: 4
+lr: 0.001
+min_lr: 0.0001
+warmup_tokens: 40000
+weight_decay: 0.1
+grad_clip: 1.0
+eval_every_tokens: 262144
+eval_tokens: 4096
+ckpt_every_tokens: 524288
+seed: 661
+dtype: bf16
+train_split: train
+sequence_length: 512
+log_every_steps: 1

@@ -1,0 +1,958 @@
+{
+  "commit_sha": "91e6b50950c03df9e72b9d7bcdfddd096e281255",
+  "inputs": [
+    {
+      "bytes": 91718,
+      "path": "/cluster/storage/userid/ece661_tinystories/data/processed/manifest.json",
+      "sha256": "f3fb5585b52907d5f60be1c02346dcc6308d4183bb3e3c132b5d4147f02484ca"
+    },
+    {
+      "bytes": 25316,
+      "path": "/cluster/storage/userid/ece661_tinystories/data/processed/filter_report.json",
+      "sha256": "3d5cbfb4268ac49488f5dd91d700cc419ffeda9237da89b6630875bf7dd7301e"
+    },
+    {
+      "bytes": 25709,
+      "path": "/cluster/storage/userid/ece661_tinystories/data/processed/filter_report_r75.json",
+      "sha256": "035594955af8d688a6430f9ed23f21d60d06ba20e17ad726c09ba5947cb5c6e1"
+    },
+    {
+      "bytes": 25769,
+      "path": "/cluster/storage/userid/ece661_tinystories/data/processed/filter_report_r90.json",
+      "sha256": "84d3db423d601eac04f5ff072aa8e178cb6674ff0641591901483095a43e9eac"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/e3_groups_v1.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 176056,
+      "path": "/cluster/storage/userid/ece661_tinystories/data/processed/val_offsets.npy",
+      "sha256": "10b14a5f83db18f93ff0048db72c9dd65af201fc5fcd3c7d83ca1082a88e0d74"
+    },
+    {
+      "bytes": 1137,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s661/run.json",
+      "sha256": "3a1c8859caf9739bd7a4fef653bd4e2fe216971ae5da4bc35f60d7a2c6e127e4"
+    },
+    {
+      "bytes": 479,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s661/config.yaml",
+      "sha256": "5c561e626f346c9a41aca86d130b776c91f24e4ea47bfb43437bf1c7fe39a9e3"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s661/final_metrics.json",
+      "sha256": "c3fe0f9fc6c7aac1ea386326405a8cb33f0e210d94af48071a3f01d85d03161d"
+    },
+    {
+      "bytes": 648316,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s661/manifest.json",
+      "sha256": "644f8ba35f2bf48152f61b8ce8e151cf709dab8899f4ce5df0a8df15786ad1b7"
+    },
+    {
+      "bytes": 3238,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s661/summary.csv",
+      "sha256": "635cbdd52bf359b2e50f57c971a53455dd7cdb73c06eeb59b7a1ed94eda09917"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1158,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s661/run.json",
+      "sha256": "01484f537225678337965f7089259a22366a53915a9f8b06dc43185eae9e9758"
+    },
+    {
+      "bytes": 486,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s661/config.yaml",
+      "sha256": "07050cce31aee35ab85095ba942b2978bd7e9e7391a6db69d79f30015896db19"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s661/final_metrics.json",
+      "sha256": "625c847880b458c6cd5cd246ed56765eb3deef05343826f1bd0a3bf243fa55b2"
+    },
+    {
+      "bytes": 648323,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s661/manifest.json",
+      "sha256": "7192f6a81991b7515639c27a898fa7566cd2aada42970a83fcfa138a314e3bc3"
+    },
+    {
+      "bytes": 3237,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s661/summary.csv",
+      "sha256": "83b61d6ee4572526222fad023760433cbb022b0601fbcf0a0e8e80282ecbf422"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1137,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s662/run.json",
+      "sha256": "56c7048548ca16d9d1bfebad15f5b641eb301cffd12252b72ab9c90b7568f2d0"
+    },
+    {
+      "bytes": 479,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s662/config.yaml",
+      "sha256": "637ada8de65f4fbc949a1b6bfbcc279d2bfc79b35b4720713c4dec969d0b20c6"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s662/final_metrics.json",
+      "sha256": "b58d789e12210e16ff4a4c8ef229d3fc1cf22c0952788dd094e479b46d62156c"
+    },
+    {
+      "bytes": 648316,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s662/manifest.json",
+      "sha256": "80cd89dd81ed9a42c3172518ca919fd4f6e7aada85d1bd2945067f043a3f0705"
+    },
+    {
+      "bytes": 3241,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s662/summary.csv",
+      "sha256": "5cee814491ed07fbb886b519bb81311524131239570067cc2171c1535cd95a49"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1158,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s662/run.json",
+      "sha256": "81db1f2a0c8e0e22a0f8a77884cb3e0a06fe0892903b42c1b4c21890263adfd5"
+    },
+    {
+      "bytes": 486,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s662/config.yaml",
+      "sha256": "6e38b77274be10b485aeff589cf7cc1df3ee9d16ea6fc8d4827055d14be5b6c7"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s662/final_metrics.json",
+      "sha256": "cf3a0f5e91628939d168e4881364cc2dae3b6128bda8a0a6a68f4f1cc33ba001"
+    },
+    {
+      "bytes": 648323,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s662/manifest.json",
+      "sha256": "c4c95169c5c695ec3480f85de9ee98f15363c6f4c62af6ba5a8382adcb4666f3"
+    },
+    {
+      "bytes": 3233,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s662/summary.csv",
+      "sha256": "594a20ea114a9ab237b548a2b5e3426bc8e36031cf247538da88fdb93243bbc2"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1137,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s663/run.json",
+      "sha256": "a09a9fd09d0656688025b92779308e6742b060f2c6146549d22c76cd7942ed34"
+    },
+    {
+      "bytes": 479,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s663/config.yaml",
+      "sha256": "84cab7a12275770683b9ddf2b3a7e49449f407136c1fc61e986fe442a8d1feeb"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s663/final_metrics.json",
+      "sha256": "ba6c0233f2db3963c5cc8e386effd3490c1acf6012795af29d20b658ff58d9cb"
+    },
+    {
+      "bytes": 648316,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s663/manifest.json",
+      "sha256": "5d0b5be49d2f1bd7b458758d05a1e5cf0f5d483596a21b461a773fd91c21f3ff"
+    },
+    {
+      "bytes": 3237,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s663/summary.csv",
+      "sha256": "15a1071c6f6a1c695e694edc8ceb653b100da668fc1218fc6e44cf2227e476d2"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1158,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s663/run.json",
+      "sha256": "878762eb2b80c52a76414fd480c4ee1d3ddd61aa354741c7d090fb8559941f1d"
+    },
+    {
+      "bytes": 486,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s663/config.yaml",
+      "sha256": "842ae81c4c162c0ed31a9fb004c7651c8bcf689b076c18b27a90172098dfef98"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s663/final_metrics.json",
+      "sha256": "fe53d8acb1c41f7b1e890b6e6dbd57b5af1e6127529767013af2194647206cb0"
+    },
+    {
+      "bytes": 648323,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s663/manifest.json",
+      "sha256": "f88fed3c8ee80b9a4e94c19fc399ff9e782a49a3f5c5f15aa56f2d0249db845a"
+    },
+    {
+      "bytes": 3235,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s663/summary.csv",
+      "sha256": "c3e6336fe346ce161c85e677a87ab99dbfa6ed2e1600080d0acecd8c15cbaf65"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1137,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s664/run.json",
+      "sha256": "23744abaf3fae513151fea98ec0bd190ce637f116de2fc27a31d747f591d8eec"
+    },
+    {
+      "bytes": 479,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s664/config.yaml",
+      "sha256": "1d353286372089a46653fc184baff868d2d1a7b372c71ebddbc139486f95bb64"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s664/final_metrics.json",
+      "sha256": "a61fabe7d65199315674a18acd96f6a0cd652c974e4df1c064be08f12da5db4b"
+    },
+    {
+      "bytes": 648316,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s664/manifest.json",
+      "sha256": "546f148bb3ddaeeabba0b62baf4cfb1dd0519d94d5055f397bb9b7832fbb3bba"
+    },
+    {
+      "bytes": 3235,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s664/summary.csv",
+      "sha256": "c95af66ec6ffebb0741d90b583bfe07223d7a69e69c2b804b7443dec08cc6e80"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1158,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s664/run.json",
+      "sha256": "a53353993c3db8aa0fe8720bb0e7842aae911abbc683fe83033b469203480bac"
+    },
+    {
+      "bytes": 486,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s664/config.yaml",
+      "sha256": "7c911ef704a6b78531e064b768e43aabd878e8ae66766534760692bd712ea33b"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s664/final_metrics.json",
+      "sha256": "0a7e174a643163a68e1fe23502ff25fb91348d8d55189c517aefdab2ded3f217"
+    },
+    {
+      "bytes": 648323,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s664/manifest.json",
+      "sha256": "8188ccfc3b2505766645397b37af55fb5cf9177bbb5a297cd83208c293fa684d"
+    },
+    {
+      "bytes": 3244,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s664/summary.csv",
+      "sha256": "1b2736703e230d7d5f2d2889a5d11ca04610799139815188a92b4115c12e1de5"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1137,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s665/run.json",
+      "sha256": "5fa6601727057d99fd5120e38b20626abbefe29efd8fc30c5cfe6bc47b6b913c"
+    },
+    {
+      "bytes": 479,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s665/config.yaml",
+      "sha256": "8450358352c822d771036320d21e84fba498eafbb5e627593c1c1d00d1042a1f"
+    },
+    {
+      "bytes": 344,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-topk-s665/final_metrics.json",
+      "sha256": "70570efc7c7b45f729fb4dd6525e6fd9ceb600138bd1093643d53424c33374b4"
+    },
+    {
+      "bytes": 648316,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s665/manifest.json",
+      "sha256": "097dbdb34123a4a970405cf072da3f0a24529da76674b5733bc3fb31155cd57e"
+    },
+    {
+      "bytes": 3241,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s665/summary.csv",
+      "sha256": "ae5f9a3579b821369d761f1182f4fa54353c7a2b70488e1c715692325386b4a9"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-topk-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1158,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s665/run.json",
+      "sha256": "315aaf59115421c3df40e3599659cca5dc97abbd2da4a5c6df6cbab35947dfac"
+    },
+    {
+      "bytes": 486,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s665/config.yaml",
+      "sha256": "3e61214a85d6d1b4dfa09e7c1f47fb538aa53e6473be0bb7cc0a0e2b859c5189"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261110-ref-rand-s665/final_metrics.json",
+      "sha256": "b4cdcd704b842bbf3bf5a9e083bc0dbfec7224c4b0db1c8be8afc2a48e595819"
+    },
+    {
+      "bytes": 648323,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s665/manifest.json",
+      "sha256": "fea8f8d336381c0eafa35723b3d32905976025e83c79087da2ba22bb7ffcf6d4"
+    },
+    {
+      "bytes": 3226,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s665/summary.csv",
+      "sha256": "71fbf6785cf4ce87a6a03763932e45ffcaa4346d4289fdefe24517ea7ef67f34"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-token-loss/exp-20261110-ref-rand-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s661/run.json",
+      "sha256": "50cf62523e0249193f713bbb452fcfcf948f31ce9d3d77b22838cf2bfedc214d"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s661/config.yaml",
+      "sha256": "ea392ea12801bb153873e6e1bc40711b628ff4ff220f721bc32c3d6474bd37a4"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s661/final_metrics.json",
+      "sha256": "987a6d32cd58d73435b51f13bc5c10b4a3bf016c0f80648758d1098f466cf8c0"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s661/manifest.json",
+      "sha256": "9df0ca010c1b033f015383adab11888eb6ec5daa9cb92e2beb2f8a2e4c62462e"
+    },
+    {
+      "bytes": 3221,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s661/summary.csv",
+      "sha256": "d00e2d927c1961c6d5ef8cfbc7abd281b7cc21da65b498ccc6ad63e4fd73411b"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s661/run.json",
+      "sha256": "7f1d892174db0087497c353a4cdc326bf88e6f4a91f0bdaca4051679f375f327"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s661/config.yaml",
+      "sha256": "c3d534c664d4bbdf84bce3a14f89b89aa54ad9a7e8e890e7bdc2c7321e0948c4"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s661/final_metrics.json",
+      "sha256": "a87663e652002f1b223b3e7a1cf6c6f025285a17871c98b36314ee57f414ea7a"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s661/manifest.json",
+      "sha256": "60d636cf16015b558afcf4288780dec8d5204d43a5416bc2fb9388d61ef0c1cf"
+    },
+    {
+      "bytes": 3239,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s661/summary.csv",
+      "sha256": "4e0bdb29fe404308073c64fb0125e7c32f5d871f166d335e8721e50ad5f12ef5"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s662/run.json",
+      "sha256": "e7e5a99c52e445d2596dcd92beda24f5420658df9dedb62db152232eb43018e0"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s662/config.yaml",
+      "sha256": "1f0a186ab7ab7ad38e8009129d569cd952533dd9c3666795bf2f6811167d4c09"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s662/final_metrics.json",
+      "sha256": "d52463a29e950d53da1dc1515037f7275da2719d7a83e834e5e4bb98d73b6ba8"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s662/manifest.json",
+      "sha256": "275b6093a36c93a738d44211c970d7aca76574028c145d8c99c6e323904acb55"
+    },
+    {
+      "bytes": 3232,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s662/summary.csv",
+      "sha256": "42c6472fa61f92462ab349a7b46988b61da066de11697e7661832048198e3232"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s662/run.json",
+      "sha256": "7d7179f8dd2e4d8dc961a7bbef2a07232696d657a7c1947786ba1d7865da59a8"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s662/config.yaml",
+      "sha256": "c68ce3df6702abdcb93579ccac9bb54d8eb900c79e2e14160f03e25b9a1c44d6"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s662/final_metrics.json",
+      "sha256": "9ddef5197486541dc063eb92e7f2860ab18b7db5d5b65b97f3e72e7f599b0564"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s662/manifest.json",
+      "sha256": "84402b6ba9e8fe280b97fb823a9e6799315b742793405ccf1d6618fafe1396ec"
+    },
+    {
+      "bytes": 3228,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s662/summary.csv",
+      "sha256": "7064b4d7d087a83d9f6d0b5bdb3b0ee7fbfa9b8cf4ee6f74eee5af5dc2658787"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s663/run.json",
+      "sha256": "8af1f7668b0a58be41bec60a1a0d81a5ac7f3f5449f806a30d2a54002a219005"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s663/config.yaml",
+      "sha256": "5271704892dbcbd2f11c9662028b2d90b72ac15c6be0386f5abb61ab9cf0a812"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s663/final_metrics.json",
+      "sha256": "2835f50f27da5da4d89d093bfceaabab27c94285f59fafe12e1a1fa5e3d1cdc8"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s663/manifest.json",
+      "sha256": "fa6e99ff36b8b26cdf0339e0d2c1425bc6c5cfa6509ed0237d737361c959dcb7"
+    },
+    {
+      "bytes": 3241,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s663/summary.csv",
+      "sha256": "cdaaa3a4edc0c7dea4e9cb10135c1df9ef96a42e24b982886bf45c5e2db244f1"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s663/run.json",
+      "sha256": "392a92c3cf3d779d8e6c87482122968358a657a9778dc8319af60f8fc40b2bac"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s663/config.yaml",
+      "sha256": "3fe8aae0ee39d342f18d53d63ab5467dbae37653844ea87dbbb6dc9db34ebba8"
+    },
+    {
+      "bytes": 344,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s663/final_metrics.json",
+      "sha256": "5400553357c36726eb4a7064b5fc928e3af61ceb92969bf885fcca16e82f402b"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s663/manifest.json",
+      "sha256": "8e986d91a0b743254803cefaf77570e4a449e3b04e926777f85337585b3e811c"
+    },
+    {
+      "bytes": 3226,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s663/summary.csv",
+      "sha256": "163c3c0f06218a6f1d6c70bb6a9451871b629ecf618fb53af28b2960e4493c78"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s664/run.json",
+      "sha256": "7f1d5be08431da27ec4eb2dc862923f4c2a3910cdde63fdb2fe159381fe92b8d"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s664/config.yaml",
+      "sha256": "b0ec947fad9feac96109dafe7fb431afbccef4aa00444703a49315eed726c6af"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s664/final_metrics.json",
+      "sha256": "d759938d4508175aa0a9d204920c0b30c826ca73b5a0d9500466c488ee7bb4fd"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s664/manifest.json",
+      "sha256": "3ee72128baa38297dfca7bc91afbcc765cbd062a37b2713fbdd7a010aaa26b47"
+    },
+    {
+      "bytes": 3237,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s664/summary.csv",
+      "sha256": "5c8dc0e9f8c0fa9233e640c0afc29cd2970abd7b7b442a50732d70506d99b0d8"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s664/run.json",
+      "sha256": "ea33cabae13688cdc95521cac6fe547c30a592a54d5bec287543d915d86fbfa3"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s664/config.yaml",
+      "sha256": "f43d683c1f1cbe0eda53a7422c5373f28dde69208ea23be79b7e6a1d6e74fbdb"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s664/final_metrics.json",
+      "sha256": "5a56ee1f226b90177b44f3c54fffc57739dc711ada1a1d73bedaf4970046ba78"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s664/manifest.json",
+      "sha256": "d765d929a8da96453d1e1feb85988a2167fd6f4359e4ea88aef987c08d7bb806"
+    },
+    {
+      "bytes": 3233,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s664/summary.csv",
+      "sha256": "b3bd71a79955096cce71efc9f722574a99b9e71bd574ec2d326e24d19fc666c4"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s665/run.json",
+      "sha256": "088657bb70c44a81c8249601d6af742ca782359fca2020f7885a23ad78c1b9a9"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s665/config.yaml",
+      "sha256": "38a65d8d1542ee806d39337126c2ebc2e3036b36aac24a8c4ee0800e550d799b"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r75-s665/final_metrics.json",
+      "sha256": "82b493b7ef59a86bc1054da80a0b9f035022a657883d590f7ccf64ae84d3dba3"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s665/manifest.json",
+      "sha256": "4774d5cec7d5c3916d1919315f5a280c48aa5af489c3361f5cb71601eeff5f20"
+    },
+    {
+      "bytes": 3240,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s665/summary.csv",
+      "sha256": "d672ff921d44d89ca7948bf00353bbf4dad6a6510d2645a090968062aa5d7b34"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r75-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s665/run.json",
+      "sha256": "4f6e9053b9552fe0ddffc86cb39425752c090fa0d63d64d451f67c67e1f6f7da"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s665/config.yaml",
+      "sha256": "62c98f40b76948c5243ae82f11d2ad71c937fce9abe9fca871c33d5478d2bd9a"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r75-s665/final_metrics.json",
+      "sha256": "3ff3cf958e41a1e20cf1383a251b0961ede96f5ce00af6d89db7a824d796a1ec"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s665/manifest.json",
+      "sha256": "535b3a2ffd4d43658416e8b5d32d4ead43c033f5bea88e4e2d67ec125e3c1731"
+    },
+    {
+      "bytes": 3233,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s665/summary.csv",
+      "sha256": "a08f92b45b0be37e40be3170680c15643e6f3e7bb08882f6f407426c2baa99f1"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r75-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s661/run.json",
+      "sha256": "d6f18f2ee2282c5c5cc511ead653ab7862d3b86e13017bf1890fc279fa74fbcd"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s661/config.yaml",
+      "sha256": "2866c97830eeee0f123a8aeb12e0eaedcc331de56c242a4d3f26e52f6aaad8f2"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s661/final_metrics.json",
+      "sha256": "8fa33699c97d4af1987d6859097b5930f6f83c648852e5562473a4bfb847cda3"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s661/manifest.json",
+      "sha256": "47915a10d9d008430363df11eea70047bbc034f9b459cb866ca1b7132404b7f0"
+    },
+    {
+      "bytes": 3238,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s661/summary.csv",
+      "sha256": "7326ba02b5b52a07a18e92d0dac75fb11aa91ea68e50ccfbe72d18e371d49336"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s661/run.json",
+      "sha256": "3ea7ece8e426ce649142187bf9f4cbe93e1e84ffa5b49c3b6f01522587651cc0"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s661/config.yaml",
+      "sha256": "2bb600141416760bec1ed5c5254a758569aa61aa89e59000805ed468efd60d3e"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s661/final_metrics.json",
+      "sha256": "8b2985c08aabc82e7d0138e0831612436067dbfe6cc272d9c67001be82d46580"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s661/manifest.json",
+      "sha256": "fd240b685cf9c60e6455a06ed216c3563ef60842accff7fd0940b59f7c52998f"
+    },
+    {
+      "bytes": 3225,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s661/summary.csv",
+      "sha256": "a8827e28865f3c761464ed89e5183bac7f68691d99254232ad2a7a24d8651e2f"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s661/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s662/run.json",
+      "sha256": "a9190ba6c8949ed062fd47521e1557695cf2096bc6cffa3e785d5b7e97e7a6b4"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s662/config.yaml",
+      "sha256": "1ca95407b28eb13eac60ca651c9b8f8a61e08e8ca17ffb9d3e1989cbbfb51096"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s662/final_metrics.json",
+      "sha256": "ebd422c2dd96f3282380968f64431bab2af257b41c1db6d9b1fee0324ea2ea94"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s662/manifest.json",
+      "sha256": "c9d8ba144eb5dce49d4faa1cc5e13cef31db6a0ba97d5f0018950aa6e66fa943"
+    },
+    {
+      "bytes": 3234,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s662/summary.csv",
+      "sha256": "a50090e8b2e429e00cd3be5527120b8a0a5e456ec4e781efa3b99bb05c080793"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s662/run.json",
+      "sha256": "279eae5e1e3841ba534ca100bed1f576c7063742b2d92f41415def38b6229931"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s662/config.yaml",
+      "sha256": "c2ddc31fd015a3225cf8b10a5fb968ff822f3ef0db85bf1b8d2510d802cc3ebb"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s662/final_metrics.json",
+      "sha256": "d9e4cde298cae25bed92595246fa5cd8d37c2c2840b1c6870bf1333570dff5fa"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s662/manifest.json",
+      "sha256": "d5118bfe2234766c4ec40ef91f32aade08a9d7c78b621ef3d4b0c3a2a50e0a63"
+    },
+    {
+      "bytes": 3236,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s662/summary.csv",
+      "sha256": "38b58c213b2dbea0d92d54cd4ceb281b70ce8ebf87160ca291c4389d7cf60f3b"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s662/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s663/run.json",
+      "sha256": "64f5424c252b9f3bc9b1f42237479e479014b9afb4c2328e19e6d30e3e1f11c4"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s663/config.yaml",
+      "sha256": "d704ba063f3ea4a265eae5d2da77e6d27b09f1daa6d721f1dde8a6597e8b1892"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s663/final_metrics.json",
+      "sha256": "10db9efce4d73f7310ebca6fe03e4961d99b0f8ead5bf035cb4737f5c491ea6a"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s663/manifest.json",
+      "sha256": "43de7c7dbbee0729160f7142477574aac69b7aac6d236daac85324236d9d74ba"
+    },
+    {
+      "bytes": 3228,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s663/summary.csv",
+      "sha256": "d37f099842f37b5bee67830992af4a88738eb51fc4f82a6f9a0fdc8318fc2608"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s663/run.json",
+      "sha256": "c9353761d5b9503b5067a32122f5f56a8d5d72f2e982f9c3b5f61889bb15f91d"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s663/config.yaml",
+      "sha256": "d1c0aee4a4084820f9e3e6f976233336405c84d3bda45bb8644300bd80951c6d"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s663/final_metrics.json",
+      "sha256": "3a0d406ce181e1cc4daef706baff9842fae934289f07d58d7fefc674cc1fcf5e"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s663/manifest.json",
+      "sha256": "d428372d8d78b6c333ba5fd99ef5a79c100fd3989cf8dd42e84f6c9be81d3e39"
+    },
+    {
+      "bytes": 3228,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s663/summary.csv",
+      "sha256": "a0edf3d93147bfd21c0a06273e11c16f58fdd547e4779efcf5eef0a2ec38379b"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s663/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s664/run.json",
+      "sha256": "d22eed05844e3248c10fa5496b6d9b2affd7c4540d440d849784a4c4135bb105"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s664/config.yaml",
+      "sha256": "6069f1558dd84378139cdc0317851bb7dbf241d351d6b7c7316ba05d41db96dd"
+    },
+    {
+      "bytes": 347,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s664/final_metrics.json",
+      "sha256": "219bf7a40ca75268fb8d3f3ee7ec1f98849130cacbafe4cc4ceb6ab65210fcb9"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s664/manifest.json",
+      "sha256": "479772e06d576bb5cfc3b3dc7e69f6f68988090b69d7afb5504fcedd310393c2"
+    },
+    {
+      "bytes": 3232,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s664/summary.csv",
+      "sha256": "95a2df175476f8d27dbd196deaf69acbac08d9108ebb214c1885341bd0f1a693"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s664/run.json",
+      "sha256": "2193cc15052bd0c95ffe4996a952ced6f42e927cb18932beeabf4d003af2ec9e"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s664/config.yaml",
+      "sha256": "dbd44605207e423f354579af2acbbcbda9d33660f4244be0769a87409a4cdfc2"
+    },
+    {
+      "bytes": 345,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s664/final_metrics.json",
+      "sha256": "bfbc851339f1ab9f298de6a0712af25d466d576e39b94e6a633f47baddf693ae"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s664/manifest.json",
+      "sha256": "0c64415d124f682f25fc5a92957350b32e3cc702c9194c201f323060bd287ce2"
+    },
+    {
+      "bytes": 3223,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s664/summary.csv",
+      "sha256": "2c2bcab8e56012a977b90355846d59ceca16c55577f4e2842a1223c1c3bbc1f1"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s664/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1195,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s665/run.json",
+      "sha256": "4c678c42bd1b1a3bda38012104e462028b1de1e8f27a83a7905aa374c76f1802"
+    },
+    {
+      "bytes": 483,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s665/config.yaml",
+      "sha256": "29351fe63e9ced45a669f77df870ee3bb1631d1cf6fd896882170471eb384dd1"
+    },
+    {
+      "bytes": 344,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-topk_r90-s665/final_metrics.json",
+      "sha256": "5312b9affca4e249d5d759908b31da48bc894eee7dedc21932e5ec006bfc5cce"
+    },
+    {
+      "bytes": 648284,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s665/manifest.json",
+      "sha256": "17cdc066ed636805045ba2345a9bbc9af1a1f07e86e63ff263eaf84ba7c7fa12"
+    },
+    {
+      "bytes": 3225,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s665/summary.csv",
+      "sha256": "92a75190226ebf021ff0065f4ddb6e6c98dd7eb9b07433c98e9f8dde76fe00f2"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-topk_r90-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    },
+    {
+      "bytes": 1216,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s665/run.json",
+      "sha256": "bd485192a286ce4659564300845f20445a985d94d8a2162e4d752843a4de2ff8"
+    },
+    {
+      "bytes": 490,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s665/config.yaml",
+      "sha256": "129d9db195fa10f14881928752958349dfea3acf8ecedf02398a121ea9f4e81c"
+    },
+    {
+      "bytes": 346,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/exp-20261116-ref-rand_r90-s665/final_metrics.json",
+      "sha256": "a392f5510abca7c89a64ed7d0a50a018c3d604a49e5497a8fe72b129d261de49"
+    },
+    {
+      "bytes": 648291,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s665/manifest.json",
+      "sha256": "0f28c3a25b8886c11218ddf364395e1bd7ecb5d0132b40a11e43f320a64da172"
+    },
+    {
+      "bytes": 3210,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s665/summary.csv",
+      "sha256": "2a97eaf7bac255d2954afacd760b01d092e513986a002830da63bb9943d7838c"
+    },
+    {
+      "bytes": 5704,
+      "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261116-token-loss-p011/exp-20261116-ref-rand_r90-s665/groups.json",
+      "sha256": "5d8c56daf8d3bc7d0e7236b626339d57a07e32f64a21d77da6229630c5496b9d"
+    }
+  ],
+  "outputs": {
+    "adjacent.csv": {
+      "bytes": 2766,
+      "sha256": "791443138ae3c5268b5dd5dfe84f7969bd41e42db8a6c3b83cbb95a273eef1ac"
+    },
+    "contrasts.csv": {
+      "bytes": 4312,
+      "sha256": "c43eeb49edece8a2d2682b86b0ac493b079dc1fdc4070360d514af72e271afe0"
+    },
+    "per_run.csv": {
+      "bytes": 9495,
+      "sha256": "6b81ab6ee095f6f51e8832ca1755cfb7d782487f8fac0d3bf7701558fadc9dc0"
+    },
+    "summary.json": {
+      "bytes": 151344,
+      "sha256": "26453cb5c8a294573bb972a3953ee175925354c17169922d92a37a9bd4f0f838"
+    },
+    "summary.md": {
+      "bytes": 4447,
+      "sha256": "35e1409f361c72d7de80dbe0a89a1f676f8d8f0b2241522a35145b03edf4106e"
+    }
+  },
+  "status": "complete"
+}

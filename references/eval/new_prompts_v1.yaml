@@ -1,0 +1,90 @@
+- id: new_factual_01
+  category: factual
+  text: Mia held an ice cube beside the warm stove. Soon the ice began to
+- id: new_factual_02
+  category: factual
+  text: Ned saw a duck step into the pond. The duck used its feet to
+- id: new_factual_03
+  category: factual
+  text: A bee landed on a flower near May. The bee was looking for
+- id: new_factual_04
+  category: factual
+  text: Tim shut the curtains at noon. With no lamp on, his room became
+- id: new_factual_05
+  category: factual
+  text: A hen sat beside her nest. Under her soft feathers she kept her
+- id: new_factual_06
+  category: factual
+  text: Zoe dropped her stone into the deep pond. The heavy stone began to
+- id: new_factual_07
+  category: factual
+  text: Dad sliced a lemon for Jo. Jo tasted it and said it was
+- id: new_factual_08
+  category: factual
+  text: Bo put a seed in wet soil by the window. After many days it began to
+- id: new_factual_09
+  category: factual
+  text: A pup heard its owner at the gate. To show it was happy, it wagged its
+- id: new_factual_10
+  category: factual
+  text: Ada saw smoke rise from the hot soup. Before taking a big sip, she let it
+- id: new_reasoning_01
+  category: reasoning
+  text: Kit had three buns and gave one to Mum. Kit counted the buns left and found
+- id: new_reasoning_02
+  category: reasoning
+  text: Nia could reach the low shelf but not the high shelf. Her cup was high up, so she asked
+- id: new_reasoning_03
+  category: reasoning
+  text: The gate was locked and Sam had the key. To let his friend in, Sam first
+- id: new_reasoning_04
+  category: reasoning
+  text: Rae wanted dry socks, but her socks were wet. She hung them in the sun so they could
+- id: new_reasoning_05
+  category: reasoning
+  text: The only swing was in use. Dan wanted a turn without pushing anyone, so he
+- id: new_reasoning_06
+  category: reasoning
+  text: Flo hid a bell under a cup. Mum lifted that cup, so now she could see
+- id: new_reasoning_07
+  category: reasoning
+  text: Oli left his toy outside as rain began. He wanted to keep it dry, so he
+- id: new_reasoning_08
+  category: reasoning
+  text: The red box was too small for the ball. The blue box was bigger, so Tess tried
+- id: new_reasoning_09
+  category: reasoning
+  text: Pip could choose milk or water. There was no milk left, so Pip drank
+- id: new_reasoning_10
+  category: reasoning
+  text: Uma wanted to hear the bird, but the radio was loud. To hear the bird better she
+- id: new_context_tracking_01
+  category: context_tracking
+  text: Eli put a shell in the green bag and a leaf in the red bag. He opened the green bag and found
+- id: new_context_tracking_02
+  category: context_tracking
+  text: Ivy gave her kite to Gus, then kept her drum. Gus ran to the field holding
+- id: new_context_tracking_03
+  category: context_tracking
+  text: A small goat was called Dot and a big goat was called Ash. May patted the small goat and said, "Hello,
+- id: new_context_tracking_04
+  category: context_tracking
+  text: Jen wore yellow boots while Len wore blue boots. Mum asked Len what color his boots were. Len said, "
+- id: new_context_tracking_05
+  category: context_tracking
+  text: Rob set a cup on the chair, then moved it to the table. When he wanted the cup he went to
+- id: new_context_tracking_06
+  category: context_tracking
+  text: Eva had a peach and a pear. She ate the peach, then picked up the fruit left, which was
+- id: new_context_tracking_07
+  category: context_tracking
+  text: Moe went to the shed while Fay stayed by the pond. A fish splashed near
+- id: new_context_tracking_08
+  category: context_tracking
+  text: The cat slept in a box while the dog slept on a mat. A soft meow came from
+- id: new_context_tracking_09
+  category: context_tracking
+  text: Bea lent her red pen to Sol. Later Sol gave that same pen back to
+- id: new_context_tracking_10
+  category: context_tracking
+  text: Noa filled a bowl with rice and a jar with beans. Dad opened the jar and saw

@@ -1,0 +1,4 @@
+architecture,total,non_embedding,embedding,flops_per_token,flops_definition
+arch_ref,19702528,6312448,13390080,124506624,analytical training forward+backward; dense 6N plus QK/AV with effective global=512/local=256; excludes elementwise ops and masked dense-kernel overhead; not measured
+arch_deep_narrow,20177696,8461376,11716320,132764352,analytical training forward+backward; dense 6N plus QK/AV with effective global=512/local=256; excludes elementwise ops and masked dense-kernel overhead; not measured
+arch_shallow_wide,20349456,4448736,15900720,123964512,analytical training forward+backward; dense 6N plus QK/AV with effective global=512/local=256; excludes elementwise ops and masked dense-kernel overhead; not measured

@@ -1,0 +1,21 @@
+# P007: same 1B configs; all seeds 661-663 precede 664-665.
+code/main/configs/main_ref.yaml exp-20261110-ref-topk-s661 --set seed=661 --set train_split=train_topk
+code/main/configs/main_deep_narrow.yaml exp-20261110-deep_narrow-topk-s661 --set seed=661 --set train_split=train_topk
+code/main/configs/main_shallow_wide.yaml exp-20261110-shallow_wide-topk-s661 --set seed=661 --set train_split=train_topk
+code/main/configs/main_ref.yaml exp-20261110-ref-rand-s661 --set seed=661 --set train_split=train_random_s661
+code/main/configs/main_ref.yaml exp-20261110-ref-topk-s662 --set seed=662 --set train_split=train_topk
+code/main/configs/main_deep_narrow.yaml exp-20261110-deep_narrow-topk-s662 --set seed=662 --set train_split=train_topk
+code/main/configs/main_shallow_wide.yaml exp-20261110-shallow_wide-topk-s662 --set seed=662 --set train_split=train_topk
+code/main/configs/main_ref.yaml exp-20261110-ref-rand-s662 --set seed=662 --set train_split=train_random_s662
+code/main/configs/main_ref.yaml exp-20261110-ref-topk-s663 --set seed=663 --set train_split=train_topk
+code/main/configs/main_deep_narrow.yaml exp-20261110-deep_narrow-topk-s663 --set seed=663 --set train_split=train_topk
+code/main/configs/main_shallow_wide.yaml exp-20261110-shallow_wide-topk-s663 --set seed=663 --set train_split=train_topk
+code/main/configs/main_ref.yaml exp-20261110-ref-rand-s663 --set seed=663 --set train_split=train_random_s663
+code/main/configs/main_ref.yaml exp-20261110-ref-topk-s664 --set seed=664 --set train_split=train_topk
+code/main/configs/main_deep_narrow.yaml exp-20261110-deep_narrow-topk-s664 --set seed=664 --set train_split=train_topk
+code/main/configs/main_shallow_wide.yaml exp-20261110-shallow_wide-topk-s664 --set seed=664 --set train_split=train_topk
+code/main/configs/main_ref.yaml exp-20261110-ref-rand-s664 --set seed=664 --set train_split=train_random_s664
+code/main/configs/main_ref.yaml exp-20261110-ref-topk-s665 --set seed=665 --set train_split=train_topk
+code/main/configs/main_deep_narrow.yaml exp-20261110-deep_narrow-topk-s665 --set seed=665 --set train_split=train_topk
+code/main/configs/main_shallow_wide.yaml exp-20261110-shallow_wide-topk-s665 --set seed=665 --set train_split=train_topk
+code/main/configs/main_ref.yaml exp-20261110-ref-rand-s665 --set seed=665 --set train_split=train_random_s665

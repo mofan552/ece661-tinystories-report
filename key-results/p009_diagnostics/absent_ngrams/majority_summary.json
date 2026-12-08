@@ -1,0 +1,383 @@
+{
+  "interpretation": [
+    {
+      "k": 4,
+      "majority_conventions": [],
+      "status": "non-replication under all three conventions",
+      "track": "train_original_v1"
+    },
+    {
+      "k": 5,
+      "majority_conventions": [],
+      "status": "non-replication under all three conventions",
+      "track": "train_original_v1"
+    },
+    {
+      "k": 4,
+      "majority_conventions": [],
+      "status": "non-replication under all three conventions",
+      "track": "val"
+    },
+    {
+      "k": 5,
+      "majority_conventions": [],
+      "status": "non-replication under all three conventions",
+      "track": "val"
+    }
+  ],
+  "rows": [
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "distinct_global",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "distinct_per_story",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "occurrence",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "distinct_global",
+      "k": 5,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "distinct_per_story",
+      "k": 5,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "occurrence",
+      "k": 5,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "distinct_global",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": false,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "distinct_per_story",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": false,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "occurrence",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": false,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "distinct_global",
+      "k": 5,
+      "models": 7,
+      "over_half": 5,
+      "primary": false,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "distinct_per_story",
+      "k": 5,
+      "models": 7,
+      "over_half": 5,
+      "primary": false,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "occurrence",
+      "k": 5,
+      "models": 7,
+      "over_half": 5,
+      "primary": false,
+      "track": "train_original_v1"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "distinct_global",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "val"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "distinct_per_story",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "val"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "occurrence",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "val"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "distinct_global",
+      "k": 5,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "val"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "distinct_per_story",
+      "k": 5,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "val"
+    },
+    {
+      "decoding": "greedy",
+      "defined": 7,
+      "estimator": "occurrence",
+      "k": 5,
+      "models": 7,
+      "over_half": 0,
+      "primary": true,
+      "track": "val"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "distinct_global",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": false,
+      "track": "val"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "distinct_per_story",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": false,
+      "track": "val"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "occurrence",
+      "k": 4,
+      "models": 7,
+      "over_half": 0,
+      "primary": false,
+      "track": "val"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "distinct_global",
+      "k": 5,
+      "models": 7,
+      "over_half": 5,
+      "primary": false,
+      "track": "val"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "distinct_per_story",
+      "k": 5,
+      "models": 7,
+      "over_half": 4,
+      "primary": false,
+      "track": "val"
+    },
+    {
+      "decoding": "temp1",
+      "defined": 7,
+      "estimator": "occurrence",
+      "k": 5,
+      "models": 7,
+      "over_half": 5,
+      "primary": false,
+      "track": "val"
+    }
+  ],
+  "rule": "strictly > 0.5",
+  "sentinel_checks": [
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "compared": 32,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    }
+  ]
+}

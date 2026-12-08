@@ -1,0 +1,17 @@
+{
+  "description": "Deviation 2: recorded --agy-print-timeout option and the matching verdict-reader change; default behaviour unchanged.",
+  "files": {
+    "tools/judge/README.md": {
+      "frozen_sha256": "d2f47070a95119717d5c2568ba95fb63a3e6ff91691a60b8e5a359fa26513394",
+      "patched_sha256": "62f6b9d53422f78e347e11d6557c9e6092147a7e96ee6eae4b9c00526940946b"
+    },
+    "tools/judge/judge.py": {
+      "frozen_sha256": "e90b1f89c8fb73c080bf49f4feb73f9a1ec9a842d35bc9e069eb6b0f5516327b",
+      "patched_sha256": "de73aa1af20d72fd14ef972d0a9f3d33cc7f3fc5abdd07dd77782dbaa7d0fa3b"
+    },
+    "tools/judge/protocol.py": {
+      "frozen_sha256": "39042e85373a40e6808c1148cac832be4bb0cd2287ff8c2cc64b441b27b32139",
+      "patched_sha256": "bb4c054508d0ebb91703d74d35bc9580e2195316e96f947ab9957ba9b1cab5c7"
+    }
+  }
+}

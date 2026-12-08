@@ -1,0 +1,15 @@
+{
+  "ci_df": 4,
+  "git_sha": "84d8cc6980d178090d4fad584a97e4beb67ca922",
+  "groups": "b600e5a184a6a3543ff65d95c27c175b115c9623ee59aa7f70907bf71db5559d",
+  "outside_types": 44658,
+  "seeds": [
+    661,
+    662,
+    663,
+    664,
+    665
+  ],
+  "stories_per_run": 21990,
+  "uniform_outside_nll": 10.706788741587966
+}

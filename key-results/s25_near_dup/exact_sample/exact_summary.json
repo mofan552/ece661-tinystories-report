@@ -1,0 +1,24 @@
+{
+  "agreement": true,
+  "max_jaccard_quantiles": {
+    "max": 0.2242152466367713,
+    "min": 0.008645533141210375,
+    "p50": 0.045454545454545456,
+    "p90": 0.10164859981933155,
+    "p99": 0.1504202961672474
+  },
+  "misses": [],
+  "sample_seed": 661,
+  "sample_size": 2000,
+  "sampled_stories_ge": {
+    "0.3": 0,
+    "0.5": 0,
+    "0.8": 0
+  },
+  "status": "post hoc, unregistered",
+  "training_pairs_ge": {
+    "0.3": 0,
+    "0.5": 0,
+    "0.8": 0
+  }
+}

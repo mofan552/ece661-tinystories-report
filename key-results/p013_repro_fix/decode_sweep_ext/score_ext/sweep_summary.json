@@ -1,0 +1,1125 @@
+{
+  "best_per_stack": {
+    "current": {
+      "beams": 5,
+      "bos": "off",
+      "boundary": 113,
+      "column": "all",
+      "dtype": "fp32",
+      "no_repeat": 0,
+      "prompt_set": "ascii",
+      "quote_unified": 82,
+      "setting_id": "scurrent_b5_fp32_bosoff_nr0_ascii",
+      "stack": "current",
+      "strict": 42,
+      "total": 192
+    },
+    "y2023": {
+      "beams": 5,
+      "bos": "off",
+      "boundary": 115,
+      "column": "all",
+      "dtype": "fp32",
+      "no_repeat": 0,
+      "prompt_set": "ascii",
+      "quote_unified": 83,
+      "setting_id": "sy2023_b5_fp32_bosoff_nr0_ascii_long",
+      "stack": "y2023",
+      "strict": 43,
+      "total": 192
+    }
+  },
+  "columns": {
+    "1M 8 layers": {
+      "best_count": 21,
+      "best_settings": [
+        "sy2023_b5_fp32_bosoff_nr0_ascii_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_long"
+      ],
+      "ever_matched": 21,
+      "ever_matched_cell_ids": [
+        "f10_r01_c01",
+        "f10_r02_c01",
+        "f10_r03_c01",
+        "f10_r04_c01",
+        "f10_r07_c01",
+        "f10_r08_c01",
+        "f10_r09_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r04_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r01_c01",
+        "f9_r02_c01",
+        "f9_r03_c01",
+        "f9_r04_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r08_c01",
+        "f9_r09_c01"
+      ],
+      "reference_count": 20
+    },
+    "2.5M 8 layers": {
+      "best_count": 23,
+      "best_settings": [
+        "scurrent_b5_fp32_bosoff_nr0_ascii",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_es1",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_long",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1"
+      ],
+      "ever_matched": 23,
+      "ever_matched_cell_ids": [
+        "f10_r01_c02",
+        "f10_r02_c02",
+        "f10_r03_c02",
+        "f10_r04_c02",
+        "f10_r05_c02",
+        "f10_r06_c02",
+        "f10_r07_c02",
+        "f10_r08_c02",
+        "f10_r09_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r04_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r01_c02",
+        "f9_r02_c02",
+        "f9_r03_c02",
+        "f9_r04_c02",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f9_r08_c02",
+        "f9_r09_c02"
+      ],
+      "reference_count": 23
+    },
+    "21M 1 layer": {
+      "best_count": 1,
+      "best_settings": [
+        "scurrent_b5_fp32_bosoff_nr0_ascii",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_es1",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1",
+        "scurrent_b5_fp32_bosoff_nr0_pdf",
+        "scurrent_b5_fp32_bosoff_nr0_pdf_es1",
+        "scurrent_b5_fp32_bosoff_nr0_pdf_top10k",
+        "scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_long",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1",
+        "sy2023_b5_fp32_bosoff_nr0_pdf_es1",
+        "sy2023_b5_fp32_bosoff_nr0_pdf_long",
+        "sy2023_b5_fp32_bosoff_nr0_pdf_top10k",
+        "sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1"
+      ],
+      "ever_matched": 1,
+      "ever_matched_cell_ids": [
+        "f10_r03_c06"
+      ],
+      "reference_count": 1
+    },
+    "28M 8 layers": {
+      "best_count": 20,
+      "best_settings": [
+        "scurrent_b5_fp32_bosoff_nr0_ascii",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_long"
+      ],
+      "ever_matched": 20,
+      "ever_matched_cell_ids": [
+        "f10_r01_c04",
+        "f10_r02_c04",
+        "f10_r03_c04",
+        "f10_r04_c04",
+        "f10_r05_c04",
+        "f10_r06_c04",
+        "f10_r07_c04",
+        "f10_r09_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r04_c04",
+        "f11_r05_c04",
+        "f9_r01_c04",
+        "f9_r02_c04",
+        "f9_r03_c04",
+        "f9_r04_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r08_c04",
+        "f9_r09_c04"
+      ],
+      "reference_count": 20
+    },
+    "33M 2 layers": {
+      "best_count": 6,
+      "best_settings": [
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1"
+      ],
+      "ever_matched": 6,
+      "ever_matched_cell_ids": [
+        "f10_r03_c07",
+        "f10_r06_c07",
+        "f10_r07_c07",
+        "f11_r02_c07",
+        "f11_r06_c07",
+        "f9_r08_c07"
+      ],
+      "reference_count": 5
+    },
+    "33M 4 layers": {
+      "best_count": 21,
+      "best_settings": [
+        "scurrent_b5_fp32_bosoff_nr0_ascii",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_es1",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_long",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1"
+      ],
+      "ever_matched": 22,
+      "ever_matched_cell_ids": [
+        "f10_r01_c05",
+        "f10_r02_c05",
+        "f10_r03_c05",
+        "f10_r04_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f10_r08_c05",
+        "f11_r01_c05",
+        "f11_r02_c05",
+        "f11_r03_c05",
+        "f11_r04_c05",
+        "f11_r05_c05",
+        "f11_r06_c05",
+        "f9_r01_c05",
+        "f9_r02_c05",
+        "f9_r03_c05",
+        "f9_r04_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r08_c05",
+        "f9_r09_c05"
+      ],
+      "reference_count": 21
+    },
+    "8.3M 8 layers": {
+      "best_count": 20,
+      "best_settings": [
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k",
+        "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_long",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k",
+        "sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1"
+      ],
+      "ever_matched": 21,
+      "ever_matched_cell_ids": [
+        "f10_r01_c03",
+        "f10_r02_c03",
+        "f10_r03_c03",
+        "f10_r04_c03",
+        "f10_r06_c03",
+        "f10_r08_c03",
+        "f10_r09_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r04_c03",
+        "f11_r05_c03",
+        "f11_r06_c03",
+        "f9_r01_c03",
+        "f9_r02_c03",
+        "f9_r03_c03",
+        "f9_r04_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f9_r08_c03",
+        "f9_r09_c03"
+      ],
+      "reference_count": 19
+    },
+    "GPT2-XL (1.5B)": {
+      "best_count": 5,
+      "best_settings": [
+        "scurrent_b5_fp32_bosoff_nr0_pdf_top10k",
+        "scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1",
+        "sy2023_b5_fp32_bosoff_nr0_pdf_top10k",
+        "sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1"
+      ],
+      "ever_matched": 5,
+      "ever_matched_cell_ids": [
+        "f10_r03_c08",
+        "f10_r06_c08",
+        "f11_r02_c08",
+        "f11_r06_c08",
+        "f9_r03_c08"
+      ],
+      "reference_count": 4
+    }
+  },
+  "comparisons_to_main_reference": {
+    "scurrent_b5_fp32_bosoff_nr0_ascii": {
+      "boundary_by_column": {
+        "1M 8 layers": 20,
+        "2.5M 8 layers": 23,
+        "21M 1 layer": 1,
+        "28M 8 layers": 20,
+        "33M 2 layers": 5,
+        "33M 4 layers": 21,
+        "8.3M 8 layers": 19,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [],
+      "lost": []
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii_es1": {
+      "boundary_by_column": {
+        "1M 8 layers": 20,
+        "2.5M 8 layers": 23,
+        "21M 1 layer": 1,
+        "28M 8 layers": 20,
+        "33M 2 layers": 5,
+        "33M 4 layers": 21,
+        "8.3M 8 layers": 19,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [],
+      "lost": []
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii_top10k": {
+      "boundary_by_column": {
+        "1M 8 layers": 19,
+        "2.5M 8 layers": 23,
+        "21M 1 layer": 1,
+        "28M 8 layers": 19,
+        "33M 2 layers": 6,
+        "33M 4 layers": 21,
+        "8.3M 8 layers": 20,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f10_r04_c03",
+        "f10_r07_c07"
+      ],
+      "lost": [
+        "f9_r04_c01",
+        "f9_r06_c04"
+      ]
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1": {
+      "boundary_by_column": {
+        "1M 8 layers": 19,
+        "2.5M 8 layers": 23,
+        "21M 1 layer": 1,
+        "28M 8 layers": 19,
+        "33M 2 layers": 6,
+        "33M 4 layers": 21,
+        "8.3M 8 layers": 20,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f10_r04_c03",
+        "f10_r07_c07"
+      ],
+      "lost": [
+        "f9_r04_c01",
+        "f9_r06_c04"
+      ]
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf": {
+      "boundary_by_column": {
+        "1M 8 layers": 9,
+        "2.5M 8 layers": 13,
+        "21M 1 layer": 1,
+        "28M 8 layers": 12,
+        "33M 2 layers": 4,
+        "33M 4 layers": 11,
+        "8.3M 8 layers": 13,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f11_r06_c03",
+        "f11_r06_c05"
+      ],
+      "lost": [
+        "f9_r02_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r09_c01",
+        "f10_r02_c01",
+        "f10_r07_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f10_r02_c02",
+        "f10_r05_c02",
+        "f10_r07_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r02_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r05_c03",
+        "f9_r02_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r09_c04",
+        "f10_r07_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r05_c04",
+        "f9_r02_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r09_c05",
+        "f10_r02_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f11_r01_c05",
+        "f11_r03_c05",
+        "f11_r05_c05",
+        "f11_r06_c07"
+      ]
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_es1": {
+      "boundary_by_column": {
+        "1M 8 layers": 9,
+        "2.5M 8 layers": 13,
+        "21M 1 layer": 1,
+        "28M 8 layers": 12,
+        "33M 2 layers": 4,
+        "33M 4 layers": 11,
+        "8.3M 8 layers": 13,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f11_r06_c03",
+        "f11_r06_c05"
+      ],
+      "lost": [
+        "f9_r02_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r09_c01",
+        "f10_r02_c01",
+        "f10_r07_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f10_r02_c02",
+        "f10_r05_c02",
+        "f10_r07_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r02_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r05_c03",
+        "f9_r02_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r09_c04",
+        "f10_r07_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r05_c04",
+        "f9_r02_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r09_c05",
+        "f10_r02_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f11_r01_c05",
+        "f11_r03_c05",
+        "f11_r05_c05",
+        "f11_r06_c07"
+      ]
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_top10k": {
+      "boundary_by_column": {
+        "1M 8 layers": 8,
+        "2.5M 8 layers": 13,
+        "21M 1 layer": 1,
+        "28M 8 layers": 12,
+        "33M 2 layers": 4,
+        "33M 4 layers": 11,
+        "8.3M 8 layers": 14,
+        "GPT2-XL (1.5B)": 5
+      },
+      "gained": [
+        "f10_r04_c03",
+        "f11_r06_c03",
+        "f11_r06_c05",
+        "f11_r06_c08"
+      ],
+      "lost": [
+        "f9_r02_c01",
+        "f9_r04_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r09_c01",
+        "f10_r02_c01",
+        "f10_r07_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f10_r02_c02",
+        "f10_r05_c02",
+        "f10_r07_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r02_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r05_c03",
+        "f9_r02_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r09_c04",
+        "f10_r07_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r05_c04",
+        "f9_r02_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r09_c05",
+        "f10_r02_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f11_r01_c05",
+        "f11_r03_c05",
+        "f11_r05_c05",
+        "f11_r06_c07"
+      ]
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1": {
+      "boundary_by_column": {
+        "1M 8 layers": 8,
+        "2.5M 8 layers": 13,
+        "21M 1 layer": 1,
+        "28M 8 layers": 12,
+        "33M 2 layers": 4,
+        "33M 4 layers": 11,
+        "8.3M 8 layers": 14,
+        "GPT2-XL (1.5B)": 5
+      },
+      "gained": [
+        "f10_r04_c03",
+        "f11_r06_c03",
+        "f11_r06_c05",
+        "f11_r06_c08"
+      ],
+      "lost": [
+        "f9_r02_c01",
+        "f9_r04_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r09_c01",
+        "f10_r02_c01",
+        "f10_r07_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f10_r02_c02",
+        "f10_r05_c02",
+        "f10_r07_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r02_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r05_c03",
+        "f9_r02_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r09_c04",
+        "f10_r07_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r05_c04",
+        "f9_r02_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r09_c05",
+        "f10_r02_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f11_r01_c05",
+        "f11_r03_c05",
+        "f11_r05_c05",
+        "f11_r06_c07"
+      ]
+    },
+    "sy2023_b5_fp32_bosoff_nr0_ascii_es1": {
+      "boundary_by_column": {
+        "1M 8 layers": 21,
+        "2.5M 8 layers": 23,
+        "21M 1 layer": 1,
+        "28M 8 layers": 20,
+        "33M 2 layers": 5,
+        "33M 4 layers": 21,
+        "8.3M 8 layers": 19,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f9_r01_c01"
+      ],
+      "lost": []
+    },
+    "sy2023_b5_fp32_bosoff_nr0_ascii_long": {
+      "boundary_by_column": {
+        "1M 8 layers": 21,
+        "2.5M 8 layers": 23,
+        "21M 1 layer": 1,
+        "28M 8 layers": 20,
+        "33M 2 layers": 5,
+        "33M 4 layers": 21,
+        "8.3M 8 layers": 20,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f9_r01_c01",
+        "f10_r04_c03"
+      ],
+      "lost": []
+    },
+    "sy2023_b5_fp32_bosoff_nr0_ascii_top10k": {
+      "boundary_by_column": {
+        "1M 8 layers": 20,
+        "2.5M 8 layers": 23,
+        "21M 1 layer": 1,
+        "28M 8 layers": 19,
+        "33M 2 layers": 6,
+        "33M 4 layers": 21,
+        "8.3M 8 layers": 20,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f9_r01_c01",
+        "f10_r04_c03",
+        "f10_r07_c07"
+      ],
+      "lost": [
+        "f9_r04_c01",
+        "f9_r06_c04"
+      ]
+    },
+    "sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1": {
+      "boundary_by_column": {
+        "1M 8 layers": 20,
+        "2.5M 8 layers": 23,
+        "21M 1 layer": 1,
+        "28M 8 layers": 19,
+        "33M 2 layers": 6,
+        "33M 4 layers": 21,
+        "8.3M 8 layers": 20,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f9_r01_c01",
+        "f10_r04_c03",
+        "f10_r07_c07"
+      ],
+      "lost": [
+        "f9_r04_c01",
+        "f9_r06_c04"
+      ]
+    },
+    "sy2023_b5_fp32_bosoff_nr0_pdf_es1": {
+      "boundary_by_column": {
+        "1M 8 layers": 10,
+        "2.5M 8 layers": 13,
+        "21M 1 layer": 1,
+        "28M 8 layers": 12,
+        "33M 2 layers": 4,
+        "33M 4 layers": 11,
+        "8.3M 8 layers": 13,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f9_r01_c01",
+        "f11_r06_c03",
+        "f11_r06_c05"
+      ],
+      "lost": [
+        "f9_r02_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r09_c01",
+        "f10_r02_c01",
+        "f10_r07_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f10_r02_c02",
+        "f10_r05_c02",
+        "f10_r07_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r02_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r05_c03",
+        "f9_r02_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r09_c04",
+        "f10_r07_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r05_c04",
+        "f9_r02_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r09_c05",
+        "f10_r02_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f11_r01_c05",
+        "f11_r03_c05",
+        "f11_r05_c05",
+        "f11_r06_c07"
+      ]
+    },
+    "sy2023_b5_fp32_bosoff_nr0_pdf_long": {
+      "boundary_by_column": {
+        "1M 8 layers": 10,
+        "2.5M 8 layers": 13,
+        "21M 1 layer": 1,
+        "28M 8 layers": 12,
+        "33M 2 layers": 4,
+        "33M 4 layers": 11,
+        "8.3M 8 layers": 14,
+        "GPT2-XL (1.5B)": 4
+      },
+      "gained": [
+        "f9_r01_c01",
+        "f10_r04_c03",
+        "f11_r06_c03",
+        "f11_r06_c05"
+      ],
+      "lost": [
+        "f9_r02_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r09_c01",
+        "f10_r02_c01",
+        "f10_r07_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f10_r02_c02",
+        "f10_r05_c02",
+        "f10_r07_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r02_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r05_c03",
+        "f9_r02_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r09_c04",
+        "f10_r07_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r05_c04",
+        "f9_r02_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r09_c05",
+        "f10_r02_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f11_r01_c05",
+        "f11_r03_c05",
+        "f11_r05_c05",
+        "f11_r06_c07"
+      ]
+    },
+    "sy2023_b5_fp32_bosoff_nr0_pdf_top10k": {
+      "boundary_by_column": {
+        "1M 8 layers": 9,
+        "2.5M 8 layers": 13,
+        "21M 1 layer": 1,
+        "28M 8 layers": 12,
+        "33M 2 layers": 4,
+        "33M 4 layers": 11,
+        "8.3M 8 layers": 14,
+        "GPT2-XL (1.5B)": 5
+      },
+      "gained": [
+        "f9_r01_c01",
+        "f10_r04_c03",
+        "f11_r06_c03",
+        "f11_r06_c05",
+        "f11_r06_c08"
+      ],
+      "lost": [
+        "f9_r02_c01",
+        "f9_r04_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r09_c01",
+        "f10_r02_c01",
+        "f10_r07_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f10_r02_c02",
+        "f10_r05_c02",
+        "f10_r07_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r02_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r05_c03",
+        "f9_r02_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r09_c04",
+        "f10_r07_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r05_c04",
+        "f9_r02_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r09_c05",
+        "f10_r02_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f11_r01_c05",
+        "f11_r03_c05",
+        "f11_r05_c05",
+        "f11_r06_c07"
+      ]
+    },
+    "sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1": {
+      "boundary_by_column": {
+        "1M 8 layers": 9,
+        "2.5M 8 layers": 13,
+        "21M 1 layer": 1,
+        "28M 8 layers": 12,
+        "33M 2 layers": 4,
+        "33M 4 layers": 11,
+        "8.3M 8 layers": 14,
+        "GPT2-XL (1.5B)": 5
+      },
+      "gained": [
+        "f9_r01_c01",
+        "f10_r04_c03",
+        "f11_r06_c03",
+        "f11_r06_c05",
+        "f11_r06_c08"
+      ],
+      "lost": [
+        "f9_r02_c01",
+        "f9_r04_c01",
+        "f9_r05_c01",
+        "f9_r06_c01",
+        "f9_r09_c01",
+        "f10_r02_c01",
+        "f10_r07_c01",
+        "f11_r01_c01",
+        "f11_r02_c01",
+        "f11_r03_c01",
+        "f11_r05_c01",
+        "f11_r06_c01",
+        "f9_r05_c02",
+        "f9_r06_c02",
+        "f10_r02_c02",
+        "f10_r05_c02",
+        "f10_r07_c02",
+        "f11_r01_c02",
+        "f11_r02_c02",
+        "f11_r03_c02",
+        "f11_r05_c02",
+        "f11_r06_c02",
+        "f9_r02_c03",
+        "f9_r05_c03",
+        "f9_r06_c03",
+        "f11_r01_c03",
+        "f11_r02_c03",
+        "f11_r03_c03",
+        "f11_r05_c03",
+        "f9_r02_c04",
+        "f9_r05_c04",
+        "f9_r06_c04",
+        "f9_r09_c04",
+        "f10_r07_c04",
+        "f11_r01_c04",
+        "f11_r03_c04",
+        "f11_r05_c04",
+        "f9_r02_c05",
+        "f9_r05_c05",
+        "f9_r06_c05",
+        "f9_r09_c05",
+        "f10_r02_c05",
+        "f10_r05_c05",
+        "f10_r06_c05",
+        "f10_r07_c05",
+        "f11_r01_c05",
+        "f11_r03_c05",
+        "f11_r05_c05",
+        "f11_r06_c07"
+      ]
+    }
+  },
+  "controls": {
+    "beam5_h64": {
+      "all_equal": true,
+      "by_prompt_set": {
+        "ascii": {
+          "compared": 192,
+          "identical": 192
+        },
+        "pdf": {
+          "compared": 192,
+          "identical": 192
+        }
+      },
+      "compared": 384,
+      "identical": 384,
+      "input_issues": [],
+      "mismatch_count": 0,
+      "mismatches": []
+    }
+  },
+  "long_horizon_comparison": {
+    "boundary_differences": 2,
+    "by_prompt_set": {
+      "ascii": {
+        "boundary_differences": 1,
+        "compared": 192,
+        "identical": 122
+      },
+      "pdf": {
+        "boundary_differences": 1,
+        "compared": 192,
+        "identical": 126
+      }
+    },
+    "compared": 384,
+    "identical": 248
+  },
+  "metric": "boundary",
+  "reference_setting": "scurrent_b5_fp32_bosoff_nr0_ascii",
+  "setting_axes": {
+    "scurrent_b5_fp32_bosoff_nr0_ascii": {
+      "early_stopping": false,
+      "horizon": "h64",
+      "prompt_set": "ascii",
+      "stack": "current",
+      "vocab_mask": "full"
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii_es1": {
+      "early_stopping": true,
+      "horizon": "h64",
+      "prompt_set": "ascii",
+      "stack": "current",
+      "vocab_mask": "full"
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii_top10k": {
+      "early_stopping": false,
+      "horizon": "h64",
+      "prompt_set": "ascii",
+      "stack": "current",
+      "vocab_mask": "top10k"
+    },
+    "scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1": {
+      "early_stopping": true,
+      "horizon": "h64",
+      "prompt_set": "ascii",
+      "stack": "current",
+      "vocab_mask": "top10k"
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf": {
+      "early_stopping": false,
+      "horizon": "h64",
+      "prompt_set": "pdf",
+      "stack": "current",
+      "vocab_mask": "full"
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_es1": {
+      "early_stopping": true,
+      "horizon": "h64",
+      "prompt_set": "pdf",
+      "stack": "current",
+      "vocab_mask": "full"
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_top10k": {
+      "early_stopping": false,
+      "horizon": "h64",
+      "prompt_set": "pdf",
+      "stack": "current",
+      "vocab_mask": "top10k"
+    },
+    "scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1": {
+      "early_stopping": true,
+      "horizon": "h64",
+      "prompt_set": "pdf",
+      "stack": "current",
+      "vocab_mask": "top10k"
+    },
+    "sy2023_b5_fp32_bosoff_nr0_ascii_es1": {
+      "early_stopping": true,
+      "horizon": "h64",
+      "prompt_set": "ascii",
+      "stack": "y2023",
+      "vocab_mask": "full"
+    },
+    "sy2023_b5_fp32_bosoff_nr0_ascii_long": {
+      "early_stopping": false,
+      "horizon": "long",
+      "prompt_set": "ascii",
+      "stack": "y2023",
+      "vocab_mask": "full"
+    },
+    "sy2023_b5_fp32_bosoff_nr0_ascii_top10k": {
+      "early_stopping": false,
+      "horizon": "h64",
+      "prompt_set": "ascii",
+      "stack": "y2023",
+      "vocab_mask": "top10k"
+    },
+    "sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1": {
+      "early_stopping": true,
+      "horizon": "h64",
+      "prompt_set": "ascii",
+      "stack": "y2023",
+      "vocab_mask": "top10k"
+    },
+    "sy2023_b5_fp32_bosoff_nr0_pdf_es1": {
+      "early_stopping": true,
+      "horizon": "h64",
+      "prompt_set": "pdf",
+      "stack": "y2023",
+      "vocab_mask": "full"
+    },
+    "sy2023_b5_fp32_bosoff_nr0_pdf_long": {
+      "early_stopping": false,
+      "horizon": "long",
+      "prompt_set": "pdf",
+      "stack": "y2023",
+      "vocab_mask": "full"
+    },
+    "sy2023_b5_fp32_bosoff_nr0_pdf_top10k": {
+      "early_stopping": false,
+      "horizon": "h64",
+      "prompt_set": "pdf",
+      "stack": "y2023",
+      "vocab_mask": "top10k"
+    },
+    "sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1": {
+      "early_stopping": true,
+      "horizon": "h64",
+      "prompt_set": "pdf",
+      "stack": "y2023",
+      "vocab_mask": "top10k"
+    }
+  },
+  "stack_tie_break": "lexicographically first setting_id among tied boundary counts",
+  "stacks": [
+    "current",
+    "y2023"
+  ],
+  "status": "post hoc, exploratory, not registered"
+}

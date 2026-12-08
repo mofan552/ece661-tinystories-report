@@ -1,0 +1,161 @@
+setting_id,stack,beams,dtype,bos,no_repeat,prompt_set,column,total,strict,quote_unified,boundary
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,1M 8 layers,24,7,14,19
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,2.5M 8 layers,24,7,17,23
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,8.3M 8 layers,24,9,15,20
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,28M 8 layers,24,9,15,19
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,33M 4 layers,24,9,17,21
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,21M 1 layer,24,0,0,1
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,33M 2 layers,24,1,2,6
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,GPT2-XL (1.5B),24,1,1,4
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,all,192,43,81,113
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k,current,5,fp32,off,0,ascii,standard_five,120,41,78,102
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,1M 8 layers,24,6,6,8
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,2.5M 8 layers,24,5,8,13
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,8.3M 8 layers,24,9,10,14
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,28M 8 layers,24,8,10,12
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,33M 4 layers,24,8,8,11
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,21M 1 layer,24,0,0,1
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,33M 2 layers,24,0,0,4
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,GPT2-XL (1.5B),24,1,1,5
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,all,192,37,43,68
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k,current,5,fp32,off,0,pdf,standard_five,120,36,42,58
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,1M 8 layers,24,7,15,20
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,2.5M 8 layers,24,7,17,23
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,8.3M 8 layers,24,9,15,19
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,28M 8 layers,24,9,16,20
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,33M 4 layers,24,9,17,21
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,21M 1 layer,24,0,0,1
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,33M 2 layers,24,0,1,5
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,GPT2-XL (1.5B),24,1,1,4
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,all,192,42,82,113
+scurrent_b5_fp32_bosoff_nr0_ascii_es1,current,5,fp32,off,0,ascii,standard_five,120,41,80,103
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,1M 8 layers,24,6,7,9
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,2.5M 8 layers,24,5,8,13
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,8.3M 8 layers,24,9,10,13
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,28M 8 layers,24,8,10,12
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,33M 4 layers,24,8,8,11
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,21M 1 layer,24,0,0,1
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,33M 2 layers,24,0,0,4
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,GPT2-XL (1.5B),24,1,1,4
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,all,192,37,44,67
+scurrent_b5_fp32_bosoff_nr0_pdf_es1,current,5,fp32,off,0,pdf,standard_five,120,36,43,58
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,1M 8 layers,24,7,14,19
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,2.5M 8 layers,24,7,17,23
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,8.3M 8 layers,24,9,15,20
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,28M 8 layers,24,9,15,19
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,33M 4 layers,24,9,17,21
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,21M 1 layer,24,0,0,1
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,33M 2 layers,24,1,2,6
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,GPT2-XL (1.5B),24,1,1,4
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,all,192,43,81,113
+scurrent_b5_fp32_bosoff_nr0_ascii_top10k_es1,current,5,fp32,off,0,ascii,standard_five,120,41,78,102
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,1M 8 layers,24,6,6,8
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,2.5M 8 layers,24,5,8,13
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,8.3M 8 layers,24,9,10,14
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,28M 8 layers,24,8,10,12
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,33M 4 layers,24,8,8,11
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,21M 1 layer,24,0,0,1
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,33M 2 layers,24,0,0,4
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,GPT2-XL (1.5B),24,1,1,5
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,all,192,37,43,68
+scurrent_b5_fp32_bosoff_nr0_pdf_top10k_es1,current,5,fp32,off,0,pdf,standard_five,120,36,42,58
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,1M 8 layers,24,7,15,20
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,2.5M 8 layers,24,7,17,23
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,8.3M 8 layers,24,9,15,19
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,28M 8 layers,24,9,16,20
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,33M 4 layers,24,9,17,21
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,21M 1 layer,24,0,0,1
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,33M 2 layers,24,0,1,5
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,GPT2-XL (1.5B),24,1,1,4
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,all,192,42,82,113
+scurrent_b5_fp32_bosoff_nr0_ascii,current,5,fp32,off,0,ascii,standard_five,120,41,80,103
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,1M 8 layers,24,6,7,9
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,2.5M 8 layers,24,5,8,13
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,8.3M 8 layers,24,9,10,13
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,28M 8 layers,24,8,10,12
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,33M 4 layers,24,8,8,11
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,21M 1 layer,24,0,0,1
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,33M 2 layers,24,0,0,4
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,GPT2-XL (1.5B),24,1,1,4
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,all,192,37,44,67
+scurrent_b5_fp32_bosoff_nr0_pdf,current,5,fp32,off,0,pdf,standard_five,120,36,43,58
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,1M 8 layers,24,8,15,20
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,2.5M 8 layers,24,7,17,23
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,8.3M 8 layers,24,9,15,20
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,28M 8 layers,24,9,15,19
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,33M 4 layers,24,9,17,21
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,21M 1 layer,24,0,0,1
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,33M 2 layers,24,1,2,6
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,GPT2-XL (1.5B),24,1,1,4
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,all,192,44,82,114
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k,y2023,5,fp32,off,0,ascii,standard_five,120,42,79,103
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,1M 8 layers,24,7,7,9
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,2.5M 8 layers,24,5,8,13
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,8.3M 8 layers,24,9,10,14
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,28M 8 layers,24,8,10,12
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,33M 4 layers,24,8,8,11
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,21M 1 layer,24,0,0,1
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,33M 2 layers,24,0,0,4
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,GPT2-XL (1.5B),24,1,1,5
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,all,192,38,44,69
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k,y2023,5,fp32,off,0,pdf,standard_five,120,37,43,59
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,1M 8 layers,24,8,16,21
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,2.5M 8 layers,24,7,17,23
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,8.3M 8 layers,24,9,15,19
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,28M 8 layers,24,9,16,20
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,33M 4 layers,24,9,17,21
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,21M 1 layer,24,0,0,1
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,33M 2 layers,24,0,1,5
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,GPT2-XL (1.5B),24,1,1,4
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,all,192,43,83,114
+sy2023_b5_fp32_bosoff_nr0_ascii_es1,y2023,5,fp32,off,0,ascii,standard_five,120,42,81,104
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,1M 8 layers,24,7,8,10
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,2.5M 8 layers,24,5,8,13
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,8.3M 8 layers,24,9,10,13
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,28M 8 layers,24,8,10,12
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,33M 4 layers,24,8,8,11
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,21M 1 layer,24,0,0,1
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,33M 2 layers,24,0,0,4
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,GPT2-XL (1.5B),24,1,1,4
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,all,192,38,45,68
+sy2023_b5_fp32_bosoff_nr0_pdf_es1,y2023,5,fp32,off,0,pdf,standard_five,120,37,44,59
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,1M 8 layers,24,8,15,20
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,2.5M 8 layers,24,7,17,23
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,8.3M 8 layers,24,9,15,20
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,28M 8 layers,24,9,15,19
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,33M 4 layers,24,9,17,21
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,21M 1 layer,24,0,0,1
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,33M 2 layers,24,1,2,6
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,GPT2-XL (1.5B),24,1,1,4
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,all,192,44,82,114
+sy2023_b5_fp32_bosoff_nr0_ascii_top10k_es1,y2023,5,fp32,off,0,ascii,standard_five,120,42,79,103
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,1M 8 layers,24,7,7,9
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,2.5M 8 layers,24,5,8,13
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,8.3M 8 layers,24,9,10,14
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,28M 8 layers,24,8,10,12
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,33M 4 layers,24,8,8,11
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,21M 1 layer,24,0,0,1
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,33M 2 layers,24,0,0,4
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,GPT2-XL (1.5B),24,1,1,5
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,all,192,38,44,69
+sy2023_b5_fp32_bosoff_nr0_pdf_top10k_es1,y2023,5,fp32,off,0,pdf,standard_five,120,37,43,59
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,1M 8 layers,24,8,16,21
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,2.5M 8 layers,24,7,17,23
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,8.3M 8 layers,24,9,15,20
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,28M 8 layers,24,9,16,20
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,33M 4 layers,24,9,17,21
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,21M 1 layer,24,0,0,1
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,33M 2 layers,24,0,1,5
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,GPT2-XL (1.5B),24,1,1,4
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,all,192,43,83,115
+sy2023_b5_fp32_bosoff_nr0_ascii_long,y2023,5,fp32,off,0,ascii,standard_five,120,42,81,105
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,1M 8 layers,24,7,8,10
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,2.5M 8 layers,24,5,8,13
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,8.3M 8 layers,24,9,10,14
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,28M 8 layers,24,8,10,12
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,33M 4 layers,24,8,8,11
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,21M 1 layer,24,0,0,1
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,33M 2 layers,24,0,0,4
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,GPT2-XL (1.5B),24,1,1,4
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,all,192,38,45,69
+sy2023_b5_fp32_bosoff_nr0_pdf_long,y2023,5,fp32,off,0,pdf,standard_five,120,37,44,60

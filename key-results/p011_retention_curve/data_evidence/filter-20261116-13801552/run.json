@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/cluster/storage/userid/ece661_tinystories/code/91e6b50/code/main/tinystories/run_record.py",
+    "--run-id",
+    "filter-20261116-13801552",
+    "--git-sha",
+    "91e6b50950c03df9e72b9d7bcdfddd096e281255",
+    "--status",
+    "running"
+  ],
+  "config_hash": "infrastructure",
+  "git_sha": "91e6b50950c03df9e72b9d7bcdfddd096e281255",
+  "remote_dir": "/cluster/storage/userid/ece661_tinystories/runs/filter-20261116-13801552",
+  "run_id": "filter-20261116-13801552",
+  "seed": 661,
+  "status": "done",
+  "tokens": 0,
+  "updated": "2026-11-16T14:48:50.589450+00:00"
+}

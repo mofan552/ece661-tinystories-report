@@ -1,0 +1,162 @@
+schema_version: 1
+models:
+- key: exp-20261116-ref-topk_r75-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r75-s661/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=661
+  - train_split=train_topk_r75
+  sets: []
+- key: exp-20261116-ref-rand_r75-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r75-s661/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=661
+  - train_split=train_random_r75_s661
+  sets: []
+- key: exp-20261116-ref-topk_r90-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r90-s661/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=661
+  - train_split=train_topk_r90
+  sets: []
+- key: exp-20261116-ref-rand_r90-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r90-s661/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=661
+  - train_split=train_random_r90_s661
+  sets: []
+- key: exp-20261116-ref-topk_r75-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r75-s662/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=662
+  - train_split=train_topk_r75
+  sets: []
+- key: exp-20261116-ref-rand_r75-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r75-s662/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=662
+  - train_split=train_random_r75_s662
+  sets: []
+- key: exp-20261116-ref-topk_r90-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r90-s662/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=662
+  - train_split=train_topk_r90
+  sets: []
+- key: exp-20261116-ref-rand_r90-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r90-s662/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=662
+  - train_split=train_random_r90_s662
+  sets: []
+- key: exp-20261116-ref-topk_r75-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r75-s663/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=663
+  - train_split=train_topk_r75
+  sets: []
+- key: exp-20261116-ref-rand_r75-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r75-s663/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=663
+  - train_split=train_random_r75_s663
+  sets: []
+- key: exp-20261116-ref-topk_r90-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r90-s663/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=663
+  - train_split=train_topk_r90
+  sets: []
+- key: exp-20261116-ref-rand_r90-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r90-s663/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=663
+  - train_split=train_random_r90_s663
+  sets: []
+- key: exp-20261116-ref-topk_r75-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r75-s664/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=664
+  - train_split=train_topk_r75
+  sets: []
+- key: exp-20261116-ref-rand_r75-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r75-s664/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=664
+  - train_split=train_random_r75_s664
+  sets: []
+- key: exp-20261116-ref-topk_r90-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r90-s664/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=664
+  - train_split=train_topk_r90
+  sets: []
+- key: exp-20261116-ref-rand_r90-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r90-s664/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=664
+  - train_split=train_random_r90_s664
+  sets: []
+- key: exp-20261116-ref-topk_r75-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r75-s665/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=665
+  - train_split=train_topk_r75
+  sets: []
+- key: exp-20261116-ref-rand_r75-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r75-s665/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=665
+  - train_split=train_random_r75_s665
+  sets: []
+- key: exp-20261116-ref-topk_r90-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-topk_r90-s665/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=665
+  - train_split=train_topk_r90
+  sets: []
+- key: exp-20261116-ref-rand_r90-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-ref-rand_r90-s665/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=665
+  - train_split=train_random_r90_s665
+  sets: []

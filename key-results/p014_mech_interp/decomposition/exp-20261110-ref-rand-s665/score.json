@@ -1,0 +1,60 @@
+{
+  "cached_nll": [
+    4721417.065776825,
+    2246848.2287145853,
+    155638.29156970978
+  ],
+  "classes": [
+    "common_no_prior_outside",
+    "common_after_outside",
+    "outside"
+  ],
+  "counts": [
+    3222583,
+    1348160,
+    26865
+  ],
+  "identity": {
+    "cache": "a3c798f0a7413692129911f7fcee28ac2c3db3e9a452f065d4d1a3736c4252a1",
+    "git_sha": "84d8cc6980d178090d4fad584a97e4beb67ca922",
+    "groups": "b600e5a184a6a3543ff65d95c27c175b115c9623ee59aa7f70907bf71db5559d",
+    "run": "exp-20261110-ref-rand-s665",
+    "weights": {
+      "checkpoint": "checkpoint/exp-20261110-ref-rand-s665/final",
+      "state": {
+        "bytes": 236583257,
+        "sha256": "70f4d7c1bc24a8ad6e09c0e06d8f8ce861d5f657819880f35f9b9a55834c0f61"
+      }
+    }
+  },
+  "max_story_abs_diff": 0.04460406303405762,
+  "metrics": [
+    "nll",
+    "group_mass_nll",
+    "within_group_nll"
+  ],
+  "next_story": 21990,
+  "outside_types": 44658,
+  "relative_e3_errors": [
+    7.473440535191696e-07,
+    4.825915349832479e-07,
+    1.3783239034945165e-06
+  ],
+  "sums": [
+    [
+      4721413.537253857,
+      13174.092413902283,
+      4708239.44487524
+    ],
+    [
+      2246849.313024521,
+      11526.70823097229,
+      2235322.604725361
+    ],
+    [
+      155638.50608968735,
+      74181.54762983322,
+      81456.9584414959
+    ]
+  ]
+}

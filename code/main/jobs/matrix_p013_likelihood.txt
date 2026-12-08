@@ -1,0 +1,24 @@
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B1 --vocab-mask full
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B1 --vocab-mask top10k
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B1 --vocab-mask full --bos
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B1 --vocab-mask top10k --bos
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B2 --vocab-mask full
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B2 --vocab-mask top10k
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B2 --vocab-mask full --bos
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B2 --vocab-mask top10k --bos
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B3 --vocab-mask full
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B3 --vocab-mask top10k
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B3 --vocab-mask full --bos
+--boundary-rule joint_encoding_v2 --quotes as_printed --separator B3 --vocab-mask top10k --bos
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B1 --vocab-mask full
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B1 --vocab-mask top10k
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B1 --vocab-mask full --bos
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B1 --vocab-mask top10k --bos
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B2 --vocab-mask full
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B2 --vocab-mask top10k
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B2 --vocab-mask full --bos
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B2 --vocab-mask top10k --bos
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B3 --vocab-mask full
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B3 --vocab-mask top10k
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B3 --vocab-mask full --bos
+--boundary-rule joint_encoding_v2 --quotes ascii --separator B3 --vocab-mask top10k --bos

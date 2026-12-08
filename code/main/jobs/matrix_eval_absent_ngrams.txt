@@ -1,0 +1,24 @@
+# Duke generation directories, relative to TS_ROOT (no local outputs/ layer).
+# Verified against each retained local run.json.remote_dir; 7 releases + 15 P006 full-data runs.
+runs/eval-20261109-generate-v2/released_1m
+runs/eval-20261109-generate-v2/released_3m
+runs/eval-20261109-generate-v2/released_8m
+runs/eval-20261109-generate-v2/released_28m
+runs/eval-20261109-generate-v2/released_33m
+runs/eval-20261109-generate-v2/released_1layer_21m
+runs/eval-20261109-generate-v2/released_2layers_33m
+runs/eval-20261109-generate-ours/exp-20261109-ref-s661
+runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s661
+runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s661
+runs/eval-20261109-generate-ours/exp-20261109-ref-s662
+runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s662
+runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s662
+runs/eval-20261109-generate-ours/exp-20261109-ref-s663
+runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s663
+runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s663
+runs/eval-20261109-generate-ours/exp-20261109-ref-s664
+runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s664
+runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s664
+runs/eval-20261109-generate-ours/exp-20261109-ref-s665
+runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s665
+runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s665

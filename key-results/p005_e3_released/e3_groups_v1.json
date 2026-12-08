@@ -1,0 +1,142 @@
+{
+  "fingerprint": "b600e5a184a6a3543ff65d95c27c175b115c9623ee59aa7f70907bf71db5559d",
+  "length_edges": [
+    137.0,
+    168.0
+  ],
+  "length_rule": "whitespace words; np.quantile linear; edge ties right",
+  "policy": {
+    "cache": {
+      "accumulation": "float32",
+      "new_token_groupings": "use cached IDs and float16 NLL; quantization applies, no GPU pass needed",
+      "per_target_nll": "float16, natural log",
+      "sufficient_statistics": "float32 per-story per-target-group sums and int64 counts",
+      "summary": "uses sufficient statistics for exact cache round trip, not rounded float16 losses"
+    },
+    "context_policy": "independent stories; first 512 tokens including existing terminal EOS if within cap",
+    "context_tokens": 512,
+    "eos": 50256,
+    "first_token_policy": "excluded and counted; no invented BOS context or EOS after truncation",
+    "k": 5598,
+    "length_terciles": {
+      "labels": [
+        "short",
+        "middle",
+        "long"
+      ],
+      "measure": "full val story whitespace word count before token truncation",
+      "method": "numpy quantile linear",
+      "quantiles": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "ties": "right; duplicate edges allowed, empty strata retained"
+    },
+    "ranks": "P007 zero-based (-train occurrence count, token_id); EOS -1; cleaned train only",
+    "runtime_freeze": {
+      "binding": "freeze actual source hashes, policy hash and val tercile edges once before any model scoring",
+      "path": "runs/e3_groups_v1.json",
+      "required_p007_assets": [
+        "token_rank.npy",
+        "token_counts.npy",
+        "story_max_rank.npy",
+        "filter_report.json"
+      ],
+      "status": "actual P007 hashes and numeric val edges unresolved locally; no data or cluster access in 5c",
+      "validation": "actual SHA256 equals both manifest.outputs and derived_splits.p007.outputs"
+    },
+    "schema_version": 1,
+    "source_hash_origin": "local data/tinystories/manifest.json; actual Duke assets must verify before use",
+    "source_hashes": {
+      "stories_train.jsonl": "cd9d0b2a768125087d38dc327bcab03d19f78abf001b009da6a774089fde9a69",
+      "stories_val.jsonl": "b4b2caae05a25c6b51e697a8cc37f4c40e05c7730d254d9c6943445f68b71bcd",
+      "train.bin": "c9ba72f44f699922e61d34ebb1178b2f2600090f654584cc84d26fc749b5ab5d",
+      "train_offsets.npy": "c06de13a46fb1bf81ffcb1e468c5e2643ddd504124e32bd7da9b00184ee1994f",
+      "val.bin": "cf8e7d27c55a2dc49009cb8d14ec14ef26b4d6045d8387d55fe7cf10169cd211",
+      "val_offsets.npy": "10b14a5f83db18f93ff0048db72c9dd65af201fc5fcd3c7d83ca1082a88e0d74"
+    },
+    "story_groups": {
+      "common_only": "full untruncated val story maximum non-EOS rank < K",
+      "rare_containing": "full untruncated val story maximum non-EOS rank >= K"
+    },
+    "summary": {
+      "cells_and_marginals": "Cartesian product of story groups plus all, targets plus all, terciles plus all",
+      "empty_mean": "blank; no fabricated zero NLL",
+      "story_count": "unique stories contributing at least one target to the cell"
+    },
+    "target_groups": {
+      "common": "count > 0 and rank < K, excluding EOS",
+      "eos": "token ID 50256, regardless of structural count zero",
+      "rare_observed": "count > 0 and rank >= K, excluding EOS",
+      "unseen_in_train": "count == 0, excluding EOS"
+    },
+    "val_stories": 21990
+  },
+  "schema_version": 1,
+  "sources": {
+    "dataset": {
+      "name": "roneneldan/TinyStories",
+      "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+    },
+    "manifest": {
+      "bytes": 33978,
+      "sha256": "c404362b4a24b4750a231a7f42cc6cfaaac650b7a3593e2bd36b4f2d225a9340"
+    },
+    "outputs": {
+      "filter_report.json": {
+        "bytes": 25316,
+        "sha256": "3d5cbfb4268ac49488f5dd91d700cc419ffeda9237da89b6630875bf7dd7301e"
+      },
+      "stories_val.jsonl": {
+        "bytes": 22392688,
+        "sha256": "b4b2caae05a25c6b51e697a8cc37f4c40e05c7730d254d9c6943445f68b71bcd"
+      },
+      "story_max_rank.npy": {
+        "bytes": 8366372,
+        "sha256": "69122b234331b66d73c7cb6d8502496371caa0c2c8797826e2491e9e918fc72b"
+      },
+      "token_counts.npy": {
+        "bytes": 402184,
+        "sha256": "7f7b35e20880340d40fda905e35ad8c4f1c0229c8d7f2628c00e92ee9731d561"
+      },
+      "token_rank.npy": {
+        "bytes": 201156,
+        "sha256": "db91e79d3f382d4754353ccc7c21c3e9e1aa09ceeaabc591b235848a6f1994f7"
+      },
+      "val.bin": {
+        "bytes": 9405034,
+        "sha256": "cf8e7d27c55a2dc49009cb8d14ec14ef26b4d6045d8387d55fe7cf10169cd211"
+      },
+      "val_offsets.npy": {
+        "bytes": 176056,
+        "sha256": "10b14a5f83db18f93ff0048db72c9dd65af201fc5fcd3c7d83ca1082a88e0d74"
+      }
+    },
+    "p007_fingerprint": "04d023634abcc4b692bae448f5824efd3b73eb90e3565f037278b7a2735af577",
+    "policy": {
+      "bytes": 2649,
+      "sha256": "808fd5c12d44cb7a858645f5e3d9a6ab7a7155d43301530ddf221a4fe40d1b18"
+    },
+    "tokenizer": {
+      "name": "EleutherAI/gpt-neo-125M",
+      "revision": "21def0189f5705e2521767faed922f1f15e7d7db",
+      "vocab_size": 50257
+    },
+    "train_assets": {
+      "stories_train.jsonl": {
+        "bytes": 2188788576,
+        "sha256": "cd9d0b2a768125087d38dc327bcab03d19f78abf001b009da6a774089fde9a69"
+      },
+      "train.bin": {
+        "bytes": 922170866,
+        "sha256": "c9ba72f44f699922e61d34ebb1178b2f2600090f654584cc84d26fc749b5ab5d"
+      },
+      "train_offsets.npy": {
+        "bytes": 16732624,
+        "sha256": "c06de13a46fb1bf81ffcb1e468c5e2643ddd504124e32bd7da9b00184ee1994f"
+      }
+    }
+  },
+  "val_stories": 21990,
+  "word_counts_sha256": "d88ec0c98736f0f5bc06541d51ea6004b12a271ab1b97a43c2c5120c9c9ffedc"
+}

@@ -1,0 +1,196 @@
+{
+ "run_dir": "Duke runs/eval-20261109-token-loss",
+ "code": "5d5d10f",
+ "groups_freeze": "e3_groups_v1.json",
+ "models": {
+  "released_1m": {
+   "manifest_sha256": "806c77e6c33d3fb956a7d9c1b94d6da26bcb1047f90e4b9326b1942f460ff9fc",
+   "manifest_bytes": 648741,
+   "top_level_keys": [
+    "batches",
+    "cache_provenance",
+    "completed_stories",
+    "counts",
+    "fingerprint",
+    "inputs",
+    "outputs",
+    "schema_version",
+    "status",
+    "tokenizer_verification"
+   ],
+   "counts": {
+    "eos_targets": 21437,
+    "eos_truncated": 553,
+    "first_tokens_excluded": 21990,
+    "stories": 21990,
+    "targets": 4619045,
+    "tokens_truncated": 61482,
+    "truncated_stories": 553
+   },
+   "fingerprint": "080cd9f2e4b3adc6fe9859005d4545b1a5ef635ac4a5e9e0db411227faec98ce",
+   "status": "done"
+  },
+  "released_3m": {
+   "manifest_sha256": "3b47708aba7d58a21a5fd791b71947c044193f7d27aa2e5fb4323f4c6d65cb40",
+   "manifest_bytes": 648741,
+   "top_level_keys": [
+    "batches",
+    "cache_provenance",
+    "completed_stories",
+    "counts",
+    "fingerprint",
+    "inputs",
+    "outputs",
+    "schema_version",
+    "status",
+    "tokenizer_verification"
+   ],
+   "counts": {
+    "eos_targets": 21437,
+    "eos_truncated": 553,
+    "first_tokens_excluded": 21990,
+    "stories": 21990,
+    "targets": 4619045,
+    "tokens_truncated": 61482,
+    "truncated_stories": 553
+   },
+   "fingerprint": "728ca51bc7ad19df68088e6af511d172995c99604b595007519d92ff7a19e6a9",
+   "status": "done"
+  },
+  "released_8m": {
+   "manifest_sha256": "f526791c348a66b6add91a878e7c6cb71c3b44234758536d64b4e6834e3380dc",
+   "manifest_bytes": 648742,
+   "top_level_keys": [
+    "batches",
+    "cache_provenance",
+    "completed_stories",
+    "counts",
+    "fingerprint",
+    "inputs",
+    "outputs",
+    "schema_version",
+    "status",
+    "tokenizer_verification"
+   ],
+   "counts": {
+    "eos_targets": 21437,
+    "eos_truncated": 553,
+    "first_tokens_excluded": 21990,
+    "stories": 21990,
+    "targets": 4619045,
+    "tokens_truncated": 61482,
+    "truncated_stories": 553
+   },
+   "fingerprint": "15cb4bac3e81eddeb7024301c8651cce5075f9ed6057ffeae1254c7a953b7675",
+   "status": "done"
+  },
+  "released_28m": {
+   "manifest_sha256": "d7a2923a778285b26a9fd96662aa665466c23781f62594055a59b0a98bb4f3da",
+   "manifest_bytes": 648746,
+   "top_level_keys": [
+    "batches",
+    "cache_provenance",
+    "completed_stories",
+    "counts",
+    "fingerprint",
+    "inputs",
+    "outputs",
+    "schema_version",
+    "status",
+    "tokenizer_verification"
+   ],
+   "counts": {
+    "eos_targets": 21437,
+    "eos_truncated": 553,
+    "first_tokens_excluded": 21990,
+    "stories": 21990,
+    "targets": 4619045,
+    "tokens_truncated": 61482,
+    "truncated_stories": 553
+   },
+   "fingerprint": "5f32d0937ec040b4d381d064b2ee0a4213442d9a29237566e6e919934a09aaa4",
+   "status": "done"
+  },
+  "released_33m": {
+   "manifest_sha256": "b2cd311ddeb06d95446330b22a8950ac569cde94d1217d76615721e4021a7115",
+   "manifest_bytes": 648745,
+   "top_level_keys": [
+    "batches",
+    "cache_provenance",
+    "completed_stories",
+    "counts",
+    "fingerprint",
+    "inputs",
+    "outputs",
+    "schema_version",
+    "status",
+    "tokenizer_verification"
+   ],
+   "counts": {
+    "eos_targets": 21437,
+    "eos_truncated": 553,
+    "first_tokens_excluded": 21990,
+    "stories": 21990,
+    "targets": 4619045,
+    "tokens_truncated": 61482,
+    "truncated_stories": 553
+   },
+   "fingerprint": "9d157793178ecc3fa22bef8c20d0b58f3f9b10f219688d7be84df75ea87ecd79",
+   "status": "done"
+  },
+  "released_1layer_21m": {
+   "manifest_sha256": "025f921594b3805f75d1e9f30b4b36c318fa30a473146bbbc730de0590004abf",
+   "manifest_bytes": 648774,
+   "top_level_keys": [
+    "batches",
+    "cache_provenance",
+    "completed_stories",
+    "counts",
+    "fingerprint",
+    "inputs",
+    "outputs",
+    "schema_version",
+    "status",
+    "tokenizer_verification"
+   ],
+   "counts": {
+    "eos_targets": 21437,
+    "eos_truncated": 553,
+    "first_tokens_excluded": 21990,
+    "stories": 21990,
+    "targets": 4619045,
+    "tokens_truncated": 61482,
+    "truncated_stories": 553
+   },
+   "fingerprint": "b8969fbf17ed3116052af266adf68bec02d7adfcdd0d683b8f877cb474321c75",
+   "status": "done"
+  },
+  "released_2layers_33m": {
+   "manifest_sha256": "d59363854a88097ac8a58667f2976e01ab3d6c437c7dec033a1bafe792c916c3",
+   "manifest_bytes": 648778,
+   "top_level_keys": [
+    "batches",
+    "cache_provenance",
+    "completed_stories",
+    "counts",
+    "fingerprint",
+    "inputs",
+    "outputs",
+    "schema_version",
+    "status",
+    "tokenizer_verification"
+   ],
+   "counts": {
+    "eos_targets": 21437,
+    "eos_truncated": 553,
+    "first_tokens_excluded": 21990,
+    "stories": 21990,
+    "targets": 4619045,
+    "tokens_truncated": 61482,
+    "truncated_stories": 553
+   },
+   "fingerprint": "82558dad222b25bb4927ad36dc3fbd9eb16f492fa7eee66c1f372048aae1a215",
+   "status": "done"
+  }
+ }
+}

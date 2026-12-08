@@ -1,0 +1,929 @@
+model,condition,seed,family,task,panel,category,metric,value,successes,scored_count,item_count,refused_count,prompt_count,estimator,n_checkpoints,truncation_rate,repetition_rate
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,1,0.4002902354088717
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,1,0.47386325772444193
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,1,0.3600762969783426
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,1,0.3213119417420493
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,1,0.41052780326920174
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,1,0.5885895409704933
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.012558610400682013
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.011851332398316972
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.01846631205673759
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.010454545454545458
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.048880554849281
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,1,0.09158760056592875
+released_1m,released_1m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.9,0.14235495503439805
+released_1m,released_1m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.17094817493999961
+released_1m,released_1m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.24420034680538882
+released_1m,released_1m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.27210867206330003
+released_1m,released_1m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.09503961815879491
+released_1m,released_1m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.19529684095860567
+released_28m,released_28m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.9,0.00825554569653949
+released_28m,released_28m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.7,7,10,10,0,10,Flash-only sensitivity,1,0.4,0.021840760546642902
+released_28m,released_28m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.030060857800076123
+released_28m,released_28m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,Flash-only sensitivity,1,1,0.008549783549783549
+released_28m,released_28m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.00680851063829788
+released_28m,released_28m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,1,0.014927123889388043
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.8,0.017371877691645145
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.5,0.03331535092404657
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.054189337159925396
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.009803921568627453
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.011337868480725623
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.039167953951965866
+released_33m,released_33m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.0
+released_33m,released_33m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.6,0.03220526754073153
+released_33m,released_33m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.7,0.008195804195804202
+released_33m,released_33m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,1,0.11045751633986928
+released_33m,released_33m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.0238872644574399
+released_33m,released_33m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,1,0.0128747795414462
+released_3m,released_3m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.1250086322618044
+released_3m,released_3m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.10534604728178897
+released_3m,released_3m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.05893585985611962
+released_3m,released_3m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.06448202959830868
+released_3m,released_3m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.04502974939163451
+released_3m,released_3m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.1481458644487378
+released_8m,released_8m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.9,0.033159952752987686
+released_8m,released_8m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.041073695178554526
+released_8m,released_8m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.03545220890446678
+released_8m,released_8m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,1,0.022751322751322762
+released_8m,released_8m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,1,0.047417315799668756
+released_8m,released_8m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,1,0.07567806752330562
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,1,0.4002902354088717
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,1,0.47386325772444193
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,1,0.3600762969783426
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.3213119417420493
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.41052780326920174
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.5885895409704933
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.012558610400682013
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.011851332398316972
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.01846631205673759
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.010454545454545458
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.048880554849281
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.09158760056592875
+released_1m,released_1m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.9,0.14235495503439805
+released_1m,released_1m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.17094817493999961
+released_1m,released_1m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.24420034680538882
+released_1m,released_1m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.27210867206330003
+released_1m,released_1m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.09503961815879491
+released_1m,released_1m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.19529684095860567
+released_28m,released_28m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.9,0.00825554569653949
+released_28m,released_28m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.8,8,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.021840760546642902
+released_28m,released_28m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.030060857800076123
+released_28m,released_28m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.008549783549783549
+released_28m,released_28m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.6666666666666666,6,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.00680851063829788
+released_28m,released_28m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.4444444444444444,4,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.014927123889388043
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.4,4,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.017371877691645145
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,factual,e1/new/factual/success_rate,0.6,6,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.03331535092404657
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.054189337159925396
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.009803921568627453
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.011337868480725623
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.039167953951965866
+released_33m,released_33m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.0
+released_33m,released_33m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.8,8,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.03220526754073153
+released_33m,released_33m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.4,4,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.008195804195804202
+released_33m,released_33m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.11045751633986928
+released_33m,released_33m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.5555555555555556,5,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.0238872644574399
+released_33m,released_33m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.0128747795414462
+released_3m,released_3m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.1250086322618044
+released_3m,released_3m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.10534604728178897
+released_3m,released_3m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.05893585985611962
+released_3m,released_3m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.06448202959830868
+released_3m,released_3m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.04502974939163451
+released_3m,released_3m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.1481458644487378
+released_8m,released_8m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.9,0.033159952752987686
+released_8m,released_8m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.041073695178554526
+released_8m,released_8m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.03545220890446678
+released_8m,released_8m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.022751322751322762
+released_8m,released_8m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.047417315799668756
+released_8m,released_8m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.07567806752330562
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,1,0.4002902354088717
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,1,0.47386325772444193
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,1,0.3600762969783426
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,agy Sonnet harness sensitivity,1,1,0.3213119417420493
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,agy Sonnet harness sensitivity,1,1,0.41052780326920174
+gpt2_xl,gpt2_xl,,gpt2_xl_e1_only,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,agy Sonnet harness sensitivity,1,1,0.5885895409704933
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,agy Sonnet harness sensitivity,1,0.8,0.012558610400682013
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,agy Sonnet harness sensitivity,1,0.6,0.011851332398316972
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.6,0.01846631205673759
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,agy Sonnet harness sensitivity,1,0.8333333333333334,0.010454545454545458
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,agy Sonnet harness sensitivity,1,0.8888888888888888,0.048880554849281
+released_1layer_21m,released_1layer_21m,,released_shallow,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,agy Sonnet harness sensitivity,1,1,0.09158760056592875
+released_1m,released_1m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.9,0.14235495503439805
+released_1m,released_1m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.6,0.17094817493999961
+released_1m,released_1m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.7,0.24420034680538882
+released_1m,released_1m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,agy Sonnet harness sensitivity,1,0.8333333333333334,0.27210867206330003
+released_1m,released_1m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,agy Sonnet harness sensitivity,1,0.7777777777777778,0.09503961815879491
+released_1m,released_1m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,agy Sonnet harness sensitivity,1,0.8888888888888888,0.19529684095860567
+released_28m,released_28m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,agy Sonnet harness sensitivity,1,0.9,0.00825554569653949
+released_28m,released_28m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.7,7,10,10,0,10,agy Sonnet harness sensitivity,1,0.4,0.021840760546642902
+released_28m,released_28m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.8,0.030060857800076123
+released_28m,released_28m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,agy Sonnet harness sensitivity,1,1,0.008549783549783549
+released_28m,released_28m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,agy Sonnet harness sensitivity,1,0.7777777777777778,0.00680851063829788
+released_28m,released_28m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.3333333333333333,3,9,9,0,9,agy Sonnet harness sensitivity,1,1,0.014927123889388043
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,agy Sonnet harness sensitivity,1,0.8,0.017371877691645145
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,factual,e1/new/factual/success_rate,0.6,6,10,10,0,10,agy Sonnet harness sensitivity,1,0.5,0.03331535092404657
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.7,0.054189337159925396
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,agy Sonnet harness sensitivity,1,0.8333333333333334,0.009803921568627453
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,agy Sonnet harness sensitivity,1,0.7777777777777778,0.011337868480725623
+released_2layers_33m,released_2layers_33m,,released_shallow,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,agy Sonnet harness sensitivity,1,0.8888888888888888,0.039167953951965866
+released_33m,released_33m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.6,0.0
+released_33m,released_33m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.5,5,10,10,0,10,agy Sonnet harness sensitivity,1,0.6,0.03220526754073153
+released_33m,released_33m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,agy Sonnet harness sensitivity,1,0.7,0.008195804195804202
+released_33m,released_33m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,agy Sonnet harness sensitivity,1,1,0.11045751633986928
+released_33m,released_33m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,agy Sonnet harness sensitivity,1,0.8888888888888888,0.0238872644574399
+released_33m,released_33m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,agy Sonnet harness sensitivity,1,1,0.0128747795414462
+released_3m,released_3m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.5,0.1250086322618044
+released_3m,released_3m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,agy Sonnet harness sensitivity,1,0.5,0.10534604728178897
+released_3m,released_3m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,agy Sonnet harness sensitivity,1,0.7,0.05893585985611962
+released_3m,released_3m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,agy Sonnet harness sensitivity,1,0.8333333333333334,0.06448202959830868
+released_3m,released_3m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,agy Sonnet harness sensitivity,1,0.8888888888888888,0.04502974939163451
+released_3m,released_3m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,agy Sonnet harness sensitivity,1,0.8888888888888888,0.1481458644487378
+released_8m,released_8m,,released_standard,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,agy Sonnet harness sensitivity,1,0.9,0.033159952752987686
+released_8m,released_8m,,released_standard,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,agy Sonnet harness sensitivity,1,0.6,0.041073695178554526
+released_8m,released_8m,,released_standard,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,agy Sonnet harness sensitivity,1,0.8,0.03545220890446678
+released_8m,released_8m,,released_standard,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,agy Sonnet harness sensitivity,1,1,0.022751322751322762
+released_8m,released_8m,,released_standard,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,agy Sonnet harness sensitivity,1,1,0.047417315799668756
+released_8m,released_8m,,released_standard,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,agy Sonnet harness sensitivity,1,1,0.07567806752330562
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.08783106898790129
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.9,0.057621447057537266
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.04084432364190362
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.08272727426121039
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.06519088092877767
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.13965850717484704
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.6,0.05476662230222255
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.6,0.04607758443216091
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.07167180041421223
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.02919695608374852
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.08075338318962974
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.09600472930366293
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.9,0.0932332110324126
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.7,0.10002605086094697
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.02338172448466567
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.04574756808538938
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.04284996362973207
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.1365435820578255
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.030858136613768673
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.3,0.07651660485017818
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.037083483316835156
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.015117441279360322
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.08723723543984982
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.10296405508669661
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.1087388943195395
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.6,0.035970304400119224
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.06166745699416117
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.028605664488017435
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.021253708102423774
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.10754657884978201
+exp-20261109-ref-s661,ref,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.8,0.08221674225245655
+exp-20261109-ref-s661,ref,661,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.06661649968362317
+exp-20261109-ref-s661,ref,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.06490217595338889
+exp-20261109-ref-s661,ref,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,1,0.05572107630931161
+exp-20261109-ref-s661,ref,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.04506718742336471
+exp-20261109-ref-s661,ref,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.08730683631477282
+exp-20261109-ref-s662,ref,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.1063563782101988
+exp-20261109-ref-s662,ref,662,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.04196045017784148
+exp-20261109-ref-s662,ref,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.7,0.03035957169515121
+exp-20261109-ref-s662,ref,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.03724607865474736
+exp-20261109-ref-s662,ref,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.04019478794227719
+exp-20261109-ref-s662,ref,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.08672726345360618
+exp-20261109-ref-s663,ref,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.05450905418397678
+exp-20261109-ref-s663,ref,663,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.6,0.037468272468272466
+exp-20261109-ref-s663,ref,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.09861431929356458
+exp-20261109-ref-s663,ref,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.018426943426943437
+exp-20261109-ref-s663,ref,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,1,0.08101694580452751
+exp-20261109-ref-s663,ref,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.13799619012905817
+exp-20261109-ref-s664,ref,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.05456952113764564
+exp-20261109-ref-s664,ref,664,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.4,0.021881594908080317
+exp-20261109-ref-s664,ref,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.7,0.059720052421398814
+exp-20261109-ref-s664,ref,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.03315412186379927
+exp-20261109-ref-s664,ref,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.11452089140768387
+exp-20261109-ref-s664,ref,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.06732546070525164
+exp-20261109-ref-s665,ref,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.5,0.047512976926770034
+exp-20261109-ref-s665,ref,665,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.4,0.03636493046784982
+exp-20261109-ref-s665,ref,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.0631931216931217
+exp-20261109-ref-s665,ref,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.10216312330535356
+exp-20261109-ref-s665,ref,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.04629652545526386
+exp-20261109-ref-s665,ref,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,1,0.08087410048194363
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.0553921568627451
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.3,0.0457665167858103
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.06005527210884355
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.09580742589895906
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.03991559049814237
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,1,0.09512518879225715
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.027228081749814104
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.5,0.0712144984782293
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.09419165727989257
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.15113644304682042
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.04708026420444722
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.044466587431194644
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.21411535451295394
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.15013076781820575
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.020224210085371952
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.5,0.03289337474120082
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.06101187949927446
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.09448048729059912
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.6,0.037912592798037534
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.3,0.045633336453722396
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.11313664154981859
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.041597048175995556
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.05458652950347303
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.06938803109714836
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.07797325667221175
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.3,0.051600539811066125
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.7,0.08131552874849726
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.07371794871794872
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.12346561398051914
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.016046387474958915
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.4,0.07902494331065761
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.6,0.054573333671159775
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.030444975314540535
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.03889665527596562
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.02545981355505167
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.08325790991523953
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.8,0.025159697445411734
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.044554879083180975
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.8,0.08569005544654883
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,1,0.11154564107310903
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.04526455026455028
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.5555555555555556,0.1332534222778125
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.07345694845694846
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.7,0.07481564465233095
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.033477979871193754
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.033094807932206316
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.03492321080198843
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.11036720481164927
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.5,0.02265355893560622
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.4,0.04125031320961555
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.018018482864844053
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.040958364129095835
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.04055349014907775
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.07882205513784461
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.11914765836404491
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.5,0.03970592835268788
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.7,0.06304425142880951
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.02397039897039897
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.02548052325830104
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.0308641975308642
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.5,0.013836154616885522
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.5,0.07161078287801512
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.08163047946368411
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.03769841269841271
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.05187879416637588
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.07935143749497713
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.08489549666020255
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.4,0.07854588490136663
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.0249633839549806
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.056442806442806435
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,1,0.069330052663386
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.24004656348271727
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.049551349669468045
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.06283023587133038
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.08825035875035875
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,1,0.06820332153431734
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.08723608779102675
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.13691039280096504
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.011326859385124921
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,new,factual,e1/new/factual/success_rate,0.4,4,10,10,0,10,Flash-only sensitivity,1,0.3,0.07454954954954955
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.02686764705882354
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.06938351829519242
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.07658117300974444
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.04533909957689532
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.7,0.06761116204690214
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.10044385495152759
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.028490028490028484
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.5,0.0262001352265044
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.015426512485336021
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.5555555555555556,0.09432599828346228
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.07281269799982658
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.05602296964725184
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.022735081493412412
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.8333333333333334,0.025406184486373162
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.04856635767916378
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.0908775730302114
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.044878894880530665
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.035159791898922335
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.4,0.11126438773734568
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.016319444444444442
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.046140201504186185
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.09809539998219244
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.5,0.04686770487378391
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.022318281831103848
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.0757956519597747
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.017450142450142443
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.04011917900806789
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.14970432093954553
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.4,0.03083944674432785
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.02402800436413881
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.4,0.040209856560808166
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.026552868658131796
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.06172155721484353
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.11204164052631198
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.8,0.033564751328726494
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.4,0.0626069261800394
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.06846960653901354
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,1,0.04193376068376068
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.031259763164525084
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.11860373348473367
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.6,0.07756625606569616
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,Flash-only sensitivity,1,0.1,0.05379595403993581
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.07719244993593519
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,1,0.06958589595258392
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.06673023288845151
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.08323769434880546
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.041186074429771916
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.4,0.020538720538720544
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.8,0.09338991361743859
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.018682624564977508
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.07114334146027326
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.0853193976805088
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.7,0.07195550461260675
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.4,0.04500466329037759
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.05451590942332496
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.005747126436781602
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.033295615402533646
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.08762353998203054
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.5,0.03929110105580693
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,Flash-only sensitivity,1,0.6,0.11313444980225026
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.05515074602320017
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.0539414849167526
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.6666666666666666,0.017100995608886574
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,1,0.03271639852522205
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,Flash-only sensitivity,1,0.5,0.06359259259259259
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.6,0.07196773108527474
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,Flash-only sensitivity,1,0.7,0.05503879493241197
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,Flash-only sensitivity,1,0.6666666666666666,0.027642021720969096
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,Flash-only sensitivity,1,0.7777777777777778,0.030104821802935007
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,Flash-only sensitivity,1,0.8888888888888888,0.07031478884213807
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.08783106898790129
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.9,0.057621447057537266
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.04084432364190362
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.08272727426121039
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.06519088092877767
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.13965850717484704
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.05476662230222255
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.04607758443216091
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.07167180041421223
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.02919695608374852
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.08075338318962974
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.09600472930366293
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.9,0.0932332110324126
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,new,factual,e1/new/factual/success_rate,0.5,5,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.10002605086094697
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.02338172448466567
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.04574756808538938
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.04284996362973207
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.1365435820578255
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.030858136613768673
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,new,factual,e1/new/factual/success_rate,0.4,4,10,10,0,10,CLI Sonnet-only sensitivity,1,0.3,0.07651660485017818
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.037083483316835156
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.015117441279360322
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.08723723543984982
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.10296405508669661
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.1087388943195395
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.035970304400119224
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.06166745699416117
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.028605664488017435
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.021253708102423774
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.10754657884978201
+exp-20261109-ref-s661,ref,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.08221674225245655
+exp-20261109-ref-s661,ref,661,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.06661649968362317
+exp-20261109-ref-s661,ref,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.06490217595338889
+exp-20261109-ref-s661,ref,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.05572107630931161
+exp-20261109-ref-s661,ref,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.04506718742336471
+exp-20261109-ref-s661,ref,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.08730683631477282
+exp-20261109-ref-s662,ref,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.1063563782101988
+exp-20261109-ref-s662,ref,662,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.04196045017784148
+exp-20261109-ref-s662,ref,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.03035957169515121
+exp-20261109-ref-s662,ref,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.03724607865474736
+exp-20261109-ref-s662,ref,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.04019478794227719
+exp-20261109-ref-s662,ref,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.08672726345360618
+exp-20261109-ref-s663,ref,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.05450905418397678
+exp-20261109-ref-s663,ref,663,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.037468272468272466
+exp-20261109-ref-s663,ref,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.09861431929356458
+exp-20261109-ref-s663,ref,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.018426943426943437
+exp-20261109-ref-s663,ref,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.08101694580452751
+exp-20261109-ref-s663,ref,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.13799619012905817
+exp-20261109-ref-s664,ref,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.05456952113764564
+exp-20261109-ref-s664,ref,664,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.021881594908080317
+exp-20261109-ref-s664,ref,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.059720052421398814
+exp-20261109-ref-s664,ref,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.03315412186379927
+exp-20261109-ref-s664,ref,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.11452089140768387
+exp-20261109-ref-s664,ref,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.06732546070525164
+exp-20261109-ref-s665,ref,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.047512976926770034
+exp-20261109-ref-s665,ref,665,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.03636493046784982
+exp-20261109-ref-s665,ref,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.0631931216931217
+exp-20261109-ref-s665,ref,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.10216312330535356
+exp-20261109-ref-s665,ref,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.04629652545526386
+exp-20261109-ref-s665,ref,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.08087410048194363
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.0553921568627451
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.3,0.0457665167858103
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.06005527210884355
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.09580742589895906
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.03991559049814237
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.09512518879225715
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.027228081749814104
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.0712144984782293
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.09419165727989257
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.15113644304682042
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.04708026420444722
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.044466587431194644
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.21411535451295394
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.15013076781820575
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.020224210085371952
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,0.5,0.03289337474120082
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.06101187949927446
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.09448048729059912
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.037912592798037534
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.3,0.045633336453722396
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.11313664154981859
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.041597048175995556
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.05458652950347303
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.06938803109714836
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.07797325667221175
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.3,0.051600539811066125
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.08131552874849726
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.07371794871794872
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.12346561398051914
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.016046387474958915
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.07902494331065761
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.054573333671159775
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.030444975314540535
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.03889665527596562
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.02545981355505167
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.08325790991523953
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.025159697445411734
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.044554879083180975
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.08569005544654883
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.11154564107310903
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.04526455026455028
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.5555555555555556,0.1332534222778125
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.07345694845694846
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.07481564465233095
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.033477979871193754
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.033094807932206316
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.03492321080198843
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.11036720481164927
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.02265355893560622
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.04125031320961555
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.018018482864844053
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.040958364129095835
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.04055349014907775
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.07882205513784461
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.11914765836404491
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.03970592835268788
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.06304425142880951
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.02397039897039897
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.02548052325830104
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.0308641975308642
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.013836154616885522
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.07161078287801512
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.08163047946368411
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.03769841269841271
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.05187879416637588
+exp-20261110-ref-rand-s661,ref-rand,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.07935143749497713
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.08489549666020255
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.07854588490136663
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.0249633839549806
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.056442806442806435
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.4444444444444444,4,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.069330052663386
+exp-20261110-ref-rand-s662,ref-rand,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.24004656348271727
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.049551349669468045
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,new,factual,e1/new/factual/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.06283023587133038
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.08825035875035875
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.06820332153431734
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.08723608779102675
+exp-20261110-ref-rand-s663,ref-rand,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.13691039280096504
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.011326859385124921
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,new,factual,e1/new/factual/success_rate,0.6,6,10,10,0,10,CLI Sonnet-only sensitivity,1,0.3,0.07454954954954955
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.02686764705882354
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.06938351829519242
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.07658117300974444
+exp-20261110-ref-rand-s664,ref-rand,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.04533909957689532
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.4,4,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.06761116204690214
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.10044385495152759
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.028490028490028484
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,0.5,0.0262001352265044
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.015426512485336021
+exp-20261110-ref-rand-s665,ref-rand,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.5555555555555556,0.09432599828346228
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.07281269799982658
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.05602296964725184
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.022735081493412412
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.8333333333333334,0.025406184486373162
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.04856635767916378
+exp-20261110-ref-topk-s661,ref-topk,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.0908775730302114
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.044878894880530665
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.035159791898922335
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.11126438773734568
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.016319444444444442
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.046140201504186185
+exp-20261110-ref-topk-s662,ref-topk,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.09809539998219244
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.04686770487378391
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.022318281831103848
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.0757956519597747
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.017450142450142443
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.04011917900806789
+exp-20261110-ref-topk-s663,ref-topk,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.14970432093954553
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.03083944674432785
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.02402800436413881
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.040209856560808166
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.026552868658131796
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.06172155721484353
+exp-20261110-ref-topk-s664,ref-topk,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.11204164052631198
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.033564751328726494
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.0626069261800394
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.06846960653901354
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.04193376068376068
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.3333333333333333,3,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.031259763164525084
+exp-20261110-ref-topk-s665,ref-topk,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.11860373348473367
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.07756625606569616
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,new,factual,e1/new/factual/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.1,0.05379595403993581
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.07719244993593519
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,1,0.06958589595258392
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.06673023288845151
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.08323769434880546
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.041186074429771916
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,new,factual,e1/new/factual/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.020538720538720544
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.3,3,10,10,0,10,CLI Sonnet-only sensitivity,1,0.8,0.09338991361743859
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.018682624564977508
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.07114334146027326
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.0853193976805088
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.07195550461260675
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.4,0.04500466329037759
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.0,0,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.05451590942332496
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.005747126436781602
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,paper,factual,e1/paper/factual/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.033295615402533646
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.0,0,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.08762353998203054
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.03929110105580693
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,new,factual,e1/new/factual/success_rate,0.4,4,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.11313444980225026
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.05515074602320017
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.16666666666666666,1,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.0539414849167526
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.017100995608886574
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,1,0.03271639852522205
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,new,context_tracking,e1/new/context_tracking/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.5,0.06359259259259259
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,new,factual,e1/new/factual/success_rate,0.2,2,10,10,0,10,CLI Sonnet-only sensitivity,1,0.6,0.07196773108527474
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,new,reasoning,e1/new/reasoning/success_rate,0.1,1,10,10,0,10,CLI Sonnet-only sensitivity,1,0.7,0.05503879493241197
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,paper,context_tracking,e1/paper/context_tracking/success_rate,0.0,0,6,6,0,6,CLI Sonnet-only sensitivity,1,0.6666666666666666,0.027642021720969096
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,paper,factual,e1/paper/factual/success_rate,0.2222222222222222,2,9,9,0,9,CLI Sonnet-only sensitivity,1,0.7777777777777778,0.030104821802935007
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,e1,paper,reasoning,e1/paper/reasoning/success_rate,0.1111111111111111,1,9,9,0,9,CLI Sonnet-only sensitivity,1,0.8888888888888888,0.07031478884213807
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/grammar,5.38,,148,150,2,50,Flash-only sensitivity,1,0,0.009117961690624428
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/creativity,3.88,,148,150,2,50,Flash-only sensitivity,1,0,0.009117961690624428
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/consistency,3.2066666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.009117961690624428
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/plot_coherence,2.55,,148,150,2,50,Flash-only sensitivity,1,0,0.009117961690624428
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/grammar,3.52,,150,150,0,50,Flash-only sensitivity,1,0.006666666666666667,0.0038275891650270135
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/creativity,2.8666666666666667,,150,150,0,50,Flash-only sensitivity,1,0.006666666666666667,0.0038275891650270135
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/consistency,2.2,,150,150,0,50,Flash-only sensitivity,1,0.006666666666666667,0.0038275891650270135
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/plot_coherence,1.6866666666666668,,150,150,0,50,Flash-only sensitivity,1,0.006666666666666667,0.0038275891650270135
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/grammar,7.28,,150,150,0,50,Flash-only sensitivity,1,0,0.011505368174090536
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/creativity,5.073333333333333,,150,150,0,50,Flash-only sensitivity,1,0,0.011505368174090536
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/consistency,5.6466666666666665,,150,150,0,50,Flash-only sensitivity,1,0,0.011505368174090536
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/plot_coherence,4.62,,150,150,0,50,Flash-only sensitivity,1,0,0.011505368174090536
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/grammar,6.54,,148,150,2,50,Flash-only sensitivity,1,0,0.01663419736337243
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/creativity,4.526666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.01663419736337243
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/consistency,4.64,,148,150,2,50,Flash-only sensitivity,1,0,0.01663419736337243
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/plot_coherence,3.796666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.01663419736337243
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/grammar,7.346666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.012064798071633723
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/creativity,4.986666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.012064798071633723
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/consistency,5.566666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.012064798071633723
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/plot_coherence,4.586666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.012064798071633723
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/grammar,5.03,,148,150,2,50,Flash-only sensitivity,1,0,0.00595595684578113
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/creativity,3.83,,148,150,2,50,Flash-only sensitivity,1,0,0.00595595684578113
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/consistency,3.33,,148,150,2,50,Flash-only sensitivity,1,0,0.00595595684578113
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/plot_coherence,2.6466666666666665,,148,150,2,50,Flash-only sensitivity,1,0,0.00595595684578113
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/grammar,6.12,,150,150,0,50,Flash-only sensitivity,1,0,0.01006177120052314
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/creativity,4.553333333333334,,150,150,0,50,Flash-only sensitivity,1,0,0.01006177120052314
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/consistency,4.34,,150,150,0,50,Flash-only sensitivity,1,0,0.01006177120052314
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/plot_coherence,3.46,,150,150,0,50,Flash-only sensitivity,1,0,0.01006177120052314
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/grammar,5.02,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009117961690624428
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/creativity,3.2866666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009117961690624428
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/consistency,3.2133333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009117961690624428
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/plot_coherence,2.32,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009117961690624428
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/grammar,3.6533333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.0038275891650270135
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/creativity,2.96,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.0038275891650270135
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/consistency,2.64,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.0038275891650270135
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/plot_coherence,1.8933333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.0038275891650270135
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/grammar,6.506666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011505368174090536
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/creativity,3.873333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011505368174090536
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/consistency,4.733333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011505368174090536
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/plot_coherence,3.6533333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011505368174090536
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/grammar,5.9,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01663419736337243
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/creativity,3.586666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01663419736337243
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/consistency,4.18,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01663419736337243
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/plot_coherence,3.2066666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01663419736337243
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/grammar,6.706666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.012064798071633723
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/creativity,3.86,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.012064798071633723
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/consistency,4.713333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.012064798071633723
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/plot_coherence,3.6866666666666665,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.012064798071633723
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/grammar,4.66,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00595595684578113
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/creativity,3.2133333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00595595684578113
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/consistency,3.3666666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00595595684578113
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/plot_coherence,2.3733333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00595595684578113
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/grammar,5.693333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01006177120052314
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/creativity,3.6133333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01006177120052314
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/consistency,3.953333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01006177120052314
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/plot_coherence,2.88,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01006177120052314
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/grammar,4.907407407407407,,32,32,0,27,agy Sonnet harness sensitivity,1,0,0.007529488297947234
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/creativity,3.240740740740741,,32,32,0,27,agy Sonnet harness sensitivity,1,0,0.007529488297947234
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/consistency,3.4074074074074074,,32,32,0,27,agy Sonnet harness sensitivity,1,0,0.007529488297947234
+released_1layer_21m,released_1layer_21m,,released_shallow,c9,all,all,c9/all/all/plot_coherence,2.3333333333333335,,32,32,0,27,agy Sonnet harness sensitivity,1,0,0.007529488297947234
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/grammar,3.326923076923077,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.0018108361080044508
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/creativity,2.9423076923076925,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.0018108361080044508
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/consistency,2.5961538461538463,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.0018108361080044508
+released_1m,released_1m,,released_standard,c9,all,all,c9/all/all/plot_coherence,1.8653846153846154,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.0018108361080044508
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/grammar,6.326923076923077,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.013342206333575494
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/creativity,3.730769230769231,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.013342206333575494
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/consistency,4.769230769230769,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.013342206333575494
+released_28m,released_28m,,released_standard,c9,all,all,c9/all/all/plot_coherence,3.6538461538461537,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.013342206333575494
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/grammar,5.446428571428571,,32,32,0,28,agy Sonnet harness sensitivity,1,0,0.021162385654795373
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/creativity,3.482142857142857,,32,32,0,28,agy Sonnet harness sensitivity,1,0,0.021162385654795373
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/consistency,4.035714285714286,,32,32,0,28,agy Sonnet harness sensitivity,1,0,0.021162385654795373
+released_2layers_33m,released_2layers_33m,,released_shallow,c9,all,all,c9/all/all/plot_coherence,2.6964285714285716,,32,32,0,28,agy Sonnet harness sensitivity,1,0,0.021162385654795373
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/grammar,6.481481481481482,,32,32,0,27,agy Sonnet harness sensitivity,1,0,0.013007344424543411
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/creativity,3.5555555555555554,,32,32,0,27,agy Sonnet harness sensitivity,1,0,0.013007344424543411
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/consistency,5.074074074074074,,32,32,0,27,agy Sonnet harness sensitivity,1,0,0.013007344424543411
+released_33m,released_33m,,released_standard,c9,all,all,c9/all/all/plot_coherence,3.685185185185185,,32,32,0,27,agy Sonnet harness sensitivity,1,0,0.013007344424543411
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/grammar,4.553571428571429,,32,32,0,28,agy Sonnet harness sensitivity,1,0,0.004718005079422851
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/creativity,3.1607142857142856,,32,32,0,28,agy Sonnet harness sensitivity,1,0,0.004718005079422851
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/consistency,3.5892857142857144,,32,32,0,28,agy Sonnet harness sensitivity,1,0,0.004718005079422851
+released_3m,released_3m,,released_standard,c9,all,all,c9/all/all/plot_coherence,2.3214285714285716,,32,32,0,28,agy Sonnet harness sensitivity,1,0,0.004718005079422851
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/grammar,5.134615384615385,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.008524117262088515
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/creativity,3.3653846153846154,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.008524117262088515
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/consistency,3.980769230769231,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.008524117262088515
+released_8m,released_8m,,released_standard,c9,all,all,c9/all/all/plot_coherence,2.6538461538461537,,30,30,0,26,agy Sonnet harness sensitivity,1,0,0.008524117262088515
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,c9,all,all,c9/all/all/grammar,5.34,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.007554964595002916
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,c9,all,all,c9/all/all/creativity,4.11,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.007554964595002916
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,c9,all,all,c9/all/all/consistency,3.8966666666666665,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.007554964595002916
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,c9,all,all,c9/all/all/plot_coherence,3.086666666666667,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.007554964595002916
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,c9,all,all,c9/all/all/grammar,5.276666666666666,,149,150,1,50,Flash-only sensitivity,1,0,0.008863196470072728
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,c9,all,all,c9/all/all/creativity,4.113333333333333,,149,150,1,50,Flash-only sensitivity,1,0,0.008863196470072728
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,c9,all,all,c9/all/all/consistency,3.7333333333333334,,149,150,1,50,Flash-only sensitivity,1,0,0.008863196470072728
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,c9,all,all,c9/all/all/plot_coherence,2.9733333333333336,,149,150,1,50,Flash-only sensitivity,1,0,0.008863196470072728
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,c9,all,all,c9/all/all/grammar,5.536666666666667,,147,150,3,50,Flash-only sensitivity,1,0,0.008787602231804465
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,c9,all,all,c9/all/all/creativity,4.1899999999999995,,147,150,3,50,Flash-only sensitivity,1,0,0.008787602231804465
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,c9,all,all,c9/all/all/consistency,3.9266666666666667,,147,150,3,50,Flash-only sensitivity,1,0,0.008787602231804465
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,c9,all,all,c9/all/all/plot_coherence,3.11,,147,150,3,50,Flash-only sensitivity,1,0,0.008787602231804465
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,c9,all,all,c9/all/all/grammar,5.666666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.009217325140006867
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,c9,all,all,c9/all/all/creativity,4.263333333333334,,148,150,2,50,Flash-only sensitivity,1,0,0.009217325140006867
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,c9,all,all,c9/all/all/consistency,4.006666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.009217325140006867
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,c9,all,all,c9/all/all/plot_coherence,3.2399999999999998,,148,150,2,50,Flash-only sensitivity,1,0,0.009217325140006867
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,c9,all,all,c9/all/all/grammar,5.346666666666667,,148,150,2,50,Flash-only sensitivity,1,0.006666666666666667,0.009320233601036653
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,c9,all,all,c9/all/all/creativity,4.17,,148,150,2,50,Flash-only sensitivity,1,0.006666666666666667,0.009320233601036653
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,c9,all,all,c9/all/all/consistency,3.76,,148,150,2,50,Flash-only sensitivity,1,0.006666666666666667,0.009320233601036653
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,c9,all,all,c9/all/all/plot_coherence,3.033333333333333,,148,150,2,50,Flash-only sensitivity,1,0.006666666666666667,0.009320233601036653
+exp-20261109-ref-s661,ref,661,ours,c9,all,all,c9/all/all/grammar,5.35,,147,150,3,50,Flash-only sensitivity,1,0,0.008370585382227397
+exp-20261109-ref-s661,ref,661,ours,c9,all,all,c9/all/all/creativity,4.2,,147,150,3,50,Flash-only sensitivity,1,0,0.008370585382227397
+exp-20261109-ref-s661,ref,661,ours,c9,all,all,c9/all/all/consistency,3.82,,147,150,3,50,Flash-only sensitivity,1,0,0.008370585382227397
+exp-20261109-ref-s661,ref,661,ours,c9,all,all,c9/all/all/plot_coherence,3.0166666666666666,,147,150,3,50,Flash-only sensitivity,1,0,0.008370585382227397
+exp-20261109-ref-s662,ref,662,ours,c9,all,all,c9/all/all/grammar,5.3566666666666665,,149,150,1,50,Flash-only sensitivity,1,0,0.00956338279513964
+exp-20261109-ref-s662,ref,662,ours,c9,all,all,c9/all/all/creativity,4.03,,149,150,1,50,Flash-only sensitivity,1,0,0.00956338279513964
+exp-20261109-ref-s662,ref,662,ours,c9,all,all,c9/all/all/consistency,3.79,,149,150,1,50,Flash-only sensitivity,1,0,0.00956338279513964
+exp-20261109-ref-s662,ref,662,ours,c9,all,all,c9/all/all/plot_coherence,2.9433333333333334,,149,150,1,50,Flash-only sensitivity,1,0,0.00956338279513964
+exp-20261109-ref-s663,ref,663,ours,c9,all,all,c9/all/all/grammar,5.43,,147,150,3,50,Flash-only sensitivity,1,0.006666666666666667,0.011454956791888385
+exp-20261109-ref-s663,ref,663,ours,c9,all,all,c9/all/all/creativity,4.17,,147,150,3,50,Flash-only sensitivity,1,0.006666666666666667,0.011454956791888385
+exp-20261109-ref-s663,ref,663,ours,c9,all,all,c9/all/all/consistency,3.953333333333333,,147,150,3,50,Flash-only sensitivity,1,0.006666666666666667,0.011454956791888385
+exp-20261109-ref-s663,ref,663,ours,c9,all,all,c9/all/all/plot_coherence,3.1633333333333336,,147,150,3,50,Flash-only sensitivity,1,0.006666666666666667,0.011454956791888385
+exp-20261109-ref-s664,ref,664,ours,c9,all,all,c9/all/all/grammar,5.45,,148,150,2,50,Flash-only sensitivity,1,0,0.009843249656928102
+exp-20261109-ref-s664,ref,664,ours,c9,all,all,c9/all/all/creativity,4.12,,148,150,2,50,Flash-only sensitivity,1,0,0.009843249656928102
+exp-20261109-ref-s664,ref,664,ours,c9,all,all,c9/all/all/consistency,3.98,,148,150,2,50,Flash-only sensitivity,1,0,0.009843249656928102
+exp-20261109-ref-s664,ref,664,ours,c9,all,all,c9/all/all/plot_coherence,3.17,,148,150,2,50,Flash-only sensitivity,1,0,0.009843249656928102
+exp-20261109-ref-s665,ref,665,ours,c9,all,all,c9/all/all/grammar,5.616666666666666,,149,150,1,50,Flash-only sensitivity,1,0.013333333333333334,0.005909485898813026
+exp-20261109-ref-s665,ref,665,ours,c9,all,all,c9/all/all/creativity,4.216666666666667,,149,150,1,50,Flash-only sensitivity,1,0.013333333333333334,0.005909485898813026
+exp-20261109-ref-s665,ref,665,ours,c9,all,all,c9/all/all/consistency,3.9366666666666665,,149,150,1,50,Flash-only sensitivity,1,0.013333333333333334,0.005909485898813026
+exp-20261109-ref-s665,ref,665,ours,c9,all,all,c9/all/all/plot_coherence,3.2066666666666666,,149,150,1,50,Flash-only sensitivity,1,0.013333333333333334,0.005909485898813026
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,c9,all,all,c9/all/all/grammar,5.136666666666667,,148,150,2,50,Flash-only sensitivity,1,0.006666666666666667,0.007513762790684856
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,c9,all,all,c9/all/all/creativity,3.88,,148,150,2,50,Flash-only sensitivity,1,0.006666666666666667,0.007513762790684856
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,c9,all,all,c9/all/all/consistency,3.57,,148,150,2,50,Flash-only sensitivity,1,0.006666666666666667,0.007513762790684856
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,c9,all,all,c9/all/all/plot_coherence,2.9033333333333333,,148,150,2,50,Flash-only sensitivity,1,0.006666666666666667,0.007513762790684856
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,c9,all,all,c9/all/all/grammar,5.246666666666667,,146,150,4,50,Flash-only sensitivity,1,0,0.009315490641469833
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,c9,all,all,c9/all/all/creativity,3.9566666666666666,,146,150,4,50,Flash-only sensitivity,1,0,0.009315490641469833
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,c9,all,all,c9/all/all/consistency,3.63,,146,150,4,50,Flash-only sensitivity,1,0,0.009315490641469833
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,c9,all,all,c9/all/all/plot_coherence,2.9066666666666667,,146,150,4,50,Flash-only sensitivity,1,0,0.009315490641469833
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,c9,all,all,c9/all/all/grammar,5.289115646258503,,145,150,5,49,Flash-only sensitivity,1,0,0.008561654217430213
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,c9,all,all,c9/all/all/creativity,4.030612244897959,,145,150,5,49,Flash-only sensitivity,1,0,0.008561654217430213
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,c9,all,all,c9/all/all/consistency,3.748299319727891,,145,150,5,49,Flash-only sensitivity,1,0,0.008561654217430213
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,c9,all,all,c9/all/all/plot_coherence,3.0476190476190474,,145,150,5,49,Flash-only sensitivity,1,0,0.008561654217430213
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,c9,all,all,c9/all/all/grammar,5.14,,146,150,4,50,Flash-only sensitivity,1,0,0.008919896337986077
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,c9,all,all,c9/all/all/creativity,3.8966666666666665,,146,150,4,50,Flash-only sensitivity,1,0,0.008919896337986077
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,c9,all,all,c9/all/all/consistency,3.5566666666666666,,146,150,4,50,Flash-only sensitivity,1,0,0.008919896337986077
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,c9,all,all,c9/all/all/plot_coherence,2.8133333333333335,,146,150,4,50,Flash-only sensitivity,1,0,0.008919896337986077
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,c9,all,all,c9/all/all/grammar,5.3,,147,150,3,50,Flash-only sensitivity,1,0,0.009073306520395858
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,c9,all,all,c9/all/all/creativity,3.9899999999999998,,147,150,3,50,Flash-only sensitivity,1,0,0.009073306520395858
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,c9,all,all,c9/all/all/consistency,3.71,,147,150,3,50,Flash-only sensitivity,1,0,0.009073306520395858
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,c9,all,all,c9/all/all/plot_coherence,2.8933333333333335,,147,150,3,50,Flash-only sensitivity,1,0,0.009073306520395858
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,c9,all,all,c9/all/all/grammar,5.793333333333333,,148,150,2,50,Flash-only sensitivity,1,0,0.011702605911127364
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,c9,all,all,c9/all/all/creativity,4.28,,148,150,2,50,Flash-only sensitivity,1,0,0.011702605911127364
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,c9,all,all,c9/all/all/consistency,4.1,,148,150,2,50,Flash-only sensitivity,1,0,0.011702605911127364
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,c9,all,all,c9/all/all/plot_coherence,3.4466666666666668,,148,150,2,50,Flash-only sensitivity,1,0,0.011702605911127364
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,c9,all,all,c9/all/all/grammar,5.534013605442177,,144,150,6,49,Flash-only sensitivity,1,0,0.0105996409199476
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,c9,all,all,c9/all/all/creativity,4.217687074829932,,144,150,6,49,Flash-only sensitivity,1,0,0.0105996409199476
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,c9,all,all,c9/all/all/consistency,3.9013605442176873,,144,150,6,49,Flash-only sensitivity,1,0,0.0105996409199476
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,c9,all,all,c9/all/all/plot_coherence,3.1904761904761902,,144,150,6,49,Flash-only sensitivity,1,0,0.0105996409199476
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,c9,all,all,c9/all/all/grammar,5.56,,148,150,2,50,Flash-only sensitivity,1,0,0.01024081359645267
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,c9,all,all,c9/all/all/creativity,4.096666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.01024081359645267
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,c9,all,all,c9/all/all/consistency,3.9233333333333333,,148,150,2,50,Flash-only sensitivity,1,0,0.01024081359645267
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,c9,all,all,c9/all/all/plot_coherence,3.1866666666666665,,148,150,2,50,Flash-only sensitivity,1,0,0.01024081359645267
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,c9,all,all,c9/all/all/grammar,5.513333333333334,,146,150,4,50,Flash-only sensitivity,1,0,0.009838428079708833
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,c9,all,all,c9/all/all/creativity,4.083333333333333,,146,150,4,50,Flash-only sensitivity,1,0,0.009838428079708833
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,c9,all,all,c9/all/all/consistency,3.8066666666666666,,146,150,4,50,Flash-only sensitivity,1,0,0.009838428079708833
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,c9,all,all,c9/all/all/plot_coherence,3.0366666666666666,,146,150,4,50,Flash-only sensitivity,1,0,0.009838428079708833
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,c9,all,all,c9/all/all/grammar,5.92,,148,150,2,50,Flash-only sensitivity,1,0,0.008937310014751091
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,c9,all,all,c9/all/all/creativity,4.3,,148,150,2,50,Flash-only sensitivity,1,0,0.008937310014751091
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,c9,all,all,c9/all/all/consistency,4.07,,148,150,2,50,Flash-only sensitivity,1,0,0.008937310014751091
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,c9,all,all,c9/all/all/plot_coherence,3.3266666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.008937310014751091
+exp-20261110-ref-rand-s661,ref-rand,661,ours,c9,all,all,c9/all/all/grammar,5.2,,148,150,2,50,Flash-only sensitivity,1,0,0.00903681197173805
+exp-20261110-ref-rand-s661,ref-rand,661,ours,c9,all,all,c9/all/all/creativity,4.14,,148,150,2,50,Flash-only sensitivity,1,0,0.00903681197173805
+exp-20261110-ref-rand-s661,ref-rand,661,ours,c9,all,all,c9/all/all/consistency,3.7866666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.00903681197173805
+exp-20261110-ref-rand-s661,ref-rand,661,ours,c9,all,all,c9/all/all/plot_coherence,3.026666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.00903681197173805
+exp-20261110-ref-rand-s662,ref-rand,662,ours,c9,all,all,c9/all/all/grammar,5.56,,149,150,1,50,Flash-only sensitivity,1,0,0.00773647868133277
+exp-20261110-ref-rand-s662,ref-rand,662,ours,c9,all,all,c9/all/all/creativity,4.153333333333333,,149,150,1,50,Flash-only sensitivity,1,0,0.00773647868133277
+exp-20261110-ref-rand-s662,ref-rand,662,ours,c9,all,all,c9/all/all/consistency,3.8,,149,150,1,50,Flash-only sensitivity,1,0,0.00773647868133277
+exp-20261110-ref-rand-s662,ref-rand,662,ours,c9,all,all,c9/all/all/plot_coherence,3.08,,149,150,1,50,Flash-only sensitivity,1,0,0.00773647868133277
+exp-20261110-ref-rand-s663,ref-rand,663,ours,c9,all,all,c9/all/all/grammar,5.446666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.008406405518387068
+exp-20261110-ref-rand-s663,ref-rand,663,ours,c9,all,all,c9/all/all/creativity,4.066666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.008406405518387068
+exp-20261110-ref-rand-s663,ref-rand,663,ours,c9,all,all,c9/all/all/consistency,3.76,,148,150,2,50,Flash-only sensitivity,1,0,0.008406405518387068
+exp-20261110-ref-rand-s663,ref-rand,663,ours,c9,all,all,c9/all/all/plot_coherence,3.02,,148,150,2,50,Flash-only sensitivity,1,0,0.008406405518387068
+exp-20261110-ref-rand-s664,ref-rand,664,ours,c9,all,all,c9/all/all/grammar,5.46,,150,150,0,50,Flash-only sensitivity,1,0,0.00885480154513846
+exp-20261110-ref-rand-s664,ref-rand,664,ours,c9,all,all,c9/all/all/creativity,4.14,,150,150,0,50,Flash-only sensitivity,1,0,0.00885480154513846
+exp-20261110-ref-rand-s664,ref-rand,664,ours,c9,all,all,c9/all/all/consistency,3.966666666666667,,150,150,0,50,Flash-only sensitivity,1,0,0.00885480154513846
+exp-20261110-ref-rand-s664,ref-rand,664,ours,c9,all,all,c9/all/all/plot_coherence,3.1666666666666665,,150,150,0,50,Flash-only sensitivity,1,0,0.00885480154513846
+exp-20261110-ref-rand-s665,ref-rand,665,ours,c9,all,all,c9/all/all/grammar,5.52,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.009170355008745346
+exp-20261110-ref-rand-s665,ref-rand,665,ours,c9,all,all,c9/all/all/creativity,4.323333333333333,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.009170355008745346
+exp-20261110-ref-rand-s665,ref-rand,665,ours,c9,all,all,c9/all/all/consistency,4.17,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.009170355008745346
+exp-20261110-ref-rand-s665,ref-rand,665,ours,c9,all,all,c9/all/all/plot_coherence,3.236666666666667,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.009170355008745346
+exp-20261110-ref-topk-s661,ref-topk,661,ours,c9,all,all,c9/all/all/grammar,5.58,,149,150,1,50,Flash-only sensitivity,1,0,0.010156168179292883
+exp-20261110-ref-topk-s661,ref-topk,661,ours,c9,all,all,c9/all/all/creativity,4.22,,149,150,1,50,Flash-only sensitivity,1,0,0.010156168179292883
+exp-20261110-ref-topk-s661,ref-topk,661,ours,c9,all,all,c9/all/all/consistency,4.156666666666666,,149,150,1,50,Flash-only sensitivity,1,0,0.010156168179292883
+exp-20261110-ref-topk-s661,ref-topk,661,ours,c9,all,all,c9/all/all/plot_coherence,3.296666666666667,,149,150,1,50,Flash-only sensitivity,1,0,0.010156168179292883
+exp-20261110-ref-topk-s662,ref-topk,662,ours,c9,all,all,c9/all/all/grammar,5.633333333333334,,149,150,1,50,Flash-only sensitivity,1,0,0.011093682591982833
+exp-20261110-ref-topk-s662,ref-topk,662,ours,c9,all,all,c9/all/all/creativity,4.136666666666667,,149,150,1,50,Flash-only sensitivity,1,0,0.011093682591982833
+exp-20261110-ref-topk-s662,ref-topk,662,ours,c9,all,all,c9/all/all/consistency,3.7966666666666664,,149,150,1,50,Flash-only sensitivity,1,0,0.011093682591982833
+exp-20261110-ref-topk-s662,ref-topk,662,ours,c9,all,all,c9/all/all/plot_coherence,3.026666666666667,,149,150,1,50,Flash-only sensitivity,1,0,0.011093682591982833
+exp-20261110-ref-topk-s663,ref-topk,663,ours,c9,all,all,c9/all/all/grammar,5.88,,150,150,0,50,Flash-only sensitivity,1,0,0.007649192856759385
+exp-20261110-ref-topk-s663,ref-topk,663,ours,c9,all,all,c9/all/all/creativity,4.26,,150,150,0,50,Flash-only sensitivity,1,0,0.007649192856759385
+exp-20261110-ref-topk-s663,ref-topk,663,ours,c9,all,all,c9/all/all/consistency,3.96,,150,150,0,50,Flash-only sensitivity,1,0,0.007649192856759385
+exp-20261110-ref-topk-s663,ref-topk,663,ours,c9,all,all,c9/all/all/plot_coherence,3.2466666666666666,,150,150,0,50,Flash-only sensitivity,1,0,0.007649192856759385
+exp-20261110-ref-topk-s664,ref-topk,664,ours,c9,all,all,c9/all/all/grammar,5.826666666666667,,147,150,3,50,Flash-only sensitivity,1,0,0.007436107124981265
+exp-20261110-ref-topk-s664,ref-topk,664,ours,c9,all,all,c9/all/all/creativity,4.076666666666667,,147,150,3,50,Flash-only sensitivity,1,0,0.007436107124981265
+exp-20261110-ref-topk-s664,ref-topk,664,ours,c9,all,all,c9/all/all/consistency,4.016666666666667,,147,150,3,50,Flash-only sensitivity,1,0,0.007436107124981265
+exp-20261110-ref-topk-s664,ref-topk,664,ours,c9,all,all,c9/all/all/plot_coherence,3.296666666666667,,147,150,3,50,Flash-only sensitivity,1,0,0.007436107124981265
+exp-20261110-ref-topk-s665,ref-topk,665,ours,c9,all,all,c9/all/all/grammar,5.653333333333333,,147,150,3,50,Flash-only sensitivity,1,0,0.006803338701667696
+exp-20261110-ref-topk-s665,ref-topk,665,ours,c9,all,all,c9/all/all/creativity,4.236666666666666,,147,150,3,50,Flash-only sensitivity,1,0,0.006803338701667696
+exp-20261110-ref-topk-s665,ref-topk,665,ours,c9,all,all,c9/all/all/consistency,3.9633333333333334,,147,150,3,50,Flash-only sensitivity,1,0,0.006803338701667696
+exp-20261110-ref-topk-s665,ref-topk,665,ours,c9,all,all,c9/all/all/plot_coherence,3.2333333333333334,,147,150,3,50,Flash-only sensitivity,1,0,0.006803338701667696
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,c9,all,all,c9/all/all/grammar,5.48,,148,150,2,50,Flash-only sensitivity,1,0,0.009321122178591604
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,c9,all,all,c9/all/all/creativity,3.913333333333333,,148,150,2,50,Flash-only sensitivity,1,0,0.009321122178591604
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,c9,all,all,c9/all/all/consistency,3.56,,148,150,2,50,Flash-only sensitivity,1,0,0.009321122178591604
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,c9,all,all,c9/all/all/plot_coherence,2.94,,148,150,2,50,Flash-only sensitivity,1,0,0.009321122178591604
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,c9,all,all,c9/all/all/grammar,5.883333333333334,,147,150,3,50,Flash-only sensitivity,1,0,0.008433706882210477
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,c9,all,all,c9/all/all/creativity,4.213333333333333,,147,150,3,50,Flash-only sensitivity,1,0,0.008433706882210477
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,c9,all,all,c9/all/all/consistency,3.95,,147,150,3,50,Flash-only sensitivity,1,0,0.008433706882210477
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,c9,all,all,c9/all/all/plot_coherence,3.216666666666667,,147,150,3,50,Flash-only sensitivity,1,0,0.008433706882210477
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,c9,all,all,c9/all/all/grammar,5.576666666666667,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.008692579640861162
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,c9,all,all,c9/all/all/creativity,4.096666666666667,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.008692579640861162
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,c9,all,all,c9/all/all/consistency,3.8233333333333333,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.008692579640861162
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,c9,all,all,c9/all/all/plot_coherence,3.07,,149,150,1,50,Flash-only sensitivity,1,0.006666666666666667,0.008692579640861162
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,c9,all,all,c9/all/all/grammar,5.48,,148,150,2,50,Flash-only sensitivity,1,0,0.007826089665652998
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,c9,all,all,c9/all/all/creativity,4.14,,148,150,2,50,Flash-only sensitivity,1,0,0.007826089665652998
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,c9,all,all,c9/all/all/consistency,3.7466666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.007826089665652998
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,c9,all,all,c9/all/all/plot_coherence,3.0766666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.007826089665652998
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,c9,all,all,c9/all/all/grammar,5.766666666666667,,148,150,2,50,Flash-only sensitivity,1,0,0.010028665768636737
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,c9,all,all,c9/all/all/creativity,4.02,,148,150,2,50,Flash-only sensitivity,1,0,0.010028665768636737
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,c9,all,all,c9/all/all/consistency,3.7866666666666666,,148,150,2,50,Flash-only sensitivity,1,0,0.010028665768636737
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,c9,all,all,c9/all/all/plot_coherence,3.1933333333333334,,148,150,2,50,Flash-only sensitivity,1,0,0.010028665768636737
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,c9,all,all,c9/all/all/grammar,4.9799999999999995,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.007554964595002916
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,c9,all,all,c9/all/all/creativity,3.3866666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.007554964595002916
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,c9,all,all,c9/all/all/consistency,3.6133333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.007554964595002916
+exp-20261109-deep_narrow-s661,deep_narrow,661,ours,c9,all,all,c9/all/all/plot_coherence,2.6133333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.007554964595002916
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,c9,all,all,c9/all/all/grammar,4.793333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008863196470072728
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,c9,all,all,c9/all/all/creativity,3.3933333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008863196470072728
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,c9,all,all,c9/all/all/consistency,3.486666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008863196470072728
+exp-20261109-deep_narrow-s662,deep_narrow,662,ours,c9,all,all,c9/all/all/plot_coherence,2.586666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008863196470072728
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,c9,all,all,c9/all/all/grammar,5.053333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008787602231804465
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,c9,all,all,c9/all/all/creativity,3.44,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008787602231804465
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,c9,all,all,c9/all/all/consistency,3.6999999999999997,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008787602231804465
+exp-20261109-deep_narrow-s663,deep_narrow,663,ours,c9,all,all,c9/all/all/plot_coherence,2.66,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008787602231804465
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,c9,all,all,c9/all/all/grammar,5.1066666666666665,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009217325140006867
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,c9,all,all,c9/all/all/creativity,3.4133333333333336,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009217325140006867
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,c9,all,all,c9/all/all/consistency,3.72,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009217325140006867
+exp-20261109-deep_narrow-s664,deep_narrow,664,ours,c9,all,all,c9/all/all/plot_coherence,2.7800000000000002,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009217325140006867
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,c9,all,all,c9/all/all/grammar,4.86,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.009320233601036653
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,c9,all,all,c9/all/all/creativity,3.4,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.009320233601036653
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,c9,all,all,c9/all/all/consistency,3.62,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.009320233601036653
+exp-20261109-deep_narrow-s665,deep_narrow,665,ours,c9,all,all,c9/all/all/plot_coherence,2.5533333333333332,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.009320233601036653
+exp-20261109-ref-s661,ref,661,ours,c9,all,all,c9/all/all/grammar,4.946666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008370585382227397
+exp-20261109-ref-s661,ref,661,ours,c9,all,all,c9/all/all/creativity,3.4466666666666668,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008370585382227397
+exp-20261109-ref-s661,ref,661,ours,c9,all,all,c9/all/all/consistency,3.6333333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008370585382227397
+exp-20261109-ref-s661,ref,661,ours,c9,all,all,c9/all/all/plot_coherence,2.68,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008370585382227397
+exp-20261109-ref-s662,ref,662,ours,c9,all,all,c9/all/all/grammar,4.82,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00956338279513964
+exp-20261109-ref-s662,ref,662,ours,c9,all,all,c9/all/all/creativity,3.2933333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00956338279513964
+exp-20261109-ref-s662,ref,662,ours,c9,all,all,c9/all/all/consistency,3.54,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00956338279513964
+exp-20261109-ref-s662,ref,662,ours,c9,all,all,c9/all/all/plot_coherence,2.586666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00956338279513964
+exp-20261109-ref-s663,ref,663,ours,c9,all,all,c9/all/all/grammar,4.94,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.011454956791888385
+exp-20261109-ref-s663,ref,663,ours,c9,all,all,c9/all/all/creativity,3.3533333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.011454956791888385
+exp-20261109-ref-s663,ref,663,ours,c9,all,all,c9/all/all/consistency,3.62,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.011454956791888385
+exp-20261109-ref-s663,ref,663,ours,c9,all,all,c9/all/all/plot_coherence,2.7533333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.011454956791888385
+exp-20261109-ref-s664,ref,664,ours,c9,all,all,c9/all/all/grammar,4.966666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009843249656928102
+exp-20261109-ref-s664,ref,664,ours,c9,all,all,c9/all/all/creativity,3.3266666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009843249656928102
+exp-20261109-ref-s664,ref,664,ours,c9,all,all,c9/all/all/consistency,3.6533333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009843249656928102
+exp-20261109-ref-s664,ref,664,ours,c9,all,all,c9/all/all/plot_coherence,2.78,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009843249656928102
+exp-20261109-ref-s665,ref,665,ours,c9,all,all,c9/all/all/grammar,5.066666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.013333333333333334,0.005909485898813026
+exp-20261109-ref-s665,ref,665,ours,c9,all,all,c9/all/all/creativity,3.3933333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.013333333333333334,0.005909485898813026
+exp-20261109-ref-s665,ref,665,ours,c9,all,all,c9/all/all/consistency,3.586666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.013333333333333334,0.005909485898813026
+exp-20261109-ref-s665,ref,665,ours,c9,all,all,c9/all/all/plot_coherence,2.7466666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.013333333333333334,0.005909485898813026
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,c9,all,all,c9/all/all/grammar,4.793333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.007513762790684856
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,c9,all,all,c9/all/all/creativity,3.2666666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.007513762790684856
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,c9,all,all,c9/all/all/consistency,3.58,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.007513762790684856
+exp-20261109-shallow_wide-s661,shallow_wide,661,ours,c9,all,all,c9/all/all/plot_coherence,2.6533333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.007513762790684856
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,c9,all,all,c9/all/all/grammar,4.8,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009315490641469833
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,c9,all,all,c9/all/all/creativity,3.24,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009315490641469833
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,c9,all,all,c9/all/all/consistency,3.533333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009315490641469833
+exp-20261109-shallow_wide-s662,shallow_wide,662,ours,c9,all,all,c9/all/all/plot_coherence,2.6133333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009315490641469833
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,c9,all,all,c9/all/all/grammar,4.86,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008561654217430213
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,c9,all,all,c9/all/all/creativity,3.3133333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008561654217430213
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,c9,all,all,c9/all/all/consistency,3.58,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008561654217430213
+exp-20261109-shallow_wide-s663,shallow_wide,663,ours,c9,all,all,c9/all/all/plot_coherence,2.72,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008561654217430213
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,c9,all,all,c9/all/all/grammar,4.786666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008919896337986077
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,c9,all,all,c9/all/all/creativity,3.2733333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008919896337986077
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,c9,all,all,c9/all/all/consistency,3.506666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008919896337986077
+exp-20261109-shallow_wide-s664,shallow_wide,664,ours,c9,all,all,c9/all/all/plot_coherence,2.486666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008919896337986077
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,c9,all,all,c9/all/all/grammar,4.913333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009073306520395858
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,c9,all,all,c9/all/all/creativity,3.3333333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009073306520395858
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,c9,all,all,c9/all/all/consistency,3.533333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009073306520395858
+exp-20261109-shallow_wide-s665,shallow_wide,665,ours,c9,all,all,c9/all/all/plot_coherence,2.52,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009073306520395858
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,c9,all,all,c9/all/all/grammar,5.346666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011702605911127364
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,c9,all,all,c9/all/all/creativity,3.42,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011702605911127364
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,c9,all,all,c9/all/all/consistency,3.8,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011702605911127364
+exp-20261110-deep_narrow-topk-s661,deep_narrow-topk,661,ours,c9,all,all,c9/all/all/plot_coherence,2.9333333333333336,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011702605911127364
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,c9,all,all,c9/all/all/grammar,5.2,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.0105996409199476
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,c9,all,all,c9/all/all/creativity,3.38,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.0105996409199476
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,c9,all,all,c9/all/all/consistency,3.76,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.0105996409199476
+exp-20261110-deep_narrow-topk-s662,deep_narrow-topk,662,ours,c9,all,all,c9/all/all/plot_coherence,2.7666666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.0105996409199476
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,c9,all,all,c9/all/all/grammar,5.14,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01024081359645267
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,c9,all,all,c9/all/all/creativity,3.3533333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01024081359645267
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,c9,all,all,c9/all/all/consistency,3.6933333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01024081359645267
+exp-20261110-deep_narrow-topk-s663,deep_narrow-topk,663,ours,c9,all,all,c9/all/all/plot_coherence,2.82,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.01024081359645267
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,c9,all,all,c9/all/all/grammar,5.173333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009838428079708833
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,c9,all,all,c9/all/all/creativity,3.3066666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009838428079708833
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,c9,all,all,c9/all/all/consistency,3.64,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009838428079708833
+exp-20261110-deep_narrow-topk-s664,deep_narrow-topk,664,ours,c9,all,all,c9/all/all/plot_coherence,2.74,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009838428079708833
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,c9,all,all,c9/all/all/grammar,5.286666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008937310014751091
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,c9,all,all,c9/all/all/creativity,3.4066666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008937310014751091
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,c9,all,all,c9/all/all/consistency,3.74,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008937310014751091
+exp-20261110-deep_narrow-topk-s665,deep_narrow-topk,665,ours,c9,all,all,c9/all/all/plot_coherence,2.88,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008937310014751091
+exp-20261110-ref-rand-s661,ref-rand,661,ours,c9,all,all,c9/all/all/grammar,4.733333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00903681197173805
+exp-20261110-ref-rand-s661,ref-rand,661,ours,c9,all,all,c9/all/all/creativity,3.36,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00903681197173805
+exp-20261110-ref-rand-s661,ref-rand,661,ours,c9,all,all,c9/all/all/consistency,3.533333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00903681197173805
+exp-20261110-ref-rand-s661,ref-rand,661,ours,c9,all,all,c9/all/all/plot_coherence,2.66,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00903681197173805
+exp-20261110-ref-rand-s662,ref-rand,662,ours,c9,all,all,c9/all/all/grammar,5.126666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00773647868133277
+exp-20261110-ref-rand-s662,ref-rand,662,ours,c9,all,all,c9/all/all/creativity,3.38,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00773647868133277
+exp-20261110-ref-rand-s662,ref-rand,662,ours,c9,all,all,c9/all/all/consistency,3.64,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00773647868133277
+exp-20261110-ref-rand-s662,ref-rand,662,ours,c9,all,all,c9/all/all/plot_coherence,2.7733333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00773647868133277
+exp-20261110-ref-rand-s663,ref-rand,663,ours,c9,all,all,c9/all/all/grammar,4.986666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008406405518387068
+exp-20261110-ref-rand-s663,ref-rand,663,ours,c9,all,all,c9/all/all/creativity,3.38,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008406405518387068
+exp-20261110-ref-rand-s663,ref-rand,663,ours,c9,all,all,c9/all/all/consistency,3.58,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008406405518387068
+exp-20261110-ref-rand-s663,ref-rand,663,ours,c9,all,all,c9/all/all/plot_coherence,2.68,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008406405518387068
+exp-20261110-ref-rand-s664,ref-rand,664,ours,c9,all,all,c9/all/all/grammar,5.08,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00885480154513846
+exp-20261110-ref-rand-s664,ref-rand,664,ours,c9,all,all,c9/all/all/creativity,3.3933333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00885480154513846
+exp-20261110-ref-rand-s664,ref-rand,664,ours,c9,all,all,c9/all/all/consistency,3.7333333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00885480154513846
+exp-20261110-ref-rand-s664,ref-rand,664,ours,c9,all,all,c9/all/all/plot_coherence,2.7466666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.00885480154513846
+exp-20261110-ref-rand-s665,ref-rand,665,ours,c9,all,all,c9/all/all/grammar,5.073333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.009170355008745346
+exp-20261110-ref-rand-s665,ref-rand,665,ours,c9,all,all,c9/all/all/creativity,3.42,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.009170355008745346
+exp-20261110-ref-rand-s665,ref-rand,665,ours,c9,all,all,c9/all/all/consistency,3.7333333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.009170355008745346
+exp-20261110-ref-rand-s665,ref-rand,665,ours,c9,all,all,c9/all/all/plot_coherence,2.7933333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.009170355008745346
+exp-20261110-ref-topk-s661,ref-topk,661,ours,c9,all,all,c9/all/all/grammar,5.086666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.010156168179292883
+exp-20261110-ref-topk-s661,ref-topk,661,ours,c9,all,all,c9/all/all/creativity,3.3466666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.010156168179292883
+exp-20261110-ref-topk-s661,ref-topk,661,ours,c9,all,all,c9/all/all/consistency,3.7866666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.010156168179292883
+exp-20261110-ref-topk-s661,ref-topk,661,ours,c9,all,all,c9/all/all/plot_coherence,2.88,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.010156168179292883
+exp-20261110-ref-topk-s662,ref-topk,662,ours,c9,all,all,c9/all/all/grammar,5.126666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011093682591982833
+exp-20261110-ref-topk-s662,ref-topk,662,ours,c9,all,all,c9/all/all/creativity,3.3866666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011093682591982833
+exp-20261110-ref-topk-s662,ref-topk,662,ours,c9,all,all,c9/all/all/consistency,3.6666666666666665,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011093682591982833
+exp-20261110-ref-topk-s662,ref-topk,662,ours,c9,all,all,c9/all/all/plot_coherence,2.68,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.011093682591982833
+exp-20261110-ref-topk-s663,ref-topk,663,ours,c9,all,all,c9/all/all/grammar,5.333333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007649192856759385
+exp-20261110-ref-topk-s663,ref-topk,663,ours,c9,all,all,c9/all/all/creativity,3.433333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007649192856759385
+exp-20261110-ref-topk-s663,ref-topk,663,ours,c9,all,all,c9/all/all/consistency,3.6266666666666665,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007649192856759385
+exp-20261110-ref-topk-s663,ref-topk,663,ours,c9,all,all,c9/all/all/plot_coherence,2.76,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007649192856759385
+exp-20261110-ref-topk-s664,ref-topk,664,ours,c9,all,all,c9/all/all/grammar,5.34,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007436107124981265
+exp-20261110-ref-topk-s664,ref-topk,664,ours,c9,all,all,c9/all/all/creativity,3.3466666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007436107124981265
+exp-20261110-ref-topk-s664,ref-topk,664,ours,c9,all,all,c9/all/all/consistency,3.7133333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007436107124981265
+exp-20261110-ref-topk-s664,ref-topk,664,ours,c9,all,all,c9/all/all/plot_coherence,2.8266666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007436107124981265
+exp-20261110-ref-topk-s665,ref-topk,665,ours,c9,all,all,c9/all/all/grammar,5.226666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.006803338701667696
+exp-20261110-ref-topk-s665,ref-topk,665,ours,c9,all,all,c9/all/all/creativity,3.3666666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.006803338701667696
+exp-20261110-ref-topk-s665,ref-topk,665,ours,c9,all,all,c9/all/all/consistency,3.6533333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.006803338701667696
+exp-20261110-ref-topk-s665,ref-topk,665,ours,c9,all,all,c9/all/all/plot_coherence,2.8533333333333335,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.006803338701667696
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,c9,all,all,c9/all/all/grammar,5.1,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009321122178591604
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,c9,all,all,c9/all/all/creativity,3.24,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009321122178591604
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,c9,all,all,c9/all/all/consistency,3.56,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009321122178591604
+exp-20261110-shallow_wide-topk-s661,shallow_wide-topk,661,ours,c9,all,all,c9/all/all/plot_coherence,2.5933333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.009321122178591604
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,c9,all,all,c9/all/all/grammar,5.433333333333334,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008433706882210477
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,c9,all,all,c9/all/all/creativity,3.42,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008433706882210477
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,c9,all,all,c9/all/all/consistency,3.66,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008433706882210477
+exp-20261110-shallow_wide-topk-s662,shallow_wide-topk,662,ours,c9,all,all,c9/all/all/plot_coherence,2.84,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.008433706882210477
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,c9,all,all,c9/all/all/grammar,5.18,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.008692579640861162
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,c9,all,all,c9/all/all/creativity,3.34,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.008692579640861162
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,c9,all,all,c9/all/all/consistency,3.5733333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.008692579640861162
+exp-20261110-shallow_wide-topk-s663,shallow_wide-topk,663,ours,c9,all,all,c9/all/all/plot_coherence,2.6866666666666665,,150,150,0,50,CLI Sonnet-only sensitivity,1,0.006666666666666667,0.008692579640861162
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,c9,all,all,c9/all/all/grammar,5.12,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007826089665652998
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,c9,all,all,c9/all/all/creativity,3.3266666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007826089665652998
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,c9,all,all,c9/all/all/consistency,3.506666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007826089665652998
+exp-20261110-shallow_wide-topk-s664,shallow_wide-topk,664,ours,c9,all,all,c9/all/all/plot_coherence,2.7066666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.007826089665652998
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,c9,all,all,c9/all/all/grammar,5.18,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.010028665768636737
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,c9,all,all,c9/all/all/creativity,3.3466666666666667,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.010028665768636737
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,c9,all,all,c9/all/all/consistency,3.6133333333333333,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.010028665768636737
+exp-20261110-shallow_wide-topk-s665,shallow_wide-topk,665,ours,c9,all,all,c9/all/all/plot_coherence,2.7466666666666666,,150,150,0,50,CLI Sonnet-only sensitivity,1,0,0.010028665768636737

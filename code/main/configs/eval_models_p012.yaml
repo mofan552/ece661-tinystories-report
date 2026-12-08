@@ -1,0 +1,146 @@
+# P012 scoring and generation registry; pass explicitly with --registry.
+# Scoring uses unchanged references/eval/e3_groups_v1.yaml.
+# Generation: E1 54 greedy; C9 50 beginnings x 3 draws; E2 300 x 2 decoders.
+schema_version: 1
+models:
+- key: exp-20261116-deep_backbone-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-deep_backbone-s661/final
+  config: code/main/configs/main_deep_backbone.yaml
+  overrides:
+  - seed=661
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-shallow_backbone-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-shallow_backbone-s661/final
+  config: code/main/configs/main_shallow_backbone.yaml
+  overrides:
+  - seed=661
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-deep_backbone-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-deep_backbone-s662/final
+  config: code/main/configs/main_deep_backbone.yaml
+  overrides:
+  - seed=662
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-shallow_backbone-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-shallow_backbone-s662/final
+  config: code/main/configs/main_shallow_backbone.yaml
+  overrides:
+  - seed=662
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-deep_backbone-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-deep_backbone-s663/final
+  config: code/main/configs/main_deep_backbone.yaml
+  overrides:
+  - seed=663
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-shallow_backbone-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-shallow_backbone-s663/final
+  config: code/main/configs/main_shallow_backbone.yaml
+  overrides:
+  - seed=663
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-deep_backbone-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-deep_backbone-s664/final
+  config: code/main/configs/main_deep_backbone.yaml
+  overrides:
+  - seed=664
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-shallow_backbone-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-shallow_backbone-s664/final
+  config: code/main/configs/main_shallow_backbone.yaml
+  overrides:
+  - seed=664
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-deep_backbone-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-deep_backbone-s665/final
+  config: code/main/configs/main_deep_backbone.yaml
+  overrides:
+  - seed=665
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261116-shallow_backbone-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261116-shallow_backbone-s665/final
+  config: code/main/configs/main_shallow_backbone.yaml
+  overrides:
+  - seed=665
+  sets:
+  - e1
+  - e2
+  - c9
+model_identities:
+  exp-20261116-deep_backbone-s661:
+    family: ours
+    condition: deep_backbone
+    seed: 661
+  exp-20261116-shallow_backbone-s661:
+    family: ours
+    condition: shallow_backbone
+    seed: 661
+  exp-20261116-deep_backbone-s662:
+    family: ours
+    condition: deep_backbone
+    seed: 662
+  exp-20261116-shallow_backbone-s662:
+    family: ours
+    condition: shallow_backbone
+    seed: 662
+  exp-20261116-deep_backbone-s663:
+    family: ours
+    condition: deep_backbone
+    seed: 663
+  exp-20261116-shallow_backbone-s663:
+    family: ours
+    condition: shallow_backbone
+    seed: 663
+  exp-20261116-deep_backbone-s664:
+    family: ours
+    condition: deep_backbone
+    seed: 664
+  exp-20261116-shallow_backbone-s664:
+    family: ours
+    condition: shallow_backbone
+    seed: 664
+  exp-20261116-deep_backbone-s665:
+    family: ours
+    condition: deep_backbone
+    seed: 665
+  exp-20261116-shallow_backbone-s665:
+    family: ours
+    condition: shallow_backbone
+    seed: 665

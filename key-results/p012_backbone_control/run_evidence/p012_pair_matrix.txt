@@ -1,0 +1,2 @@
+code/main/configs/main_deep_backbone.yaml exp-20261116-deep_backbone-s661 --set seed=661
+code/main/configs/main_shallow_backbone.yaml exp-20261116-shallow_backbone-s661 --set seed=661

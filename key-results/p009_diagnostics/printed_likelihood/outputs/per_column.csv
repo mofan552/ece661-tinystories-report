@@ -1,0 +1,17 @@
+column,model,source,n_cells,n_tokens,share_argmax,share_top5,median_non_argmax_rank,share_all_argmax,mean_logprob,short_control_cells,mapping_mismatch,mapping_note
+1M 8 layers,released_1m,greedy_control,24,227,1.0,1.0,,1.0,-0.8581095827858288,0,False,Printed 1M/8 layers; registry TinyStories-1M.
+1M 8 layers,released_1m,printed,24,227,0.5682819383259912,0.7577092511013216,7.5,0.0,-3.4061260709911765,0,False,Printed 1M/8 layers; registry TinyStories-1M.
+2.5M 8 layers,released_3m,greedy_control,24,282,1.0,1.0,,1.0,-0.8752075035988018,0,True,Paper 2.5M/8 layers vs released TinyStories-3M; size naming mismatch.
+2.5M 8 layers,released_3m,printed,24,282,0.6063829787234043,0.8120567375886525,5,0.0,-2.6066161508130423,0,True,Paper 2.5M/8 layers vs released TinyStories-3M; size naming mismatch.
+21M 1 layer,released_1layer_21m,greedy_control,24,276,1.0,1.0,,1.0,-0.733155034279385,0,False,Printed 21M/1 layer; registry TinyStories-1Layer-21M.
+21M 1 layer,released_1layer_21m,printed,24,276,0.5471014492753623,0.782608695652174,5,0.0,-2.6466694070843033,0,False,Printed 21M/1 layer; registry TinyStories-1Layer-21M.
+28M 8 layers,released_28m,greedy_control,24,284,1.0,1.0,,1.0,-0.5393563474306056,0,False,Printed 28M/8 layers; registry TinyStories-28M.
+28M 8 layers,released_28m,printed,24,284,0.704225352112676,0.8838028169014085,4.0,0.0,-1.9885718403648964,0,False,Printed 28M/8 layers; registry TinyStories-28M.
+33M 2 layers,released_2layers_33m,greedy_control,24,246,1.0,1.0,,1.0,-0.575124585719879,0,False,Printed 33M/2 layers; registry TinyStories-2Layers-33M.
+33M 2 layers,released_2layers_33m,printed,24,246,0.6016260162601627,0.8414634146341463,3.0,0.0,-2.5386408171910193,0,False,Printed 33M/2 layers; registry TinyStories-2Layers-33M.
+33M 4 layers,released_33m,greedy_control,24,297,1.0,1.0,,1.0,-0.5191434050578971,0,False,Printed 33M/4 layers; registry TinyStories-33M.
+33M 4 layers,released_33m,printed,24,297,0.6936026936026936,0.8754208754208754,3,0.0,-2.0784314112580478,0,False,Printed 33M/4 layers; registry TinyStories-33M.
+8.3M 8 layers,released_8m,greedy_control,24,238,1.0,1.0,,1.0,-0.6256265471674087,0,True,Paper 8.3M/8 layers vs released TinyStories-8M; size naming mismatch.
+8.3M 8 layers,released_8m,printed,24,238,0.6638655462184874,0.8277310924369747,7.5,0.0,-2.7474113109962266,0,True,Paper 8.3M/8 layers vs released TinyStories-8M; size naming mismatch.
+GPT2-XL (1.5B),gpt2_xl,greedy_control,24,221,1.0,1.0,,1.0,-0.8592906288960127,0,False,Printed GPT2-XL (1.5B); registry openai-community/gpt2-xl comparator.
+GPT2-XL (1.5B),gpt2_xl,printed,24,221,0.3891402714932127,0.7149321266968326,5,0.0,-3.156849052879498,0,False,Printed GPT2-XL (1.5B); registry openai-community/gpt2-xl comparator.

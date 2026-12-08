@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "selection": "First frozen C9 beginning ev_01, sample_index 0 (draw seed 0); illustrative only.",
+  "generation": {
+    "source_path": "runs/eval-20261109-generate-v2/outputs/released_8m/c9.jsonl",
+    "source_line": 1,
+    "source_sha256": "a2a672202e21fe2da4be7b7b162d08e5154c3ede0943551dc137af55edac1447",
+    "row": {
+      "item_id": "ev_01:s0",
+      "prompt_id": "ev_01",
+      "sample_index": 0,
+      "seed": 0,
+      "prompt": "Once upon a time, there lived a bunny in a field. Her name was Lucy. Lucy loved to have feasts and parties with her bunny friends. One day, when Lucy was about to leave for a feast at a friend's house, she realized she's starting to feel sick. She was so weak she could",
+      "completion": " barely hop and hide back at the bottom of the building. But she kept on hopping and together they delivered the last few things to the nearby pond.\n\nWhen they arrived at the pond, the bird was even more strong. It was so harsh that the creatures in the pond didn't like it. They wanted to hop all around to make the adventure much faster. But Lucy was brave and she bravely decided to take the plunge. She hopped and hopped and soon, the sun was setting and it was time to go home. Lucy was warned that no one should go, but she was brave and clever. After a while, the people of the town began to calm down to the journey.\n\nThe rabbit greeted the people and to the river, and warned them to have a good time. They thanked their manners and nodded in agreement. She hopped back to her home and and was happy to be back in the safety of her beloved bunny friends after that.\n \nFrom then on, Lucy knew that being brave was a good thing to do - and she was always ready to go.\n"
+    }
+  },
+  "score": {
+    "source_path": "runs/eval-20261109-judge_c9_released/final.jsonl",
+    "source_line": 927,
+    "source_sha256": "434b70c479666bd4c739d2a23d6e847185cfe26b112a98dfd8ef5e40524fe7fb",
+    "row": {
+      "item_id": "item_000926",
+      "model_key": "released_8m",
+      "source_item_id": "ev_01:s0",
+      "prompt_id": "ev_01",
+      "seed": 0,
+      "prompt": "Once upon a time, there lived a bunny in a field. Her name was Lucy. Lucy loved to have feasts and parties with her bunny friends. One day, when Lucy was about to leave for a feast at a friend's house, she realized she's starting to feel sick. She was so weak she could",
+      "completion": " barely hop and hide back at the bottom of the building. But she kept on hopping and together they delivered the last few things to the nearby pond.\n\nWhen they arrived at the pond, the bird was even more strong. It was so harsh that the creatures in the pond didn't like it. They wanted to hop all around to make the adventure much faster. But Lucy was brave and she bravely decided to take the plunge. She hopped and hopped and soon, the sun was setting and it was time to go home. Lucy was warned that no one should go, but she was brave and clever. After a while, the people of the town began to calm down to the journey.\n\nThe rabbit greeted the people and to the river, and warned them to have a good time. They thanked their manners and nodded in agreement. She hopped back to her home and and was happy to be back in the safety of her beloved bunny friends after that.\n \nFrom then on, Lucy knew that being brave was a good thing to do - and she was always ready to go.\n",
+      "grammar": 6.0,
+      "creativity": 4.0,
+      "consistency": 3.0,
+      "plot_coherence": 2.5,
+      "resolution": "mean_two_judges"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Revisions resolved from official HF commit pages on 2026-11-09.
+# https://huggingface.co/datasets/roneneldan/TinyStories/commit/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64
+# https://huggingface.co/EleutherAI/gpt-neo-125m/commit/21def0189f5705e2521767faed922f1f15e7d7db
+dataset:
+  name: roneneldan/TinyStories
+  revision: f54c09fd23315a6f9c86f9dc80f725de7d8f9c64
+tokenizer:
+  name: EleutherAI/gpt-neo-125M
+  revision: 21def0189f5705e2521767faed922f1f15e7d7db
+  vocab_size: 50257
+normalization: lowercase_whitespace_v1
+sequence_length: 512
+eval_windows: 2048
+seed: 661

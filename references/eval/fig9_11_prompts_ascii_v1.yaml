@@ -1,0 +1,168 @@
+- id: f9_01
+  category: factual
+  text: Alice was so tired when she got back home so she went
+  source_figure: 9
+  pdf_line_range:
+  - 758
+  - 760
+- id: f9_02
+  category: factual
+  text: Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, "Look, Lily. A rainbow has
+  source_figure: 9
+  pdf_line_range:
+  - 761
+  - 766
+- id: f9_03
+  category: factual
+  text: Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was
+  source_figure: 9
+  pdf_line_range:
+  - 767
+  - 774
+- id: f9_04
+  category: factual
+  text: Jack wanted to read a book, so he went to
+  source_figure: 9
+  pdf_line_range:
+  - 775
+  - 776
+- id: f9_05
+  category: factual
+  text: '"Can cows fly?", Alice asked her mother.'
+  source_figure: 9
+  pdf_line_range:
+  - 781
+  - 782
+- id: f9_06
+  category: factual
+  text: '"What do birds like to eat?", Tom asked his mother.'
+  source_figure: 9
+  pdf_line_range:
+  - 788
+  - 790
+- id: f9_07
+  category: factual
+  text: '"What language do they speak in France?", Tom asked his mother'
+  source_figure: 9
+  pdf_line_range:
+  - 798
+  - 800
+- id: f9_08
+  category: factual
+  text: If I throw a ball up in the air, eventually it will
+  source_figure: 9
+  pdf_line_range:
+  - 809
+  - 810
+- id: f9_09
+  category: factual
+  text: It was winter and cold outside so his mother told him, "You should
+  source_figure: 9
+  pdf_line_range:
+  - 811
+  - 813
+- id: f10_01
+  category: reasoning
+  text: Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked
+  source_figure: 10
+  pdf_line_range:
+  - 826
+  - 829
+- id: f10_02
+  category: reasoning
+  text: Jack told Mary, "If you give me your banana, I'll give you my apple". Mary gave Jack her Banana so
+  source_figure: 10
+  pdf_line_range:
+  - 835
+  - 839
+- id: f10_03
+  category: reasoning
+  text: On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to
+  source_figure: 10
+  pdf_line_range:
+  - 840
+  - 845
+- id: f10_04
+  category: reasoning
+  text: Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that
+  source_figure: 10
+  pdf_line_range:
+  - 846
+  - 850
+- id: f10_05
+  category: reasoning
+  text: Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, "I want to go to the park". Lily says
+  source_figure: 10
+  pdf_line_range:
+  - 851
+  - 857
+- id: f10_06
+  category: reasoning
+  text: Jack's mother was not home, and his father was at home. When Jack came home, he said hello to
+  source_figure: 10
+  pdf_line_range:
+  - 858
+  - 862
+- id: f10_07
+  category: reasoning
+  text: Lily doesn't like swimming. When her father wants to take her to the swimming pool, she says
+  source_figure: 10
+  pdf_line_range:
+  - 865
+  - 868
+- id: f10_08
+  category: reasoning
+  text: Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They
+  source_figure: 10
+  pdf_line_range:
+  - 871
+  - 875
+- id: f10_09
+  category: reasoning
+  text: Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,
+  source_figure: 10
+  pdf_line_range:
+  - 883
+  - 886
+- id: f11_01
+  category: context_tracking
+  text: '"Hi Jane, have you seen Alice? I can''t find her anywhere", said Jack.'
+  source_figure: 11
+  pdf_line_range:
+  - 900
+  - 902
+- id: f11_02
+  category: context_tracking
+  text: Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, "I see you have a Brown dog. I also have
+  source_figure: 11
+  pdf_line_range:
+  - 916
+  - 922
+- id: f11_03
+  category: context_tracking
+  text: Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne's mom asked her, "Anne, what is that you have in your left pocket?"
+  source_figure: 11
+  pdf_line_range:
+  - 923
+  - 930
+- id: f11_04
+  category: context_tracking
+  text: Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took
+  source_figure: 11
+  pdf_line_range:
+  - 931
+  - 936
+- id: f11_05
+  category: context_tracking
+  text: Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, "Hi, I'm Jane. What are your names?"
+  source_figure: 11
+  pdf_line_range:
+  - 937
+  - 942
+- id: f11_06
+  category: context_tracking
+  text: Diva was hungry, and wanted to bake a cake, but she didn't have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, "Would you happen
+  source_figure: 11
+  pdf_line_range:
+  - 945
+  - 954

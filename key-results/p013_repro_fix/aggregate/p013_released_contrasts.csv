@@ -1,0 +1,91 @@
+column,panel,contrast,scheduled,defined,missing,success_count,judge,sensitivity
+1M 8 layers,all,ascii_minus_pdf,24,24,0,0,final_panel,observed
+pooled,all,ascii_minus_pdf,192,192,0,5,final_panel,observed
+2.5M 8 layers,all,ascii_minus_pdf,24,24,0,0,final_panel,observed
+8.3M 8 layers,all,ascii_minus_pdf,24,24,0,1,final_panel,observed
+28M 8 layers,all,ascii_minus_pdf,24,24,0,-1,final_panel,observed
+33M 4 layers,all,ascii_minus_pdf,24,24,0,3,final_panel,observed
+21M 1 layer,all,ascii_minus_pdf,24,24,0,0,final_panel,observed
+33M 2 layers,all,ascii_minus_pdf,24,24,0,1,final_panel,observed
+GPT2-XL (1.5B),all,ascii_minus_pdf,24,24,0,1,final_panel,observed
+1M 8 layers,changed,ascii_minus_pdf,14,14,0,0,final_panel,observed
+pooled,changed,ascii_minus_pdf,112,112,0,5,final_panel,observed
+2.5M 8 layers,changed,ascii_minus_pdf,14,14,0,0,final_panel,observed
+8.3M 8 layers,changed,ascii_minus_pdf,14,14,0,1,final_panel,observed
+28M 8 layers,changed,ascii_minus_pdf,14,14,0,-1,final_panel,observed
+33M 4 layers,changed,ascii_minus_pdf,14,14,0,3,final_panel,observed
+21M 1 layer,changed,ascii_minus_pdf,14,14,0,0,final_panel,observed
+33M 2 layers,changed,ascii_minus_pdf,14,14,0,1,final_panel,observed
+GPT2-XL (1.5B),changed,ascii_minus_pdf,14,14,0,1,final_panel,observed
+1M 8 layers,all,ascii_minus_pdf,24,24,0,0,primary,observed
+pooled,all,ascii_minus_pdf,192,192,0,7,primary,observed
+2.5M 8 layers,all,ascii_minus_pdf,24,24,0,0,primary,observed
+8.3M 8 layers,all,ascii_minus_pdf,24,24,0,1,primary,observed
+28M 8 layers,all,ascii_minus_pdf,24,24,0,-1,primary,observed
+33M 4 layers,all,ascii_minus_pdf,24,24,0,3,primary,observed
+21M 1 layer,all,ascii_minus_pdf,24,24,0,0,primary,observed
+33M 2 layers,all,ascii_minus_pdf,24,24,0,2,primary,observed
+GPT2-XL (1.5B),all,ascii_minus_pdf,24,24,0,2,primary,observed
+1M 8 layers,changed,ascii_minus_pdf,14,14,0,0,primary,observed
+pooled,changed,ascii_minus_pdf,112,112,0,7,primary,observed
+2.5M 8 layers,changed,ascii_minus_pdf,14,14,0,0,primary,observed
+8.3M 8 layers,changed,ascii_minus_pdf,14,14,0,1,primary,observed
+28M 8 layers,changed,ascii_minus_pdf,14,14,0,-1,primary,observed
+33M 4 layers,changed,ascii_minus_pdf,14,14,0,3,primary,observed
+21M 1 layer,changed,ascii_minus_pdf,14,14,0,0,primary,observed
+33M 2 layers,changed,ascii_minus_pdf,14,14,0,2,primary,observed
+GPT2-XL (1.5B),changed,ascii_minus_pdf,14,14,0,2,primary,observed
+1M 8 layers,all,ascii_minus_pdf,24,24,0,0,secondary,observed
+pooled,all,ascii_minus_pdf,192,192,0,4,secondary,observed
+2.5M 8 layers,all,ascii_minus_pdf,24,24,0,0,secondary,observed
+8.3M 8 layers,all,ascii_minus_pdf,24,24,0,0,secondary,observed
+28M 8 layers,all,ascii_minus_pdf,24,24,0,0,secondary,observed
+33M 4 layers,all,ascii_minus_pdf,24,24,0,2,secondary,observed
+21M 1 layer,all,ascii_minus_pdf,24,24,0,0,secondary,observed
+33M 2 layers,all,ascii_minus_pdf,24,24,0,1,secondary,observed
+GPT2-XL (1.5B),all,ascii_minus_pdf,24,24,0,1,secondary,observed
+1M 8 layers,changed,ascii_minus_pdf,14,14,0,0,secondary,observed
+pooled,changed,ascii_minus_pdf,112,112,0,4,secondary,observed
+2.5M 8 layers,changed,ascii_minus_pdf,14,14,0,0,secondary,observed
+8.3M 8 layers,changed,ascii_minus_pdf,14,14,0,0,secondary,observed
+28M 8 layers,changed,ascii_minus_pdf,14,14,0,0,secondary,observed
+33M 4 layers,changed,ascii_minus_pdf,14,14,0,2,secondary,observed
+21M 1 layer,changed,ascii_minus_pdf,14,14,0,0,secondary,observed
+33M 2 layers,changed,ascii_minus_pdf,14,14,0,1,secondary,observed
+GPT2-XL (1.5B),changed,ascii_minus_pdf,14,14,0,1,secondary,observed
+1M 8 layers,all,ascii_minus_pdf,24,24,0,0,final_panel,disputed_lower
+pooled,all,ascii_minus_pdf,192,192,0,5,final_panel,disputed_lower
+2.5M 8 layers,all,ascii_minus_pdf,24,24,0,0,final_panel,disputed_lower
+8.3M 8 layers,all,ascii_minus_pdf,24,24,0,1,final_panel,disputed_lower
+28M 8 layers,all,ascii_minus_pdf,24,24,0,0,final_panel,disputed_lower
+33M 4 layers,all,ascii_minus_pdf,24,24,0,2,final_panel,disputed_lower
+21M 1 layer,all,ascii_minus_pdf,24,24,0,0,final_panel,disputed_lower
+33M 2 layers,all,ascii_minus_pdf,24,24,0,1,final_panel,disputed_lower
+GPT2-XL (1.5B),all,ascii_minus_pdf,24,24,0,1,final_panel,disputed_lower
+1M 8 layers,changed,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+pooled,changed,ascii_minus_pdf,112,112,0,5,final_panel,disputed_lower
+2.5M 8 layers,changed,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+8.3M 8 layers,changed,ascii_minus_pdf,14,14,0,1,final_panel,disputed_lower
+28M 8 layers,changed,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+33M 4 layers,changed,ascii_minus_pdf,14,14,0,2,final_panel,disputed_lower
+21M 1 layer,changed,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+33M 2 layers,changed,ascii_minus_pdf,14,14,0,1,final_panel,disputed_lower
+GPT2-XL (1.5B),changed,ascii_minus_pdf,14,14,0,1,final_panel,disputed_lower
+1M 8 layers,all,ascii_minus_pdf,24,24,0,0,final_panel,disputed_higher
+pooled,all,ascii_minus_pdf,192,192,0,6,final_panel,disputed_higher
+2.5M 8 layers,all,ascii_minus_pdf,24,24,0,0,final_panel,disputed_higher
+8.3M 8 layers,all,ascii_minus_pdf,24,24,0,0,final_panel,disputed_higher
+28M 8 layers,all,ascii_minus_pdf,24,24,0,-1,final_panel,disputed_higher
+33M 4 layers,all,ascii_minus_pdf,24,24,0,3,final_panel,disputed_higher
+21M 1 layer,all,ascii_minus_pdf,24,24,0,0,final_panel,disputed_higher
+33M 2 layers,all,ascii_minus_pdf,24,24,0,2,final_panel,disputed_higher
+GPT2-XL (1.5B),all,ascii_minus_pdf,24,24,0,2,final_panel,disputed_higher
+1M 8 layers,changed,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+pooled,changed,ascii_minus_pdf,112,112,0,6,final_panel,disputed_higher
+2.5M 8 layers,changed,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+8.3M 8 layers,changed,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+28M 8 layers,changed,ascii_minus_pdf,14,14,0,-1,final_panel,disputed_higher
+33M 4 layers,changed,ascii_minus_pdf,14,14,0,3,final_panel,disputed_higher
+21M 1 layer,changed,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+33M 2 layers,changed,ascii_minus_pdf,14,14,0,2,final_panel,disputed_higher
+GPT2-XL (1.5B),changed,ascii_minus_pdf,14,14,0,2,final_panel,disputed_higher

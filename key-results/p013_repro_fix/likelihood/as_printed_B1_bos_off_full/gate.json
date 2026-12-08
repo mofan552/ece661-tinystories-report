@@ -1,0 +1,104 @@
+{
+  "applicable": true,
+  "changed_prompt_cells": [],
+  "checks": {
+    "f10_r01_c05": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f10_r02_c03": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f10_r02_c04": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f10_r06_c07": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f10_r07_c04": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f10_r07_c07": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f10_r09_c01": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f11_r04_c03": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f11_r04_c05": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f11_r06_c02": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f11_r06_c03": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f11_r06_c05": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r01_c02": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r01_c03": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r01_c05": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r03_c03": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r03_c04": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r03_c05": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r03_c08": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r04_c04": {
+      "all_argmax": true,
+      "ids_equal": true
+    },
+    "f9_r04_c05": {
+      "all_argmax": true,
+      "ids_equal": true
+    }
+  },
+  "editorial_cells": [
+    "f10_r05_c03"
+  ],
+  "expected_strict": 21,
+  "failed": [],
+  "n_strict": 21,
+  "status": "passed",
+  "variant": {
+    "bos": false,
+    "boundary_rule": "joint_encoding_v2",
+    "quotes": "as_printed",
+    "separator": "B1",
+    "vocab_mask": "full"
+  }
+}

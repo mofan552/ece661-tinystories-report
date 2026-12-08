@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_generation",
+  "files": {
+    "calibration_v1.yaml": "ffdd910562b187e62838150fd85bd862e2bc0381a1cacee268b8855d44244282",
+    "fig9_11_prompts.yaml": "0046aa4f42cc5ff1ade740b0c7b810031ff24050396d4a8eb5b5d8a157a1e916",
+    "gpteval_prompts_v1.yaml": "4740252f4599d67ce97b10ca64ec9688c99ce35cd69ce2aebb1e190aa93bd5d4",
+    "new_prompts_v1.yaml": "43f52869bee0d7a2c5a29c852de1f66a5732cff22a554d17d2532f62f04e6bac",
+    "rubrics_v1.yaml": "b79baaa593cdf54e53e4334c7c1332e1500625cfb7f602cce779873e15e3deea"
+  },
+  "lexical_screen": "pending_duke",
+  "pdf_extraction": "pdftotext -layout; physical newline numbers; dehyphenate line wraps",
+  "rubric_basis": "Figure continuation contrasts; color correspondence awaits a separate manual PDF reading",
+  "deviations": [
+    "Greedy and whitespace 40% prefixes are reconstructions",
+    "Instruct panels omitted",
+    "C9 uses 3 draws instead of 10; two LLM judges instead of GPT-4; human validation pending"
+  ]
+}

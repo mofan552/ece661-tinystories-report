@@ -1,0 +1,406 @@
+column,measure,generation_arm,display_arm,scheduled,defined,missing,success_count,judge,sensitivity
+1M 8 layers,cell,pdf,pdf,14,14,0,0,final_panel,observed
+1M 8 layers,cell,pdf,ascii,14,14,0,0,final_panel,observed
+1M 8 layers,cell,ascii,pdf,14,14,0,0,final_panel,observed
+1M 8 layers,cell,ascii,ascii,14,14,0,0,final_panel,observed
+1M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,observed
+1M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,observed
+1M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+1M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,observed
+1M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+pooled,cell,pdf,pdf,112,112,0,14,final_panel,observed
+pooled,cell,pdf,ascii,112,112,0,14,final_panel,observed
+pooled,cell,ascii,pdf,112,112,0,17,final_panel,observed
+pooled,cell,ascii,ascii,112,112,0,19,final_panel,observed
+pooled,generation_effect,ascii_minus_pdf,pdf,112,112,0,3,final_panel,observed
+pooled,generation_effect,ascii_minus_pdf,ascii,112,112,0,5,final_panel,observed
+pooled,display_effect,pdf,ascii_minus_pdf,112,112,0,0,final_panel,observed
+pooled,display_effect,ascii,ascii_minus_pdf,112,112,0,2,final_panel,observed
+pooled,interaction,ascii_minus_pdf,ascii_minus_pdf,112,112,0,2,final_panel,observed
+2.5M 8 layers,cell,pdf,pdf,14,14,0,0,final_panel,observed
+2.5M 8 layers,cell,pdf,ascii,14,14,0,0,final_panel,observed
+2.5M 8 layers,cell,ascii,pdf,14,14,0,0,final_panel,observed
+2.5M 8 layers,cell,ascii,ascii,14,14,0,0,final_panel,observed
+2.5M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,observed
+2.5M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,observed
+2.5M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+2.5M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,observed
+2.5M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+8.3M 8 layers,cell,pdf,pdf,14,14,0,3,final_panel,observed
+8.3M 8 layers,cell,pdf,ascii,14,14,0,3,final_panel,observed
+8.3M 8 layers,cell,ascii,pdf,14,14,0,4,final_panel,observed
+8.3M 8 layers,cell,ascii,ascii,14,14,0,4,final_panel,observed
+8.3M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,1,final_panel,observed
+8.3M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,1,final_panel,observed
+8.3M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+8.3M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,observed
+8.3M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+28M 8 layers,cell,pdf,pdf,14,14,0,6,final_panel,observed
+28M 8 layers,cell,pdf,ascii,14,14,0,6,final_panel,observed
+28M 8 layers,cell,ascii,pdf,14,14,0,4,final_panel,observed
+28M 8 layers,cell,ascii,ascii,14,14,0,5,final_panel,observed
+28M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,-2,final_panel,observed
+28M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,-1,final_panel,observed
+28M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+28M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,1,final_panel,observed
+28M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,1,final_panel,observed
+33M 4 layers,cell,pdf,pdf,14,14,0,2,final_panel,observed
+33M 4 layers,cell,pdf,ascii,14,14,0,2,final_panel,observed
+33M 4 layers,cell,ascii,pdf,14,14,0,5,final_panel,observed
+33M 4 layers,cell,ascii,ascii,14,14,0,5,final_panel,observed
+33M 4 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,3,final_panel,observed
+33M 4 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,3,final_panel,observed
+33M 4 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+33M 4 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,observed
+33M 4 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+21M 1 layer,cell,pdf,pdf,14,14,0,1,final_panel,observed
+21M 1 layer,cell,pdf,ascii,14,14,0,1,final_panel,observed
+21M 1 layer,cell,ascii,pdf,14,14,0,1,final_panel,observed
+21M 1 layer,cell,ascii,ascii,14,14,0,1,final_panel,observed
+21M 1 layer,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,observed
+21M 1 layer,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,observed
+21M 1 layer,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+21M 1 layer,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,observed
+21M 1 layer,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+33M 2 layers,cell,pdf,pdf,14,14,0,1,final_panel,observed
+33M 2 layers,cell,pdf,ascii,14,14,0,1,final_panel,observed
+33M 2 layers,cell,ascii,pdf,14,14,0,2,final_panel,observed
+33M 2 layers,cell,ascii,ascii,14,14,0,2,final_panel,observed
+33M 2 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,1,final_panel,observed
+33M 2 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,1,final_panel,observed
+33M 2 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+33M 2 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,observed
+33M 2 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+GPT2-XL (1.5B),cell,pdf,pdf,14,14,0,1,final_panel,observed
+GPT2-XL (1.5B),cell,pdf,ascii,14,14,0,1,final_panel,observed
+GPT2-XL (1.5B),cell,ascii,pdf,14,14,0,1,final_panel,observed
+GPT2-XL (1.5B),cell,ascii,ascii,14,14,0,2,final_panel,observed
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,observed
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,ascii,14,14,0,1,final_panel,observed
+GPT2-XL (1.5B),display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,observed
+GPT2-XL (1.5B),display_effect,ascii,ascii_minus_pdf,14,14,0,1,final_panel,observed
+GPT2-XL (1.5B),interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,1,final_panel,observed
+1M 8 layers,cell,pdf,pdf,14,14,0,0,primary,observed
+1M 8 layers,cell,pdf,ascii,14,14,0,0,primary,observed
+1M 8 layers,cell,ascii,pdf,14,14,0,0,primary,observed
+1M 8 layers,cell,ascii,ascii,14,14,0,0,primary,observed
+1M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,primary,observed
+1M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,primary,observed
+1M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+1M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,primary,observed
+1M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+pooled,cell,pdf,pdf,112,112,0,14,primary,observed
+pooled,cell,pdf,ascii,112,112,0,14,primary,observed
+pooled,cell,ascii,pdf,112,112,0,20,primary,observed
+pooled,cell,ascii,ascii,112,112,0,21,primary,observed
+pooled,generation_effect,ascii_minus_pdf,pdf,112,112,0,6,primary,observed
+pooled,generation_effect,ascii_minus_pdf,ascii,112,112,0,7,primary,observed
+pooled,display_effect,pdf,ascii_minus_pdf,112,112,0,0,primary,observed
+pooled,display_effect,ascii,ascii_minus_pdf,112,112,0,1,primary,observed
+pooled,interaction,ascii_minus_pdf,ascii_minus_pdf,112,112,0,1,primary,observed
+2.5M 8 layers,cell,pdf,pdf,14,14,0,0,primary,observed
+2.5M 8 layers,cell,pdf,ascii,14,14,0,0,primary,observed
+2.5M 8 layers,cell,ascii,pdf,14,14,0,0,primary,observed
+2.5M 8 layers,cell,ascii,ascii,14,14,0,0,primary,observed
+2.5M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,primary,observed
+2.5M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,primary,observed
+2.5M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+2.5M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,primary,observed
+2.5M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+8.3M 8 layers,cell,pdf,pdf,14,14,0,3,primary,observed
+8.3M 8 layers,cell,pdf,ascii,14,14,0,3,primary,observed
+8.3M 8 layers,cell,ascii,pdf,14,14,0,4,primary,observed
+8.3M 8 layers,cell,ascii,ascii,14,14,0,4,primary,observed
+8.3M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,1,primary,observed
+8.3M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,1,primary,observed
+8.3M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+8.3M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,primary,observed
+8.3M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+28M 8 layers,cell,pdf,pdf,14,14,0,6,primary,observed
+28M 8 layers,cell,pdf,ascii,14,14,0,6,primary,observed
+28M 8 layers,cell,ascii,pdf,14,14,0,5,primary,observed
+28M 8 layers,cell,ascii,ascii,14,14,0,5,primary,observed
+28M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,-1,primary,observed
+28M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,-1,primary,observed
+28M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+28M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,primary,observed
+28M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+33M 4 layers,cell,pdf,pdf,14,14,0,2,primary,observed
+33M 4 layers,cell,pdf,ascii,14,14,0,2,primary,observed
+33M 4 layers,cell,ascii,pdf,14,14,0,5,primary,observed
+33M 4 layers,cell,ascii,ascii,14,14,0,5,primary,observed
+33M 4 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,3,primary,observed
+33M 4 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,3,primary,observed
+33M 4 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+33M 4 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,primary,observed
+33M 4 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+21M 1 layer,cell,pdf,pdf,14,14,0,1,primary,observed
+21M 1 layer,cell,pdf,ascii,14,14,0,1,primary,observed
+21M 1 layer,cell,ascii,pdf,14,14,0,1,primary,observed
+21M 1 layer,cell,ascii,ascii,14,14,0,1,primary,observed
+21M 1 layer,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,primary,observed
+21M 1 layer,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,primary,observed
+21M 1 layer,display_effect,pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+21M 1 layer,display_effect,ascii,ascii_minus_pdf,14,14,0,0,primary,observed
+21M 1 layer,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+33M 2 layers,cell,pdf,pdf,14,14,0,1,primary,observed
+33M 2 layers,cell,pdf,ascii,14,14,0,1,primary,observed
+33M 2 layers,cell,ascii,pdf,14,14,0,3,primary,observed
+33M 2 layers,cell,ascii,ascii,14,14,0,3,primary,observed
+33M 2 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,2,primary,observed
+33M 2 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,2,primary,observed
+33M 2 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+33M 2 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,primary,observed
+33M 2 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+GPT2-XL (1.5B),cell,pdf,pdf,14,14,0,1,primary,observed
+GPT2-XL (1.5B),cell,pdf,ascii,14,14,0,1,primary,observed
+GPT2-XL (1.5B),cell,ascii,pdf,14,14,0,2,primary,observed
+GPT2-XL (1.5B),cell,ascii,ascii,14,14,0,3,primary,observed
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,pdf,14,14,0,1,primary,observed
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,ascii,14,14,0,2,primary,observed
+GPT2-XL (1.5B),display_effect,pdf,ascii_minus_pdf,14,14,0,0,primary,observed
+GPT2-XL (1.5B),display_effect,ascii,ascii_minus_pdf,14,14,0,1,primary,observed
+GPT2-XL (1.5B),interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,1,primary,observed
+1M 8 layers,cell,pdf,pdf,14,14,0,0,secondary,observed
+1M 8 layers,cell,pdf,ascii,14,14,0,0,secondary,observed
+1M 8 layers,cell,ascii,pdf,14,14,0,0,secondary,observed
+1M 8 layers,cell,ascii,ascii,14,14,0,0,secondary,observed
+1M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,secondary,observed
+1M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,secondary,observed
+1M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+1M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,secondary,observed
+1M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+pooled,cell,pdf,pdf,112,112,0,13,secondary,observed
+pooled,cell,pdf,ascii,112,112,0,16,secondary,observed
+pooled,cell,ascii,pdf,112,112,0,17,secondary,observed
+pooled,cell,ascii,ascii,112,112,0,17,secondary,observed
+pooled,generation_effect,ascii_minus_pdf,pdf,112,112,0,4,secondary,observed
+pooled,generation_effect,ascii_minus_pdf,ascii,112,112,0,1,secondary,observed
+pooled,display_effect,pdf,ascii_minus_pdf,112,112,0,3,secondary,observed
+pooled,display_effect,ascii,ascii_minus_pdf,112,112,0,0,secondary,observed
+pooled,interaction,ascii_minus_pdf,ascii_minus_pdf,112,112,0,-3,secondary,observed
+2.5M 8 layers,cell,pdf,pdf,14,14,0,0,secondary,observed
+2.5M 8 layers,cell,pdf,ascii,14,14,0,0,secondary,observed
+2.5M 8 layers,cell,ascii,pdf,14,14,0,0,secondary,observed
+2.5M 8 layers,cell,ascii,ascii,14,14,0,0,secondary,observed
+2.5M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,secondary,observed
+2.5M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,secondary,observed
+2.5M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+2.5M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,secondary,observed
+2.5M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+8.3M 8 layers,cell,pdf,pdf,14,14,0,4,secondary,observed
+8.3M 8 layers,cell,pdf,ascii,14,14,0,4,secondary,observed
+8.3M 8 layers,cell,ascii,pdf,14,14,0,5,secondary,observed
+8.3M 8 layers,cell,ascii,ascii,14,14,0,4,secondary,observed
+8.3M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,1,secondary,observed
+8.3M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,secondary,observed
+8.3M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+8.3M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,-1,secondary,observed
+8.3M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,-1,secondary,observed
+28M 8 layers,cell,pdf,pdf,14,14,0,5,secondary,observed
+28M 8 layers,cell,pdf,ascii,14,14,0,6,secondary,observed
+28M 8 layers,cell,ascii,pdf,14,14,0,4,secondary,observed
+28M 8 layers,cell,ascii,ascii,14,14,0,5,secondary,observed
+28M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,-1,secondary,observed
+28M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,-1,secondary,observed
+28M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,1,secondary,observed
+28M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,1,secondary,observed
+28M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+33M 4 layers,cell,pdf,pdf,14,14,0,2,secondary,observed
+33M 4 layers,cell,pdf,ascii,14,14,0,2,secondary,observed
+33M 4 layers,cell,ascii,pdf,14,14,0,4,secondary,observed
+33M 4 layers,cell,ascii,ascii,14,14,0,4,secondary,observed
+33M 4 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,2,secondary,observed
+33M 4 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,2,secondary,observed
+33M 4 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+33M 4 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,secondary,observed
+33M 4 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+21M 1 layer,cell,pdf,pdf,14,14,0,1,secondary,observed
+21M 1 layer,cell,pdf,ascii,14,14,0,1,secondary,observed
+21M 1 layer,cell,ascii,pdf,14,14,0,1,secondary,observed
+21M 1 layer,cell,ascii,ascii,14,14,0,1,secondary,observed
+21M 1 layer,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,secondary,observed
+21M 1 layer,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,secondary,observed
+21M 1 layer,display_effect,pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+21M 1 layer,display_effect,ascii,ascii_minus_pdf,14,14,0,0,secondary,observed
+21M 1 layer,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,secondary,observed
+33M 2 layers,cell,pdf,pdf,14,14,0,1,secondary,observed
+33M 2 layers,cell,pdf,ascii,14,14,0,2,secondary,observed
+33M 2 layers,cell,ascii,pdf,14,14,0,2,secondary,observed
+33M 2 layers,cell,ascii,ascii,14,14,0,2,secondary,observed
+33M 2 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,1,secondary,observed
+33M 2 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,secondary,observed
+33M 2 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,1,secondary,observed
+33M 2 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,secondary,observed
+33M 2 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,-1,secondary,observed
+GPT2-XL (1.5B),cell,pdf,pdf,14,14,0,0,secondary,observed
+GPT2-XL (1.5B),cell,pdf,ascii,14,14,0,1,secondary,observed
+GPT2-XL (1.5B),cell,ascii,pdf,14,14,0,1,secondary,observed
+GPT2-XL (1.5B),cell,ascii,ascii,14,14,0,1,secondary,observed
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,pdf,14,14,0,1,secondary,observed
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,ascii,14,14,0,0,secondary,observed
+GPT2-XL (1.5B),display_effect,pdf,ascii_minus_pdf,14,14,0,1,secondary,observed
+GPT2-XL (1.5B),display_effect,ascii,ascii_minus_pdf,14,14,0,0,secondary,observed
+GPT2-XL (1.5B),interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,-1,secondary,observed
+1M 8 layers,cell,pdf,pdf,14,14,0,0,final_panel,disputed_lower
+1M 8 layers,cell,pdf,ascii,14,14,0,0,final_panel,disputed_lower
+1M 8 layers,cell,ascii,pdf,14,14,0,0,final_panel,disputed_lower
+1M 8 layers,cell,ascii,ascii,14,14,0,0,final_panel,disputed_lower
+1M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,disputed_lower
+1M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,disputed_lower
+1M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+1M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+1M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+pooled,cell,pdf,pdf,112,112,0,12,final_panel,disputed_lower
+pooled,cell,pdf,ascii,112,112,0,14,final_panel,disputed_lower
+pooled,cell,ascii,pdf,112,112,0,16,final_panel,disputed_lower
+pooled,cell,ascii,ascii,112,112,0,17,final_panel,disputed_lower
+pooled,generation_effect,ascii_minus_pdf,pdf,112,112,0,4,final_panel,disputed_lower
+pooled,generation_effect,ascii_minus_pdf,ascii,112,112,0,3,final_panel,disputed_lower
+pooled,display_effect,pdf,ascii_minus_pdf,112,112,0,2,final_panel,disputed_lower
+pooled,display_effect,ascii,ascii_minus_pdf,112,112,0,1,final_panel,disputed_lower
+pooled,interaction,ascii_minus_pdf,ascii_minus_pdf,112,112,0,-1,final_panel,disputed_lower
+2.5M 8 layers,cell,pdf,pdf,14,14,0,0,final_panel,disputed_lower
+2.5M 8 layers,cell,pdf,ascii,14,14,0,0,final_panel,disputed_lower
+2.5M 8 layers,cell,ascii,pdf,14,14,0,0,final_panel,disputed_lower
+2.5M 8 layers,cell,ascii,ascii,14,14,0,0,final_panel,disputed_lower
+2.5M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,disputed_lower
+2.5M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,disputed_lower
+2.5M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+2.5M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+2.5M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+8.3M 8 layers,cell,pdf,pdf,14,14,0,3,final_panel,disputed_lower
+8.3M 8 layers,cell,pdf,ascii,14,14,0,3,final_panel,disputed_lower
+8.3M 8 layers,cell,ascii,pdf,14,14,0,4,final_panel,disputed_lower
+8.3M 8 layers,cell,ascii,ascii,14,14,0,4,final_panel,disputed_lower
+8.3M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,1,final_panel,disputed_lower
+8.3M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,1,final_panel,disputed_lower
+8.3M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+8.3M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+8.3M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+28M 8 layers,cell,pdf,pdf,14,14,0,5,final_panel,disputed_lower
+28M 8 layers,cell,pdf,ascii,14,14,0,6,final_panel,disputed_lower
+28M 8 layers,cell,ascii,pdf,14,14,0,4,final_panel,disputed_lower
+28M 8 layers,cell,ascii,ascii,14,14,0,5,final_panel,disputed_lower
+28M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,-1,final_panel,disputed_lower
+28M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,-1,final_panel,disputed_lower
+28M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,1,final_panel,disputed_lower
+28M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,1,final_panel,disputed_lower
+28M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+33M 4 layers,cell,pdf,pdf,14,14,0,2,final_panel,disputed_lower
+33M 4 layers,cell,pdf,ascii,14,14,0,2,final_panel,disputed_lower
+33M 4 layers,cell,ascii,pdf,14,14,0,4,final_panel,disputed_lower
+33M 4 layers,cell,ascii,ascii,14,14,0,4,final_panel,disputed_lower
+33M 4 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,2,final_panel,disputed_lower
+33M 4 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,2,final_panel,disputed_lower
+33M 4 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+33M 4 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+33M 4 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+21M 1 layer,cell,pdf,pdf,14,14,0,1,final_panel,disputed_lower
+21M 1 layer,cell,pdf,ascii,14,14,0,1,final_panel,disputed_lower
+21M 1 layer,cell,ascii,pdf,14,14,0,1,final_panel,disputed_lower
+21M 1 layer,cell,ascii,ascii,14,14,0,1,final_panel,disputed_lower
+21M 1 layer,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,disputed_lower
+21M 1 layer,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,disputed_lower
+21M 1 layer,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+21M 1 layer,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+21M 1 layer,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+33M 2 layers,cell,pdf,pdf,14,14,0,1,final_panel,disputed_lower
+33M 2 layers,cell,pdf,ascii,14,14,0,1,final_panel,disputed_lower
+33M 2 layers,cell,ascii,pdf,14,14,0,2,final_panel,disputed_lower
+33M 2 layers,cell,ascii,ascii,14,14,0,2,final_panel,disputed_lower
+33M 2 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,1,final_panel,disputed_lower
+33M 2 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,1,final_panel,disputed_lower
+33M 2 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+33M 2 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+33M 2 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+GPT2-XL (1.5B),cell,pdf,pdf,14,14,0,0,final_panel,disputed_lower
+GPT2-XL (1.5B),cell,pdf,ascii,14,14,0,1,final_panel,disputed_lower
+GPT2-XL (1.5B),cell,ascii,pdf,14,14,0,1,final_panel,disputed_lower
+GPT2-XL (1.5B),cell,ascii,ascii,14,14,0,1,final_panel,disputed_lower
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,pdf,14,14,0,1,final_panel,disputed_lower
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,disputed_lower
+GPT2-XL (1.5B),display_effect,pdf,ascii_minus_pdf,14,14,0,1,final_panel,disputed_lower
+GPT2-XL (1.5B),display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_lower
+GPT2-XL (1.5B),interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,-1,final_panel,disputed_lower
+1M 8 layers,cell,pdf,pdf,14,14,0,0,final_panel,disputed_higher
+1M 8 layers,cell,pdf,ascii,14,14,0,0,final_panel,disputed_higher
+1M 8 layers,cell,ascii,pdf,14,14,0,0,final_panel,disputed_higher
+1M 8 layers,cell,ascii,ascii,14,14,0,0,final_panel,disputed_higher
+1M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,disputed_higher
+1M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,disputed_higher
+1M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+1M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+1M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+pooled,cell,pdf,pdf,112,112,0,15,final_panel,disputed_higher
+pooled,cell,pdf,ascii,112,112,0,16,final_panel,disputed_higher
+pooled,cell,ascii,pdf,112,112,0,21,final_panel,disputed_higher
+pooled,cell,ascii,ascii,112,112,0,21,final_panel,disputed_higher
+pooled,generation_effect,ascii_minus_pdf,pdf,112,112,0,6,final_panel,disputed_higher
+pooled,generation_effect,ascii_minus_pdf,ascii,112,112,0,5,final_panel,disputed_higher
+pooled,display_effect,pdf,ascii_minus_pdf,112,112,0,1,final_panel,disputed_higher
+pooled,display_effect,ascii,ascii_minus_pdf,112,112,0,0,final_panel,disputed_higher
+pooled,interaction,ascii_minus_pdf,ascii_minus_pdf,112,112,0,-1,final_panel,disputed_higher
+2.5M 8 layers,cell,pdf,pdf,14,14,0,0,final_panel,disputed_higher
+2.5M 8 layers,cell,pdf,ascii,14,14,0,0,final_panel,disputed_higher
+2.5M 8 layers,cell,ascii,pdf,14,14,0,0,final_panel,disputed_higher
+2.5M 8 layers,cell,ascii,ascii,14,14,0,0,final_panel,disputed_higher
+2.5M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,disputed_higher
+2.5M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,disputed_higher
+2.5M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+2.5M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+2.5M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+8.3M 8 layers,cell,pdf,pdf,14,14,0,4,final_panel,disputed_higher
+8.3M 8 layers,cell,pdf,ascii,14,14,0,4,final_panel,disputed_higher
+8.3M 8 layers,cell,ascii,pdf,14,14,0,5,final_panel,disputed_higher
+8.3M 8 layers,cell,ascii,ascii,14,14,0,4,final_panel,disputed_higher
+8.3M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,1,final_panel,disputed_higher
+8.3M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,disputed_higher
+8.3M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+8.3M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,-1,final_panel,disputed_higher
+8.3M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,-1,final_panel,disputed_higher
+28M 8 layers,cell,pdf,pdf,14,14,0,6,final_panel,disputed_higher
+28M 8 layers,cell,pdf,ascii,14,14,0,6,final_panel,disputed_higher
+28M 8 layers,cell,ascii,pdf,14,14,0,5,final_panel,disputed_higher
+28M 8 layers,cell,ascii,ascii,14,14,0,5,final_panel,disputed_higher
+28M 8 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,-1,final_panel,disputed_higher
+28M 8 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,-1,final_panel,disputed_higher
+28M 8 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+28M 8 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+28M 8 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+33M 4 layers,cell,pdf,pdf,14,14,0,2,final_panel,disputed_higher
+33M 4 layers,cell,pdf,ascii,14,14,0,2,final_panel,disputed_higher
+33M 4 layers,cell,ascii,pdf,14,14,0,5,final_panel,disputed_higher
+33M 4 layers,cell,ascii,ascii,14,14,0,5,final_panel,disputed_higher
+33M 4 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,3,final_panel,disputed_higher
+33M 4 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,3,final_panel,disputed_higher
+33M 4 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+33M 4 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+33M 4 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+21M 1 layer,cell,pdf,pdf,14,14,0,1,final_panel,disputed_higher
+21M 1 layer,cell,pdf,ascii,14,14,0,1,final_panel,disputed_higher
+21M 1 layer,cell,ascii,pdf,14,14,0,1,final_panel,disputed_higher
+21M 1 layer,cell,ascii,ascii,14,14,0,1,final_panel,disputed_higher
+21M 1 layer,generation_effect,ascii_minus_pdf,pdf,14,14,0,0,final_panel,disputed_higher
+21M 1 layer,generation_effect,ascii_minus_pdf,ascii,14,14,0,0,final_panel,disputed_higher
+21M 1 layer,display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+21M 1 layer,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+21M 1 layer,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+33M 2 layers,cell,pdf,pdf,14,14,0,1,final_panel,disputed_higher
+33M 2 layers,cell,pdf,ascii,14,14,0,2,final_panel,disputed_higher
+33M 2 layers,cell,ascii,pdf,14,14,0,3,final_panel,disputed_higher
+33M 2 layers,cell,ascii,ascii,14,14,0,3,final_panel,disputed_higher
+33M 2 layers,generation_effect,ascii_minus_pdf,pdf,14,14,0,2,final_panel,disputed_higher
+33M 2 layers,generation_effect,ascii_minus_pdf,ascii,14,14,0,1,final_panel,disputed_higher
+33M 2 layers,display_effect,pdf,ascii_minus_pdf,14,14,0,1,final_panel,disputed_higher
+33M 2 layers,display_effect,ascii,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+33M 2 layers,interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,-1,final_panel,disputed_higher
+GPT2-XL (1.5B),cell,pdf,pdf,14,14,0,1,final_panel,disputed_higher
+GPT2-XL (1.5B),cell,pdf,ascii,14,14,0,1,final_panel,disputed_higher
+GPT2-XL (1.5B),cell,ascii,pdf,14,14,0,2,final_panel,disputed_higher
+GPT2-XL (1.5B),cell,ascii,ascii,14,14,0,3,final_panel,disputed_higher
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,pdf,14,14,0,1,final_panel,disputed_higher
+GPT2-XL (1.5B),generation_effect,ascii_minus_pdf,ascii,14,14,0,2,final_panel,disputed_higher
+GPT2-XL (1.5B),display_effect,pdf,ascii_minus_pdf,14,14,0,0,final_panel,disputed_higher
+GPT2-XL (1.5B),display_effect,ascii,ascii_minus_pdf,14,14,0,1,final_panel,disputed_higher
+GPT2-XL (1.5B),interaction,ascii_minus_pdf,ascii_minus_pdf,14,14,0,1,final_panel,disputed_higher

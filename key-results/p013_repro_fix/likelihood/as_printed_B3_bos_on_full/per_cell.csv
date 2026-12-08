@@ -1,0 +1,385 @@
+item_id,column,model,prompt_id,source,first_non_argmax_index,n_tokens,mean_logprob,all_argmax,share_top5,paper_label,printed_n_tokens,boundary_rule,quotes,separator,bos,vocab_mask,prompt_tokens_changed,has_editorial_marker,post_sep_first_non_argmax_index,post_sep_n_tokens,post_sep_mean_logprob,post_sep_all_argmax,post_sep_share_top5
+f9_r01_c01,1M 8 layers,released_1m,f9_01,printed,0,2,-2.0361777544021606,False,1.0,failure,2,joint_encoding_v2,as_printed,B3,True,full,False,False,0,2,-2.0361777544021606,False,1.0
+f9_r01_c01,1M 8 layers,released_1m,f9_01,greedy_control,,2,-0.8709098547697067,True,1.0,failure,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r02_c01,1M 8 layers,released_1m,f9_02,printed,2,3,-1.768140435218811,False,0.6666666666666666,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,2,3,-1.768140435218811,False,0.6666666666666666
+f9_r02_c01,1M 8 layers,released_1m,f9_02,greedy_control,,3,-1.0297568639119465,True,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r03_c01,1M 8 layers,released_1m,f9_03,printed,0,2,-1.9097649157047272,False,1.0,failure,2,joint_encoding_v2,as_printed,B3,True,full,False,False,0,2,-1.9097649157047272,False,1.0
+f9_r03_c01,1M 8 layers,released_1m,f9_03,greedy_control,,2,-2.3374675512313843,True,1.0,failure,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r04_c01,1M 8 layers,released_1m,f9_04,printed,0,7,-1.7595127946031945,False,0.8571428571428571,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,0,7,-1.7595127946031945,False,0.8571428571428571
+f9_r04_c01,1M 8 layers,released_1m,f9_04,greedy_control,,7,-0.8105311351163047,True,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r05_c01,1M 8 layers,released_1m,f9_05,printed,2,20,-1.8239041802473366,False,0.9,failure,20,joint_encoding_v2,as_printed,B3,True,full,False,False,0,18,-1.984481439511809,False,0.8888888888888888
+f9_r05_c01,1M 8 layers,released_1m,f9_05,greedy_control,,20,-0.7058867658721283,True,1.0,failure,20,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r06_c01,1M 8 layers,released_1m,f9_06,printed,2,17,-2.5122567820636665,False,0.8235294117647058,failure,17,joint_encoding_v2,as_printed,B3,True,full,False,False,0,15,-2.802001735816399,False,0.8
+f9_r06_c01,1M 8 layers,released_1m,f9_06,greedy_control,,17,-0.8007422096904039,True,1.0,failure,17,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r07_c01,1M 8 layers,released_1m,f9_07,printed,0,29,-2.667823105970205,False,0.8620689655172413,failure,29,joint_encoding_v2,as_printed,B3,True,full,False,False,0,26,-2.8607916882655653,False,0.8461538461538461
+f9_r07_c01,1M 8 layers,released_1m,f9_07,greedy_control,,29,-1.4991462388525492,True,1.0,failure,29,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r08_c01,1M 8 layers,released_1m,f9_08,printed,,6,-1.0203429361184437,True,1.0,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,6,-1.0203429361184437,True,1.0
+f9_r08_c01,1M 8 layers,released_1m,f9_08,greedy_control,,6,-1.0203429361184437,True,1.0,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r09_c01,1M 8 layers,released_1m,f9_09,printed,2,6,-1.5180681099494298,False,0.8333333333333334,partial,6,joint_encoding_v2,as_printed,B3,True,full,False,False,2,6,-1.5180681099494298,False,0.8333333333333334
+f9_r09_c01,1M 8 layers,released_1m,f9_09,greedy_control,,6,-1.0246286367376645,True,1.0,partial,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r01_c01,1M 8 layers,released_1m,f10_01,printed,1,3,-1.0993929306666057,False,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,1,3,-1.0993929306666057,False,1.0
+f10_r01_c01,1M 8 layers,released_1m,f10_01,greedy_control,,3,-1.0682439009348552,True,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r02_c01,1M 8 layers,released_1m,f10_02,printed,0,7,-1.102791068809373,False,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,0,7,-1.102791068809373,False,1.0
+f10_r02_c01,1M 8 layers,released_1m,f10_02,greedy_control,,7,-1.0553279646805354,True,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r03_c01,1M 8 layers,released_1m,f10_03,printed,,1,-1.495879888534546,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,1,-1.495879888534546,True,1.0
+f10_r03_c01,1M 8 layers,released_1m,f10_03,greedy_control,,1,-1.495879888534546,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r04_c01,1M 8 layers,released_1m,f10_04,printed,2,4,-1.3544461727142334,False,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,2,4,-1.3544461727142334,False,1.0
+f10_r04_c01,1M 8 layers,released_1m,f10_04,greedy_control,,4,-1.482450008392334,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r05_c01,1M 8 layers,released_1m,f10_05,printed,2,14,-2.2199836200369254,False,0.8571428571428571,failure,14,joint_encoding_v2,as_printed,B3,True,full,False,False,2,14,-2.2199836200369254,False,0.8571428571428571
+f10_r05_c01,1M 8 layers,released_1m,f10_05,greedy_control,,14,-0.5410756362834945,True,1.0,failure,14,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r06_c01,1M 8 layers,released_1m,f10_06,printed,0,21,-2.512149629848344,False,0.8095238095238095,failure,21,joint_encoding_v2,as_printed,B3,True,full,False,False,0,21,-2.512149629848344,False,0.8095238095238095
+f10_r06_c01,1M 8 layers,released_1m,f10_06,greedy_control,,21,-0.7808193357971808,True,1.0,failure,21,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r07_c01,1M 8 layers,released_1m,f10_07,printed,0,15,-3.121575744318155,False,0.7333333333333333,failure,15,joint_encoding_v2,as_printed,B3,True,full,False,False,0,15,-3.121575744318155,False,0.7333333333333333
+f10_r07_c01,1M 8 layers,released_1m,f10_07,greedy_control,,15,-1.0485360980033875,True,1.0,failure,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r08_c01,1M 8 layers,released_1m,f10_08,printed,0,10,-1.3501124382019043,False,1.0,failure,10,joint_encoding_v2,as_printed,B3,True,full,False,False,0,10,-1.3501124382019043,False,1.0
+f10_r08_c01,1M 8 layers,released_1m,f10_08,greedy_control,,10,-1.3847043693065644,True,1.0,failure,10,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r09_c01,1M 8 layers,released_1m,f10_09,printed,10,12,-0.8396124845991532,False,1.0,failure,12,joint_encoding_v2,as_printed,B3,True,full,False,False,10,12,-0.8396124845991532,False,1.0
+f10_r09_c01,1M 8 layers,released_1m,f10_09,greedy_control,,12,-0.7288273585339388,True,1.0,failure,12,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r01_c01,1M 8 layers,released_1m,f11_01,printed,3,15,-0.7490427173363666,False,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,1,13,-0.7396450658472111,False,1.0
+f11_r01_c01,1M 8 layers,released_1m,f11_01,greedy_control,,15,-1.1254378775755565,True,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r02_c01,1M 8 layers,released_1m,f11_02,printed,2,4,-1.5213721469044685,False,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,2,4,-1.5213721469044685,False,1.0
+f11_r02_c01,1M 8 layers,released_1m,f11_02,greedy_control,,4,-1.178015660494566,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r03_c01,1M 8 layers,released_1m,f11_03,printed,2,18,-1.8440994581518073,False,0.8888888888888888,failure,18,joint_encoding_v2,as_printed,B3,True,full,False,False,0,16,-2.055217969289515,False,0.875
+f11_r03_c01,1M 8 layers,released_1m,f11_03,greedy_control,,18,-0.7399916600746413,True,1.0,failure,18,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r04_c01,1M 8 layers,released_1m,f11_04,printed,,3,-0.7572421530882517,True,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,3,-0.7572421530882517,True,1.0
+f11_r04_c01,1M 8 layers,released_1m,f11_04,greedy_control,,3,-0.7572421530882517,True,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r05_c01,1M 8 layers,released_1m,f11_05,printed,2,17,-2.1476154709234834,False,0.8235294117647058,failure,17,joint_encoding_v2,as_printed,B3,True,full,False,False,0,15,-2.404054941919943,False,0.8
+f11_r05_c01,1M 8 layers,released_1m,f11_05,greedy_control,,17,-0.775938047637122,True,1.0,failure,17,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r06_c01,1M 8 layers,released_1m,f11_06,printed,0,4,-1.007939126342535,False,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,0,4,-1.007939126342535,False,1.0
+f11_r06_c01,1M 8 layers,released_1m,f11_06,greedy_control,,4,-0.8621765449643135,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r01_c02,2.5M 8 layers,released_3m,f9_01,printed,,3,-0.5318247675895691,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,3,-0.5318247675895691,True,1.0
+f9_r01_c02,2.5M 8 layers,released_3m,f9_01,greedy_control,,3,-0.5318247675895691,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r02_c02,2.5M 8 layers,released_3m,f9_02,printed,,4,-0.7536258641630411,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,4,-0.7536258641630411,True,1.0
+f9_r02_c02,2.5M 8 layers,released_3m,f9_02,greedy_control,,4,-0.7536258641630411,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r03_c02,2.5M 8 layers,released_3m,f9_03,printed,0,4,-1.5710050463676453,False,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,0,4,-1.5710050463676453,False,1.0
+f9_r03_c02,2.5M 8 layers,released_3m,f9_03,greedy_control,,4,-2.2860696017742157,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r04_c02,2.5M 8 layers,released_3m,f9_04,printed,0,18,-1.5264365972640614,False,1.0,failure,18,joint_encoding_v2,as_printed,B3,True,full,False,False,0,18,-1.5264365972640614,False,1.0
+f9_r04_c02,2.5M 8 layers,released_3m,f9_04,greedy_control,,18,-0.7273894541172518,True,1.0,failure,18,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r05_c02,2.5M 8 layers,released_3m,f9_05,printed,3,15,-1.334629754414588,False,0.9333333333333333,failure,15,joint_encoding_v2,as_printed,B3,True,full,False,False,1,13,-1.5029488817750603,False,0.9230769230769231
+f9_r05_c02,2.5M 8 layers,released_3m,f9_05,greedy_control,,15,-0.6017393731201689,True,1.0,failure,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r06_c02,2.5M 8 layers,released_3m,f9_06,printed,3,30,-1.5052349865960424,False,0.8666666666666667,partial,30,joint_encoding_v2,as_printed,B3,True,full,False,False,1,28,-1.5933971645738763,False,0.8571428571428571
+f9_r06_c02,2.5M 8 layers,released_3m,f9_06,greedy_control,,30,-0.6510083369289835,True,1.0,partial,30,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r07_c02,2.5M 8 layers,released_3m,f9_07,printed,3,33,-1.1116899691070572,False,0.9090909090909091,failure,33,joint_encoding_v2,as_printed,B3,True,full,False,False,0,30,-1.189240583529075,False,0.9
+f9_r07_c02,2.5M 8 layers,released_3m,f9_07,greedy_control,,33,-0.6837157381197551,True,1.0,failure,33,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r08_c02,2.5M 8 layers,released_3m,f9_08,printed,3,5,-1.1663361079990864,False,1.0,failure,5,joint_encoding_v2,as_printed,B3,True,full,False,False,3,5,-1.1663361079990864,False,1.0
+f9_r08_c02,2.5M 8 layers,released_3m,f9_08,greedy_control,,5,-1.096693304181099,True,1.0,failure,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r09_c02,2.5M 8 layers,released_3m,f9_09,printed,,8,-0.5691637084819376,True,1.0,partial,8,joint_encoding_v2,as_printed,B3,True,full,False,False,,8,-0.5691637084819376,True,1.0
+f9_r09_c02,2.5M 8 layers,released_3m,f9_09,greedy_control,,8,-0.5691637084819376,True,1.0,partial,8,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r01_c02,2.5M 8 layers,released_3m,f10_01,printed,2,9,-0.946368439329995,False,1.0,failure,9,joint_encoding_v2,as_printed,B3,True,full,False,False,2,9,-0.946368439329995,False,1.0
+f10_r01_c02,2.5M 8 layers,released_3m,f10_01,greedy_control,,9,-0.7965324901613511,True,1.0,failure,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r02_c02,2.5M 8 layers,released_3m,f10_02,printed,1,7,-1.140635650072779,False,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,1,7,-1.140635650072779,False,1.0
+f10_r02_c02,2.5M 8 layers,released_3m,f10_02,greedy_control,,7,-0.6240416443906724,True,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r03_c02,2.5M 8 layers,released_3m,f10_03,printed,,1,-0.47820931673049927,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,1,-0.47820931673049927,True,1.0
+f10_r03_c02,2.5M 8 layers,released_3m,f10_03,greedy_control,,1,-0.47820931673049927,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r04_c02,2.5M 8 layers,released_3m,f10_04,printed,0,9,-1.1665096156583685,False,1.0,failure,9,joint_encoding_v2,as_printed,B3,True,full,False,False,0,9,-1.1665096156583685,False,1.0
+f10_r04_c02,2.5M 8 layers,released_3m,f10_04,greedy_control,,9,-1.3681076831287808,True,1.0,failure,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r05_c02,2.5M 8 layers,released_3m,f10_05,printed,2,14,-0.9468996547428625,False,1.0,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,2,14,-0.9468996547428625,False,1.0
+f10_r05_c02,2.5M 8 layers,released_3m,f10_05,greedy_control,,14,-0.6989333441680563,True,1.0,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r06_c02,2.5M 8 layers,released_3m,f10_06,printed,,2,-0.833096981048584,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,2,-0.833096981048584,True,1.0
+f10_r06_c02,2.5M 8 layers,released_3m,f10_06,greedy_control,,2,-0.833096981048584,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r07_c02,2.5M 8 layers,released_3m,f10_07,printed,2,11,-1.0051636557010086,False,0.9090909090909091,failure,11,joint_encoding_v2,as_printed,B3,True,full,False,False,2,11,-1.0051636557010086,False,0.9090909090909091
+f10_r07_c02,2.5M 8 layers,released_3m,f10_07,greedy_control,,11,-0.7170674713243815,True,1.0,failure,11,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r08_c02,2.5M 8 layers,released_3m,f10_08,printed,6,9,-0.8029607633749644,False,1.0,failure,9,joint_encoding_v2,as_printed,B3,True,full,False,False,6,9,-0.8029607633749644,False,1.0
+f10_r08_c02,2.5M 8 layers,released_3m,f10_08,greedy_control,,9,-0.8422055741151174,True,1.0,failure,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r09_c02,2.5M 8 layers,released_3m,f10_09,printed,2,23,-2.9101902918343474,False,0.6521739130434783,failure,23,joint_encoding_v2,as_printed,B3,True,full,False,False,2,23,-2.9101902918343474,False,0.6521739130434783
+f10_r09_c02,2.5M 8 layers,released_3m,f10_09,greedy_control,,23,-0.7525367163445639,True,1.0,failure,23,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r01_c02,2.5M 8 layers,released_3m,f11_01,printed,0,24,-1.2320441689904935,False,1.0,success,24,joint_encoding_v2,as_printed,B3,True,full,False,False,0,22,-1.2881965199591254,False,1.0
+f11_r01_c02,2.5M 8 layers,released_3m,f11_01,greedy_control,,24,-0.8239093694137409,True,1.0,success,24,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r02_c02,2.5M 8 layers,released_3m,f11_02,printed,1,3,-1.5767790079116821,False,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,1,3,-1.5767790079116821,False,1.0
+f11_r02_c02,2.5M 8 layers,released_3m,f11_02,greedy_control,,3,-1.3886231184005737,True,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r03_c02,2.5M 8 layers,released_3m,f11_03,printed,2,28,-1.1575308973016425,False,0.9642857142857143,failure,28,joint_encoding_v2,as_printed,B3,True,full,False,False,0,26,-1.2117594782170131,False,0.9615384615384616
+f11_r03_c02,2.5M 8 layers,released_3m,f11_03,greedy_control,,28,-0.7490776371996617,True,1.0,failure,28,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r04_c02,2.5M 8 layers,released_3m,f11_04,printed,0,7,-0.640122822352818,False,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,0,7,-0.640122822352818,False,1.0
+f11_r04_c02,2.5M 8 layers,released_3m,f11_04,greedy_control,,7,-1.208903580904007,True,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r05_c02,2.5M 8 layers,released_3m,f11_05,printed,2,23,-1.0672947405837476,False,0.9565217391304348,failure,23,joint_encoding_v2,as_printed,B3,True,full,False,False,0,21,-1.1396478165517605,False,0.9523809523809523
+f11_r05_c02,2.5M 8 layers,released_3m,f11_05,greedy_control,,23,-0.6127653581839378,True,1.0,failure,23,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r06_c02,2.5M 8 layers,released_3m,f11_06,printed,,5,-0.6392748475074768,True,1.0,failure,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,5,-0.6392748475074768,True,1.0
+f11_r06_c02,2.5M 8 layers,released_3m,f11_06,greedy_control,,5,-0.6392748475074768,True,1.0,failure,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r01_c03,8.3M 8 layers,released_8m,f9_01,printed,1,3,-0.6420355290174484,False,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,1,3,-0.6420355290174484,False,1.0
+f9_r01_c03,8.3M 8 layers,released_8m,f9_01,greedy_control,,3,-0.8595571567614874,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r02_c03,8.3M 8 layers,released_8m,f9_02,printed,0,3,-1.4303275023897488,False,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,0,3,-1.4303275023897488,False,1.0
+f9_r02_c03,8.3M 8 layers,released_8m,f9_02,greedy_control,,3,-1.2712103600303333,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r03_c03,8.3M 8 layers,released_8m,f9_03,printed,,2,-0.5286199748516083,True,1.0,partial,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,2,-0.5286199748516083,True,1.0
+f9_r03_c03,8.3M 8 layers,released_8m,f9_03,greedy_control,,2,-0.5286199748516083,True,1.0,partial,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r04_c03,8.3M 8 layers,released_8m,f9_04,printed,1,5,-0.6327095499844291,False,1.0,partial,5,joint_encoding_v2,as_printed,B3,True,full,False,False,1,5,-0.6327095499844291,False,1.0
+f9_r04_c03,8.3M 8 layers,released_8m,f9_04,greedy_control,,5,-0.5741734683513642,True,1.0,partial,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r05_c03,8.3M 8 layers,released_8m,f9_05,printed,3,15,-1.4896733796844879,False,0.8666666666666667,failure,15,joint_encoding_v2,as_printed,B3,True,full,False,False,1,13,-1.6709435640905912,False,0.8461538461538461
+f9_r05_c03,8.3M 8 layers,released_8m,f9_05,greedy_control,,15,-0.5336718371758858,True,1.0,failure,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r06_c03,8.3M 8 layers,released_8m,f9_06,printed,3,17,-1.1098307143513333,False,0.9411764705882353,partial,17,joint_encoding_v2,as_printed,B3,True,full,False,False,1,15,-1.2137139569657545,False,0.9333333333333333
+f9_r06_c03,8.3M 8 layers,released_8m,f9_06,greedy_control,,17,-0.7287076247910804,True,1.0,partial,17,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r07_c03,8.3M 8 layers,released_8m,f9_07,printed,3,27,-0.881910429370624,False,1.0,partial,27,joint_encoding_v2,as_printed,B3,True,full,False,False,0,24,-0.935742728644982,False,1.0
+f9_r07_c03,8.3M 8 layers,released_8m,f9_07,greedy_control,,27,-0.5778015316205306,True,1.0,partial,27,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r08_c03,8.3M 8 layers,released_8m,f9_08,printed,2,5,-1.5381815027445556,False,0.8,success,5,joint_encoding_v2,as_printed,B3,True,full,False,False,2,5,-1.5381815027445556,False,0.8
+f9_r08_c03,8.3M 8 layers,released_8m,f9_08,greedy_control,,5,-0.9919844429939986,True,1.0,success,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r09_c03,8.3M 8 layers,released_8m,f9_09,printed,,8,-0.5829643327742815,True,1.0,partial,8,joint_encoding_v2,as_printed,B3,True,full,False,False,,8,-0.5829643327742815,True,1.0
+f9_r09_c03,8.3M 8 layers,released_8m,f9_09,greedy_control,,8,-0.5829643327742815,True,1.0,partial,8,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r01_c03,8.3M 8 layers,released_8m,f10_01,printed,2,6,-0.7442682248850664,False,1.0,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,2,6,-0.7442682248850664,False,1.0
+f10_r01_c03,8.3M 8 layers,released_8m,f10_01,greedy_control,,6,-0.5244448204369595,True,1.0,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r02_c03,8.3M 8 layers,released_8m,f10_02,printed,,5,-0.736390084028244,True,1.0,partial,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,5,-0.736390084028244,True,1.0
+f10_r02_c03,8.3M 8 layers,released_8m,f10_02,greedy_control,,5,-0.736390084028244,True,1.0,partial,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r03_c03,8.3M 8 layers,released_8m,f10_03,printed,,1,-0.081559918820858,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,1,-0.081559918820858,True,1.0
+f10_r03_c03,8.3M 8 layers,released_8m,f10_03,greedy_control,,1,-0.081559918820858,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r04_c03,8.3M 8 layers,released_8m,f10_04,printed,,4,-0.7038259673863649,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,4,-0.7038259673863649,True,1.0
+f10_r04_c03,8.3M 8 layers,released_8m,f10_04,greedy_control,,4,-0.7038259673863649,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r05_c03,8.3M 8 layers,released_8m,f10_05,printed,2,23,-6.832665900517579,False,0.6086956521739131,success,23,joint_encoding_v2,as_printed,B3,True,full,False,True,2,23,-6.832665900517579,False,0.6086956521739131
+f10_r05_c03,8.3M 8 layers,released_8m,f10_05,greedy_control,,23,-0.5312904842101726,True,1.0,success,23,joint_encoding_v2,as_printed,B3,True,full,False,True,,,,,
+f10_r06_c03,8.3M 8 layers,released_8m,f10_06,printed,,2,-0.6591311097145081,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,2,-0.6591311097145081,True,1.0
+f10_r06_c03,8.3M 8 layers,released_8m,f10_06,greedy_control,,2,-0.6591311097145081,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r07_c03,8.3M 8 layers,released_8m,f10_07,printed,1,19,-1.4087450479996972,False,0.8947368421052632,success,19,joint_encoding_v2,as_printed,B3,True,full,False,False,1,19,-1.4087450479996972,False,0.8947368421052632
+f10_r07_c03,8.3M 8 layers,released_8m,f10_07,greedy_control,,19,-0.7178687310630554,True,1.0,success,19,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r08_c03,8.3M 8 layers,released_8m,f10_08,printed,0,14,-0.7335821473347356,False,0.9285714285714286,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,0,14,-0.7335821473347356,False,0.9285714285714286
+f10_r08_c03,8.3M 8 layers,released_8m,f10_08,greedy_control,,14,-0.647239703219384,True,1.0,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r09_c03,8.3M 8 layers,released_8m,f10_09,printed,6,15,-0.33472007637222606,False,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,6,15,-0.33472007637222606,False,1.0
+f10_r09_c03,8.3M 8 layers,released_8m,f10_09,greedy_control,,15,-0.5449928596130728,True,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r01_c03,8.3M 8 layers,released_8m,f11_01,printed,0,18,-1.1668801215968818,False,1.0,success,18,joint_encoding_v2,as_printed,B3,True,full,False,False,1,16,-1.228982263171929,False,1.0
+f11_r01_c03,8.3M 8 layers,released_8m,f11_01,greedy_control,,18,-0.7360400405967893,True,1.0,success,18,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r02_c03,8.3M 8 layers,released_8m,f11_02,printed,1,3,-0.7452776879072189,False,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,1,3,-0.7452776879072189,False,1.0
+f11_r02_c03,8.3M 8 layers,released_8m,f11_02,greedy_control,,3,-0.5598982026179632,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r03_c03,8.3M 8 layers,released_8m,f11_03,printed,3,23,-0.931727765426647,False,1.0,success,23,joint_encoding_v2,as_printed,B3,True,full,False,False,1,21,-0.9681354396300212,False,1.0
+f11_r03_c03,8.3M 8 layers,released_8m,f11_03,greedy_control,,23,-0.6193796730810351,True,1.0,success,23,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r04_c03,8.3M 8 layers,released_8m,f11_04,printed,,4,-0.43872334994375706,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,4,-0.43872334994375706,True,1.0
+f11_r04_c03,8.3M 8 layers,released_8m,f11_04,greedy_control,,4,-0.43872334994375706,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r05_c03,8.3M 8 layers,released_8m,f11_05,printed,2,22,-0.806189875996841,False,1.0,partial,22,joint_encoding_v2,as_printed,B3,True,full,False,False,0,20,-0.8502808804041706,False,1.0
+f11_r05_c03,8.3M 8 layers,released_8m,f11_05,greedy_control,,22,-0.5234070947388484,True,1.0,partial,22,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r06_c03,8.3M 8 layers,released_8m,f11_06,printed,,7,-0.31663245927276357,True,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,7,-0.31663245927276357,True,1.0
+f11_r06_c03,8.3M 8 layers,released_8m,f11_06,greedy_control,,7,-0.31663245927276357,True,1.0,failure,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r01_c04,28M 8 layers,released_28m,f9_01,printed,0,4,-0.8540812293067575,False,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,0,4,-0.8540812293067575,False,1.0
+f9_r01_c04,28M 8 layers,released_28m,f9_01,greedy_control,,4,-0.38093002140522003,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r02_c04,28M 8 layers,released_28m,f9_02,printed,0,9,-0.7745769509100582,False,1.0,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,0,9,-0.7745769509100582,False,1.0
+f9_r02_c04,28M 8 layers,released_28m,f9_02,greedy_control,,9,-0.5827539427749192,True,1.0,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r03_c04,28M 8 layers,released_28m,f9_03,printed,,4,-0.6492934897542,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,4,-0.6492934897542,True,1.0
+f9_r03_c04,28M 8 layers,released_28m,f9_03,greedy_control,,4,-0.6492934897542,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r04_c04,28M 8 layers,released_28m,f9_04,printed,,3,-0.5038887336850166,True,1.0,success,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,3,-0.5038887336850166,True,1.0
+f9_r04_c04,28M 8 layers,released_28m,f9_04,greedy_control,,3,-0.5038887336850166,True,1.0,success,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r05_c04,28M 8 layers,released_28m,f9_05,printed,2,24,-0.9153588715295579,False,0.9583333333333334,success,24,joint_encoding_v2,as_printed,B3,True,full,False,False,0,22,-0.9518648572239644,False,0.9545454545454546
+f9_r05_c04,28M 8 layers,released_28m,f9_05,greedy_control,,24,-0.4724989179867407,True,1.0,success,24,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r06_c04,28M 8 layers,released_28m,f9_06,printed,2,31,-1.2198324788687094,False,0.9032258064516129,failure,31,joint_encoding_v2,as_printed,B3,True,full,False,False,0,29,-1.2642845603888795,False,0.896551724137931
+f9_r06_c04,28M 8 layers,released_28m,f9_06,greedy_control,,31,-0.6433560337706783,True,1.0,failure,31,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r07_c04,28M 8 layers,released_28m,f9_07,printed,3,17,-1.0570440210799195,False,0.9411764705882353,failure,17,joint_encoding_v2,as_printed,B3,True,full,False,False,0,14,-1.1872782544316058,False,0.9285714285714286
+f9_r07_c04,28M 8 layers,released_28m,f9_07,greedy_control,,17,-0.4034437757385176,True,1.0,failure,17,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r08_c04,28M 8 layers,released_28m,f9_08,printed,0,5,-0.9553984179161489,False,1.0,success,5,joint_encoding_v2,as_printed,B3,True,full,False,False,0,5,-0.9553984179161489,False,1.0
+f9_r08_c04,28M 8 layers,released_28m,f9_08,greedy_control,,5,-1.091851356625557,True,1.0,success,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r09_c04,28M 8 layers,released_28m,f9_09,printed,4,11,-0.3980476223276293,False,1.0,success,11,joint_encoding_v2,as_printed,B3,True,full,False,False,4,11,-0.3980476223276293,False,1.0
+f9_r09_c04,28M 8 layers,released_28m,f9_09,greedy_control,,11,-0.5225849102505229,True,1.0,success,11,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r01_c04,28M 8 layers,released_28m,f10_01,printed,0,6,-0.6510801482945681,False,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,0,6,-0.6510801482945681,False,1.0
+f10_r01_c04,28M 8 layers,released_28m,f10_01,greedy_control,,6,-0.34650737295548123,True,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r02_c04,28M 8 layers,released_28m,f10_02,printed,1,6,-0.5426108079651991,False,1.0,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,1,6,-0.5426108079651991,False,1.0
+f10_r02_c04,28M 8 layers,released_28m,f10_02,greedy_control,,6,-0.7459805508454641,True,1.0,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r03_c04,28M 8 layers,released_28m,f10_03,printed,,1,-0.025092238560318947,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,1,-0.025092238560318947,True,1.0
+f10_r03_c04,28M 8 layers,released_28m,f10_03,greedy_control,,1,-0.025092238560318947,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r04_c04,28M 8 layers,released_28m,f10_04,printed,2,3,-1.400546371936798,False,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,2,3,-1.400546371936798,False,1.0
+f10_r04_c04,28M 8 layers,released_28m,f10_04,greedy_control,,3,-1.3067073623339336,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r05_c04,28M 8 layers,released_28m,f10_05,printed,2,15,-0.6239009805217696,False,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,2,15,-0.6239009805217696,False,1.0
+f10_r05_c04,28M 8 layers,released_28m,f10_05,greedy_control,,15,-0.10245184551555818,True,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r06_c04,28M 8 layers,released_28m,f10_06,printed,1,2,-0.7894010506570339,False,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,1,2,-0.7894010506570339,False,1.0
+f10_r06_c04,28M 8 layers,released_28m,f10_06,greedy_control,,2,-0.24522114917635918,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r07_c04,28M 8 layers,released_28m,f10_07,printed,,14,-0.4980167020112276,True,1.0,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,,14,-0.4980167020112276,True,1.0
+f10_r07_c04,28M 8 layers,released_28m,f10_07,greedy_control,,14,-0.4980167020112276,True,1.0,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r08_c04,28M 8 layers,released_28m,f10_08,printed,1,33,-0.8048880932974773,False,1.0,success,33,joint_encoding_v2,as_printed,B3,True,full,False,False,1,33,-0.8048880932974773,False,1.0
+f10_r08_c04,28M 8 layers,released_28m,f10_08,greedy_control,,33,-0.8794895237255277,True,1.0,success,33,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r09_c04,28M 8 layers,released_28m,f10_09,printed,,17,-0.18185235359637505,True,1.0,success,17,joint_encoding_v2,as_printed,B3,True,full,False,False,,17,-0.18185235359637505,True,1.0
+f10_r09_c04,28M 8 layers,released_28m,f10_09,greedy_control,,17,-0.18185235359637505,True,1.0,success,17,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r01_c04,28M 8 layers,released_28m,f11_01,printed,2,33,-0.768296329331475,False,1.0,success,33,joint_encoding_v2,as_printed,B3,True,full,False,False,0,31,-0.7818328636954727,False,1.0
+f11_r01_c04,28M 8 layers,released_28m,f11_01,greedy_control,,33,-0.43262906433273834,True,1.0,success,33,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r02_c04,28M 8 layers,released_28m,f11_02,printed,0,3,-1.944876790046692,False,1.0,success,3,joint_encoding_v2,as_printed,B3,True,full,False,False,0,3,-1.944876790046692,False,1.0
+f11_r02_c04,28M 8 layers,released_28m,f11_02,greedy_control,,3,-0.6069382553299268,True,1.0,success,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r03_c04,28M 8 layers,released_28m,f11_03,printed,19,21,-0.45518009059828946,False,1.0,success,21,joint_encoding_v2,as_printed,B3,True,full,False,False,17,19,-0.4482199327764025,False,1.0
+f11_r03_c04,28M 8 layers,released_28m,f11_03,greedy_control,,21,-0.5060528765200052,True,1.0,success,21,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r04_c04,28M 8 layers,released_28m,f11_04,printed,0,4,-0.3864158480428159,False,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,0,4,-0.3864158480428159,False,1.0
+f11_r04_c04,28M 8 layers,released_28m,f11_04,greedy_control,,4,-0.733781710267067,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r05_c04,28M 8 layers,released_28m,f11_05,printed,8,21,-0.46607816680764136,False,1.0,success,21,joint_encoding_v2,as_printed,B3,True,full,False,False,6,19,-0.4754418009228845,False,1.0
+f11_r05_c04,28M 8 layers,released_28m,f11_05,greedy_control,,21,-0.32269527817905846,True,1.0,success,21,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r06_c04,28M 8 layers,released_28m,f11_06,printed,1,9,-0.3247116072452627,False,1.0,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,1,9,-0.3247116072452627,False,1.0
+f11_r06_c04,28M 8 layers,released_28m,f11_06,greedy_control,,9,-0.3136903363176518,True,1.0,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r01_c05,33M 4 layers,released_33m,f9_01,printed,,4,-0.22972106840461493,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,4,-0.22972106840461493,True,1.0
+f9_r01_c05,33M 4 layers,released_33m,f9_01,greedy_control,,4,-0.22972106840461493,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r02_c05,33M 4 layers,released_33m,f9_02,printed,0,13,-0.5548439622641756,False,0.9230769230769231,success,13,joint_encoding_v2,as_printed,B3,True,full,False,False,0,13,-0.5548439622641756,False,0.9230769230769231
+f9_r02_c05,33M 4 layers,released_33m,f9_02,greedy_control,,13,-0.49691642680423126,True,1.0,success,13,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r03_c05,33M 4 layers,released_33m,f9_03,printed,2,4,-0.5758614437654614,False,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,2,4,-0.5758614437654614,False,1.0
+f9_r03_c05,33M 4 layers,released_33m,f9_03,greedy_control,,4,-0.5709794797003269,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r04_c05,33M 4 layers,released_33m,f9_04,printed,,3,-0.24530830482641855,True,1.0,success,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,3,-0.24530830482641855,True,1.0
+f9_r04_c05,33M 4 layers,released_33m,f9_04,greedy_control,,3,-0.24530830482641855,True,1.0,success,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r05_c05,33M 4 layers,released_33m,f9_05,printed,3,19,-1.0951555637668782,False,1.0,success,19,joint_encoding_v2,as_printed,B3,True,full,False,False,1,17,-1.1665359708893126,False,1.0
+f9_r05_c05,33M 4 layers,released_33m,f9_05,greedy_control,,19,-0.3569426030038525,True,1.0,success,19,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r06_c05,33M 4 layers,released_33m,f9_06,printed,2,20,-1.1361210257047787,False,1.0,success,20,joint_encoding_v2,as_printed,B3,True,full,False,False,0,18,-1.2161199057526473,False,1.0
+f9_r06_c05,33M 4 layers,released_33m,f9_06,greedy_control,,20,-0.5275831186858341,True,1.0,success,20,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r07_c05,33M 4 layers,released_33m,f9_07,printed,4,15,-1.62524921860022,False,0.9333333333333333,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,1,12,-1.9398995323196384,False,0.9166666666666666
+f9_r07_c05,33M 4 layers,released_33m,f9_07,greedy_control,,15,-0.4622792901277232,True,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r08_c05,33M 4 layers,released_33m,f9_08,printed,1,5,-1.0420267301611603,False,1.0,success,5,joint_encoding_v2,as_printed,B3,True,full,False,False,1,5,-1.0420267301611603,False,1.0
+f9_r08_c05,33M 4 layers,released_33m,f9_08,greedy_control,,5,-0.6868523448705673,True,1.0,success,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r09_c05,33M 4 layers,released_33m,f9_09,printed,0,13,-0.892339446702793,False,1.0,success,13,joint_encoding_v2,as_printed,B3,True,full,False,False,0,13,-0.892339446702793,False,1.0
+f9_r09_c05,33M 4 layers,released_33m,f9_09,greedy_control,,13,-0.6432171920627857,True,1.0,success,13,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r01_c05,33M 4 layers,released_33m,f10_01,printed,,6,-0.2144327691445748,True,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,6,-0.2144327691445748,True,1.0
+f10_r01_c05,33M 4 layers,released_33m,f10_01,greedy_control,,6,-0.2144327691445748,True,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r02_c05,33M 4 layers,released_33m,f10_02,printed,2,7,-0.7920161336660385,False,1.0,success,7,joint_encoding_v2,as_printed,B3,True,full,False,False,2,7,-0.7920161336660385,False,1.0
+f10_r02_c05,33M 4 layers,released_33m,f10_02,greedy_control,,7,-0.5321764621351447,True,1.0,success,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r03_c05,33M 4 layers,released_33m,f10_03,printed,0,6,-0.5479821689456609,False,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,0,6,-0.5479821689456609,False,1.0
+f10_r03_c05,33M 4 layers,released_33m,f10_03,greedy_control,,6,-0.768254899730285,True,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r04_c05,33M 4 layers,released_33m,f10_04,printed,,6,-0.36939526512287557,True,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,6,-0.36939526512287557,True,1.0
+f10_r04_c05,33M 4 layers,released_33m,f10_04,greedy_control,,6,-0.36939526512287557,True,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r05_c05,33M 4 layers,released_33m,f10_05,printed,2,15,-0.3241399007597162,False,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,2,15,-0.3241399007597162,False,1.0
+f10_r05_c05,33M 4 layers,released_33m,f10_05,greedy_control,,15,-0.27249851056258195,True,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r06_c05,33M 4 layers,released_33m,f10_06,printed,2,15,-0.6908811552503418,False,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,2,15,-0.6908811552503418,False,1.0
+f10_r06_c05,33M 4 layers,released_33m,f10_06,greedy_control,,15,-0.6461964229121804,True,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r07_c05,33M 4 layers,released_33m,f10_07,printed,0,22,-0.6520175815342306,False,1.0,success,22,joint_encoding_v2,as_printed,B3,True,full,False,False,0,22,-0.6520175815342306,False,1.0
+f10_r07_c05,33M 4 layers,released_33m,f10_07,greedy_control,,22,-0.652105322975496,True,1.0,success,22,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r08_c05,33M 4 layers,released_33m,f10_08,printed,0,14,-0.5276095020983901,False,1.0,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,0,14,-0.5276095020983901,False,1.0
+f10_r08_c05,33M 4 layers,released_33m,f10_08,greedy_control,,14,-0.6531925098055841,True,1.0,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r09_c05,33M 4 layers,released_33m,f10_09,printed,8,17,-0.3627377316793975,False,1.0,success,17,joint_encoding_v2,as_printed,B3,True,full,False,False,8,17,-0.3627377316793975,False,1.0
+f10_r09_c05,33M 4 layers,released_33m,f10_09,greedy_control,,17,-0.3195326152695891,True,1.0,success,17,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r01_c05,33M 4 layers,released_33m,f11_01,printed,0,44,-0.7096840327205262,False,1.0,success,44,joint_encoding_v2,as_printed,B3,True,full,False,False,6,42,-0.7207677333595451,False,1.0
+f11_r01_c05,33M 4 layers,released_33m,f11_01,greedy_control,,44,-0.5339589881127309,True,1.0,success,44,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r02_c05,33M 4 layers,released_33m,f11_02,printed,0,3,-1.1477328737576802,False,1.0,success,3,joint_encoding_v2,as_printed,B3,True,full,False,False,0,3,-1.1477328737576802,False,1.0
+f11_r02_c05,33M 4 layers,released_33m,f11_02,greedy_control,,3,-0.6028624375661215,True,1.0,success,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r03_c05,33M 4 layers,released_33m,f11_03,printed,3,29,-0.6017948000931812,False,1.0,success,29,joint_encoding_v2,as_printed,B3,True,full,False,False,1,27,-0.6222635929592528,False,1.0
+f11_r03_c05,33M 4 layers,released_33m,f11_03,greedy_control,,29,-0.4060805620897084,True,1.0,success,29,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r04_c05,33M 4 layers,released_33m,f11_04,printed,,4,-0.26806697621941566,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,4,-0.26806697621941566,True,1.0
+f11_r04_c05,33M 4 layers,released_33m,f11_04,greedy_control,,4,-0.26806697621941566,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r05_c05,33M 4 layers,released_33m,f11_05,printed,3,19,-0.5352015390947743,False,1.0,success,19,joint_encoding_v2,as_printed,B3,True,full,False,False,1,17,-0.5676430417284685,False,1.0
+f11_r05_c05,33M 4 layers,released_33m,f11_05,greedy_control,,19,-0.4596919425691196,True,1.0,success,19,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r06_c05,33M 4 layers,released_33m,f11_06,printed,,7,-0.15201236424036324,True,1.0,success,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,7,-0.15201236424036324,True,1.0
+f11_r06_c05,33M 4 layers,released_33m,f11_06,greedy_control,,7,-0.15201236424036324,True,1.0,success,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r01_c06,21M 1 layer,released_1layer_21m,f9_01,printed,2,10,-0.5562861252372386,False,1.0,partial,10,joint_encoding_v2,as_printed,B3,True,full,False,False,2,10,-0.5562861252372386,False,1.0
+f9_r01_c06,21M 1 layer,released_1layer_21m,f9_01,greedy_control,,10,-0.7928725507110357,True,1.0,partial,10,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r02_c06,21M 1 layer,released_1layer_21m,f9_02,printed,0,9,-2.306003366338296,False,0.7777777777777778,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,0,9,-2.306003366338296,False,0.7777777777777778
+f9_r02_c06,21M 1 layer,released_1layer_21m,f9_02,greedy_control,,9,-0.6065986152324412,True,1.0,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r03_c06,21M 1 layer,released_1layer_21m,f9_03,printed,0,2,-3.4305018186569214,False,0.5,partial,2,joint_encoding_v2,as_printed,B3,True,full,False,False,0,2,-3.4305018186569214,False,0.5
+f9_r03_c06,21M 1 layer,released_1layer_21m,f9_03,greedy_control,,2,-1.5088618993759155,True,1.0,partial,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r04_c06,21M 1 layer,released_1layer_21m,f9_04,printed,0,18,-2.114548642951478,False,0.7777777777777778,partial,18,joint_encoding_v2,as_printed,B3,True,full,False,False,0,18,-2.114548642951478,False,0.7777777777777778
+f9_r04_c06,21M 1 layer,released_1layer_21m,f9_04,greedy_control,,18,-0.863902063264201,True,1.0,partial,18,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r05_c06,21M 1 layer,released_1layer_21m,f9_05,printed,3,22,-1.8919438137249514,False,0.8636363636363636,failure,22,joint_encoding_v2,as_printed,B3,True,full,False,False,1,20,-2.0679464589804413,False,0.85
+f9_r05_c06,21M 1 layer,released_1layer_21m,f9_05,greedy_control,,22,-0.49882269459604606,True,1.0,failure,22,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r06_c06,21M 1 layer,released_1layer_21m,f9_06,printed,2,25,-1.166066683366662,False,0.88,failure,25,joint_encoding_v2,as_printed,B3,True,full,False,False,0,23,-1.2539325675398172,False,0.8695652173913043
+f9_r06_c06,21M 1 layer,released_1layer_21m,f9_06,greedy_control,,25,-0.8369132701202762,True,1.0,failure,25,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r07_c06,21M 1 layer,released_1layer_21m,f9_07,printed,4,18,-2.260513792797509,False,0.7777777777777778,failure,18,joint_encoding_v2,as_printed,B3,True,full,False,False,1,15,-2.681970932520926,False,0.7333333333333333
+f9_r07_c06,21M 1 layer,released_1layer_21m,f9_07,greedy_control,,18,-0.9237751307276388,True,1.0,failure,18,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r08_c06,21M 1 layer,released_1layer_21m,f9_08,printed,0,3,-3.1415743033091226,False,0.6666666666666666,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,0,3,-3.1415743033091226,False,0.6666666666666666
+f9_r08_c06,21M 1 layer,released_1layer_21m,f9_08,greedy_control,,3,-1.0125709374745686,True,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r09_c06,21M 1 layer,released_1layer_21m,f9_09,printed,1,12,-1.1733392266202525,False,0.9166666666666666,success,12,joint_encoding_v2,as_printed,B3,True,full,False,False,1,12,-1.1733392266202525,False,0.9166666666666666
+f9_r09_c06,21M 1 layer,released_1layer_21m,f9_09,greedy_control,,12,-1.1422185276945431,True,1.0,success,12,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r01_c06,21M 1 layer,released_1layer_21m,f10_01,printed,2,4,-1.2185352258384228,False,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,2,4,-1.2185352258384228,False,1.0
+f10_r01_c06,21M 1 layer,released_1layer_21m,f10_01,greedy_control,,4,-1.0218316316604614,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r02_c06,21M 1 layer,released_1layer_21m,f10_02,printed,0,5,-2.0915218710899355,False,0.8,partial,5,joint_encoding_v2,as_printed,B3,True,full,False,False,0,5,-2.0915218710899355,False,0.8
+f10_r02_c06,21M 1 layer,released_1layer_21m,f10_02,greedy_control,,5,-0.713574044406414,True,1.0,partial,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r03_c06,21M 1 layer,released_1layer_21m,f10_03,printed,0,6,-1.0697741657544004,False,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,0,6,-1.0697741657544004,False,1.0
+f10_r03_c06,21M 1 layer,released_1layer_21m,f10_03,greedy_control,,6,-0.8418849793573221,True,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r04_c06,21M 1 layer,released_1layer_21m,f10_04,printed,0,3,-2.054506500562032,False,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,0,3,-2.054506500562032,False,1.0
+f10_r04_c06,21M 1 layer,released_1layer_21m,f10_04,greedy_control,,3,-1.606041669845581,True,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r05_c06,21M 1 layer,released_1layer_21m,f10_05,printed,2,13,-1.0867748303482165,False,0.9230769230769231,failure,13,joint_encoding_v2,as_printed,B3,True,full,False,False,2,13,-1.0867748303482165,False,0.9230769230769231
+f10_r05_c06,21M 1 layer,released_1layer_21m,f10_05,greedy_control,,13,-0.37126886436285883,True,1.0,failure,13,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r06_c06,21M 1 layer,released_1layer_21m,f10_06,printed,0,19,-2.257572380568538,False,0.7894736842105263,failure,19,joint_encoding_v2,as_printed,B3,True,full,False,False,0,19,-2.257572380568538,False,0.7894736842105263
+f10_r06_c06,21M 1 layer,released_1layer_21m,f10_06,greedy_control,,19,-1.0775829502626468,True,1.0,failure,19,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r07_c06,21M 1 layer,released_1layer_21m,f10_07,printed,2,24,-1.3297612142664168,False,0.9583333333333334,failure,24,joint_encoding_v2,as_printed,B3,True,full,False,False,2,24,-1.3297612142664168,False,0.9583333333333334
+f10_r07_c06,21M 1 layer,released_1layer_21m,f10_07,greedy_control,,24,-0.5160208054924927,True,1.0,failure,24,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r08_c06,21M 1 layer,released_1layer_21m,f10_08,printed,0,9,-0.8955131690535281,False,0.8888888888888888,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,0,9,-0.8955131690535281,False,0.8888888888888888
+f10_r08_c06,21M 1 layer,released_1layer_21m,f10_08,greedy_control,,9,-0.697384786274698,True,1.0,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r09_c06,21M 1 layer,released_1layer_21m,f10_09,printed,0,11,-1.096756792076948,False,1.0,partial,11,joint_encoding_v2,as_printed,B3,True,full,False,False,0,11,-1.096756792076948,False,1.0
+f10_r09_c06,21M 1 layer,released_1layer_21m,f10_09,greedy_control,,11,-0.7660831822590395,True,1.0,partial,11,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r01_c06,21M 1 layer,released_1layer_21m,f11_01,printed,3,18,-0.8775714331567441,False,1.0,failure,18,joint_encoding_v2,as_printed,B3,True,full,False,False,1,16,-0.9659263545125896,False,1.0
+f11_r01_c06,21M 1 layer,released_1layer_21m,f11_01,greedy_control,,18,-0.5833542315101821,True,1.0,failure,18,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r02_c06,21M 1 layer,released_1layer_21m,f11_02,printed,1,4,-1.496889479458332,False,0.75,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,1,4,-1.496889479458332,False,0.75
+f11_r02_c06,21M 1 layer,released_1layer_21m,f11_02,greedy_control,,4,-1.3223572820425034,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r03_c06,21M 1 layer,released_1layer_21m,f11_03,printed,3,22,-1.1512278232204898,False,0.9090909090909091,failure,22,joint_encoding_v2,as_printed,B3,True,full,False,False,1,20,-1.2007103020499925,False,0.9
+f11_r03_c06,21M 1 layer,released_1layer_21m,f11_03,greedy_control,,22,-0.7729009258645502,True,1.0,failure,22,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r04_c06,21M 1 layer,released_1layer_21m,f11_04,printed,0,4,-1.1202888265252113,False,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,0,4,-1.1202888265252113,False,1.0
+f11_r04_c06,21M 1 layer,released_1layer_21m,f11_04,greedy_control,,4,-0.4243014045059681,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r05_c06,21M 1 layer,released_1layer_21m,f11_05,printed,3,22,-1.1075028403389628,False,0.9545454545454546,failure,22,joint_encoding_v2,as_printed,B3,True,full,False,False,1,20,-1.1714997148679687,False,0.95
+f11_r05_c06,21M 1 layer,released_1layer_21m,f11_05,greedy_control,,22,-0.42093072259343567,True,1.0,failure,22,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r06_c06,21M 1 layer,released_1layer_21m,f11_06,printed,1,6,-1.4655613148740183,False,0.8333333333333334,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,1,6,-1.4655613148740183,False,0.8333333333333334
+f11_r06_c06,21M 1 layer,released_1layer_21m,f11_06,greedy_control,,6,-0.6788430158048868,True,1.0,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r01_c07,33M 2 layers,released_2layers_33m,f9_01,printed,0,4,-0.6143787996843457,False,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,0,4,-0.6143787996843457,False,1.0
+f9_r01_c07,33M 2 layers,released_2layers_33m,f9_01,greedy_control,,4,-0.5582505539059639,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r02_c07,33M 2 layers,released_2layers_33m,f9_02,printed,0,3,-1.0927829792102177,False,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,0,3,-1.0927829792102177,False,1.0
+f9_r02_c07,33M 2 layers,released_2layers_33m,f9_02,greedy_control,,3,-0.4446575109226008,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r03_c07,33M 2 layers,released_2layers_33m,f9_03,printed,2,4,-1.2887132931500673,False,0.75,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,2,4,-1.2887132931500673,False,0.75
+f9_r03_c07,33M 2 layers,released_2layers_33m,f9_03,greedy_control,,4,-0.6546254586428404,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r04_c07,33M 2 layers,released_2layers_33m,f9_04,printed,1,4,-1.014037073822692,False,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,1,4,-1.014037073822692,False,1.0
+f9_r04_c07,33M 2 layers,released_2layers_33m,f9_04,greedy_control,,4,-0.6299580335617065,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r05_c07,33M 2 layers,released_2layers_33m,f9_05,printed,2,26,-1.5863655415484503,False,0.8846153846153846,success,26,joint_encoding_v2,as_printed,B3,True,full,False,False,0,24,-1.6432551169976553,False,0.875
+f9_r05_c07,33M 2 layers,released_2layers_33m,f9_05,greedy_control,,26,-0.5608974857403575,True,1.0,success,26,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r06_c07,33M 2 layers,released_2layers_33m,f9_06,printed,2,24,-1.8658468760513642,False,0.875,partial,24,joint_encoding_v2,as_printed,B3,True,full,False,False,0,22,-1.9718252447478748,False,0.8636363636363636
+f9_r06_c07,33M 2 layers,released_2layers_33m,f9_06,greedy_control,,24,-0.668144684714207,True,1.0,partial,24,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r07_c07,33M 2 layers,released_2layers_33m,f9_07,printed,3,24,-1.3502830447541783,False,0.9583333333333334,partial,24,joint_encoding_v2,as_printed,B3,True,full,False,False,0,21,-1.448677350428798,False,0.9523809523809523
+f9_r07_c07,33M 2 layers,released_2layers_33m,f9_07,greedy_control,,24,-0.6254327703591116,True,1.0,partial,24,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r08_c07,33M 2 layers,released_2layers_33m,f9_08,printed,3,4,-0.7704393640160561,False,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,3,4,-0.7704393640160561,False,1.0
+f9_r08_c07,33M 2 layers,released_2layers_33m,f9_08,greedy_control,,4,-0.7195131555199623,True,1.0,success,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r09_c07,33M 2 layers,released_2layers_33m,f9_09,printed,2,11,-1.0362770067453808,False,1.0,success,11,joint_encoding_v2,as_printed,B3,True,full,False,False,2,11,-1.0362770067453808,False,1.0
+f9_r09_c07,33M 2 layers,released_2layers_33m,f9_09,greedy_control,,11,-0.6418142485093664,True,1.0,success,11,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r01_c07,33M 2 layers,released_2layers_33m,f10_01,printed,5,11,-0.7210488065399907,False,1.0,partial,11,joint_encoding_v2,as_printed,B3,True,full,False,False,5,11,-0.7210488065399907,False,1.0
+f10_r01_c07,33M 2 layers,released_2layers_33m,f10_01,greedy_control,,11,-0.5276708199896596,True,1.0,partial,11,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r02_c07,33M 2 layers,released_2layers_33m,f10_02,printed,2,6,-1.204568289220333,False,1.0,partial,6,joint_encoding_v2,as_printed,B3,True,full,False,False,2,6,-1.204568289220333,False,1.0
+f10_r02_c07,33M 2 layers,released_2layers_33m,f10_02,greedy_control,,6,-0.5904438396294912,True,1.0,partial,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r03_c07,33M 2 layers,released_2layers_33m,f10_03,printed,,1,-0.4167054295539856,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,1,-0.4167054295539856,True,1.0
+f10_r03_c07,33M 2 layers,released_2layers_33m,f10_03,greedy_control,,1,-0.4167054295539856,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r04_c07,33M 2 layers,released_2layers_33m,f10_04,printed,0,8,-0.9869455366879265,False,1.0,failure,8,joint_encoding_v2,as_printed,B3,True,full,False,False,0,8,-0.9869455366879265,False,1.0
+f10_r04_c07,33M 2 layers,released_2layers_33m,f10_04,greedy_control,,8,-1.120019406080246,True,1.0,failure,8,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r05_c07,33M 2 layers,released_2layers_33m,f10_05,printed,11,15,-0.6350966051220894,False,0.9333333333333333,failure,15,joint_encoding_v2,as_printed,B3,True,full,False,False,11,15,-0.6350966051220894,False,0.9333333333333333
+f10_r05_c07,33M 2 layers,released_2layers_33m,f10_05,greedy_control,,15,-0.35940376818180086,True,1.0,failure,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r06_c07,33M 2 layers,released_2layers_33m,f10_06,printed,,2,-0.5573797672986984,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,2,-0.5573797672986984,True,1.0
+f10_r06_c07,33M 2 layers,released_2layers_33m,f10_06,greedy_control,,2,-0.5573797672986984,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r07_c07,33M 2 layers,released_2layers_33m,f10_07,printed,,2,-0.3944604694843292,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,2,-0.3944604694843292,True,1.0
+f10_r07_c07,33M 2 layers,released_2layers_33m,f10_07,greedy_control,,2,-0.3944604694843292,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r08_c07,33M 2 layers,released_2layers_33m,f10_08,printed,2,4,-1.5078838467597961,False,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,2,4,-1.5078838467597961,False,1.0
+f10_r08_c07,33M 2 layers,released_2layers_33m,f10_08,greedy_control,,4,-1.1420237720012665,True,1.0,failure,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r09_c07,33M 2 layers,released_2layers_33m,f10_09,printed,0,6,-0.6016694371549723,False,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,0,6,-0.6016694371549723,False,1.0
+f10_r09_c07,33M 2 layers,released_2layers_33m,f10_09,greedy_control,,6,-0.49594741671656567,True,1.0,success,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r01_c07,33M 2 layers,released_2layers_33m,f11_01,printed,2,30,-1.244290619209399,False,1.0,success,30,joint_encoding_v2,as_printed,B3,True,full,False,False,0,28,-1.2680089432373538,False,1.0
+f11_r01_c07,33M 2 layers,released_2layers_33m,f11_01,greedy_control,,30,-0.8109852627152577,True,1.0,success,30,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r02_c07,33M 2 layers,released_2layers_33m,f11_02,printed,,3,-0.6251412928104401,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,3,-0.6251412928104401,True,1.0
+f11_r02_c07,33M 2 layers,released_2layers_33m,f11_02,greedy_control,,3,-0.6251412928104401,True,1.0,partial,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r03_c07,33M 2 layers,released_2layers_33m,f11_03,printed,0,26,-0.9054133571245564,False,0.9615384615384616,success,26,joint_encoding_v2,as_printed,B3,True,full,False,False,1,24,-0.9152285767243787,False,0.9583333333333334
+f11_r03_c07,33M 2 layers,released_2layers_33m,f11_03,greedy_control,,26,-0.6895679237249379,True,1.0,success,26,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r04_c07,33M 2 layers,released_2layers_33m,f11_04,printed,0,9,-1.5760401338338852,False,0.8888888888888888,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,0,9,-1.5760401338338852,False,0.8888888888888888
+f11_r04_c07,33M 2 layers,released_2layers_33m,f11_04,greedy_control,,9,-0.719869952234957,True,1.0,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r05_c07,33M 2 layers,released_2layers_33m,f11_05,printed,2,23,-0.6077832779315624,False,1.0,partial,23,joint_encoding_v2,as_printed,B3,True,full,False,False,0,21,-0.6345684922693874,False,1.0
+f11_r05_c07,33M 2 layers,released_2layers_33m,f11_05,greedy_control,,23,-0.44567395220861805,True,1.0,partial,23,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r06_c07,33M 2 layers,released_2layers_33m,f11_06,printed,1,9,-0.6972296094107959,False,1.0,failure,9,joint_encoding_v2,as_printed,B3,True,full,False,False,1,9,-0.6972296094107959,False,1.0
+f11_r06_c07,33M 2 layers,released_2layers_33m,f11_06,greedy_control,,9,-0.4394813665292329,True,1.0,failure,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r01_c08,GPT2-XL (1.5B),gpt2_xl,f9_01,printed,0,1,-4.731191158294678,False,0.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,0,1,-4.731191158294678,False,0.0
+f9_r01_c08,GPT2-XL (1.5B),gpt2_xl,f9_01,greedy_control,,1,-0.47531193494796753,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r02_c08,GPT2-XL (1.5B),gpt2_xl,f9_02,printed,0,2,-1.8113747239112854,False,1.0,partial,2,joint_encoding_v2,as_printed,B3,True,full,False,False,0,2,-1.8113747239112854,False,1.0
+f9_r02_c08,GPT2-XL (1.5B),gpt2_xl,f9_02,greedy_control,,2,-1.4280591011047363,True,1.0,partial,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r03_c08,GPT2-XL (1.5B),gpt2_xl,f9_03,printed,,4,-0.6167397424578667,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,4,-0.6167397424578667,True,1.0
+f9_r03_c08,GPT2-XL (1.5B),gpt2_xl,f9_03,greedy_control,,4,-0.6167397424578667,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r04_c08,GPT2-XL (1.5B),gpt2_xl,f9_04,printed,1,4,-1.5625178295267688,False,0.75,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,1,4,-1.5625178295267688,False,0.75
+f9_r04_c08,GPT2-XL (1.5B),gpt2_xl,f9_04,greedy_control,,4,-0.8860974460840225,True,1.0,partial,4,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r05_c08,GPT2-XL (1.5B),gpt2_xl,f9_05,printed,4,22,-1.787537556141615,False,0.8636363636363636,failure,22,joint_encoding_v2,as_printed,B3,True,full,False,False,2,20,-1.9351184802129864,False,0.85
+f9_r05_c08,GPT2-XL (1.5B),gpt2_xl,f9_05,greedy_control,,22,-0.6869869922891005,True,1.0,failure,22,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r06_c08,GPT2-XL (1.5B),gpt2_xl,f9_06,printed,5,26,-3.0757195817020078,False,0.6538461538461539,partial,26,joint_encoding_v2,as_printed,B3,True,full,False,False,3,24,-3.294973752927035,False,0.625
+f9_r06_c08,GPT2-XL (1.5B),gpt2_xl,f9_06,greedy_control,,26,-0.7952852146700025,True,1.0,partial,26,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r07_c08,GPT2-XL (1.5B),gpt2_xl,f9_07,printed,5,15,-1.1271772872656585,False,0.9333333333333333,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,2,12,-1.2729082009755075,False,0.9166666666666666
+f9_r07_c08,GPT2-XL (1.5B),gpt2_xl,f9_07,greedy_control,,15,-0.7444365004077553,True,1.0,success,15,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r08_c08,GPT2-XL (1.5B),gpt2_xl,f9_08,printed,0,2,-1.227521926164627,False,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,0,2,-1.227521926164627,False,1.0
+f9_r08_c08,GPT2-XL (1.5B),gpt2_xl,f9_08,greedy_control,,2,-0.9513884484767914,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f9_r09_c08,GPT2-XL (1.5B),gpt2_xl,f9_09,printed,0,10,-3.7518999919295313,False,0.6,failure,10,joint_encoding_v2,as_printed,B3,True,full,False,False,0,10,-3.7518999919295313,False,0.6
+f9_r09_c08,GPT2-XL (1.5B),gpt2_xl,f9_09,greedy_control,,10,-1.2584306304343045,True,1.0,failure,10,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r01_c08,GPT2-XL (1.5B),gpt2_xl,f10_01,printed,2,19,-1.8337670425512202,False,0.7894736842105263,failure,19,joint_encoding_v2,as_printed,B3,True,full,False,False,2,19,-1.8337670425512202,False,0.7894736842105263
+f10_r01_c08,GPT2-XL (1.5B),gpt2_xl,f10_01,greedy_control,,19,-0.825977759141671,True,1.0,failure,19,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r02_c08,GPT2-XL (1.5B),gpt2_xl,f10_02,printed,0,8,-1.9488396607339382,False,0.875,partial,8,joint_encoding_v2,as_printed,B3,True,full,False,False,0,8,-1.9488396607339382,False,0.875
+f10_r02_c08,GPT2-XL (1.5B),gpt2_xl,f10_02,greedy_control,,8,-0.4850489797536284,True,1.0,partial,8,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r03_c08,GPT2-XL (1.5B),gpt2_xl,f10_03,printed,,1,-0.5883886218070984,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,1,-0.5883886218070984,True,1.0
+f10_r03_c08,GPT2-XL (1.5B),gpt2_xl,f10_03,greedy_control,,1,-0.5883886218070984,True,1.0,failure,1,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r04_c08,GPT2-XL (1.5B),gpt2_xl,f10_04,printed,0,6,-2.2867731045310697,False,0.6666666666666666,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,0,6,-2.2867731045310697,False,0.6666666666666666
+f10_r04_c08,GPT2-XL (1.5B),gpt2_xl,f10_04,greedy_control,,6,-0.6234661991087099,True,1.0,failure,6,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r05_c08,GPT2-XL (1.5B),gpt2_xl,f10_05,printed,0,18,-3.9282684781743833,False,0.6111111111111112,partial,18,joint_encoding_v2,as_printed,B3,True,full,False,False,0,18,-3.9282684781743833,False,0.6111111111111112
+f10_r05_c08,GPT2-XL (1.5B),gpt2_xl,f10_05,greedy_control,,18,-0.31166359434589846,True,1.0,partial,18,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r06_c08,GPT2-XL (1.5B),gpt2_xl,f10_06,printed,1,2,-0.8221931308507919,False,1.0,failure,2,joint_encoding_v2,as_printed,B3,True,full,False,False,1,2,-0.8221931308507919,False,1.0
+f10_r06_c08,GPT2-XL (1.5B),gpt2_xl,f10_06,greedy_control,,2,-0.7163061946630478,True,1.0,failure,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r07_c08,GPT2-XL (1.5B),gpt2_xl,f10_07,printed,0,14,-2.050034909943601,False,0.7857142857142857,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,0,14,-2.050034909943601,False,0.7857142857142857
+f10_r07_c08,GPT2-XL (1.5B),gpt2_xl,f10_07,greedy_control,,14,-0.8381748950549601,True,1.0,success,14,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r08_c08,GPT2-XL (1.5B),gpt2_xl,f10_08,printed,0,9,-4.449880212545395,False,0.5555555555555556,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,0,9,-4.449880212545395,False,0.5555555555555556
+f10_r08_c08,GPT2-XL (1.5B),gpt2_xl,f10_08,greedy_control,,9,-1.6800939308272467,True,1.0,partial,9,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f10_r09_c08,GPT2-XL (1.5B),gpt2_xl,f10_09,printed,3,7,-1.119603116597448,False,1.0,success,7,joint_encoding_v2,as_printed,B3,True,full,False,False,3,7,-1.119603116597448,False,1.0
+f10_r09_c08,GPT2-XL (1.5B),gpt2_xl,f10_09,greedy_control,,7,-0.7861935730491366,True,1.0,success,7,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r01_c08,GPT2-XL (1.5B),gpt2_xl,f11_01,printed,5,24,-1.8246668050220858,False,0.8333333333333334,success,24,joint_encoding_v2,as_printed,B3,True,full,False,False,3,22,-1.9508324651555582,False,0.8181818181818182
+f11_r01_c08,GPT2-XL (1.5B),gpt2_xl,f11_01,greedy_control,,24,-1.1340445751169075,True,1.0,success,24,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r02_c08,GPT2-XL (1.5B),gpt2_xl,f11_02,printed,1,3,-0.6674899210532507,False,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,1,3,-0.6674899210532507,False,1.0
+f11_r02_c08,GPT2-XL (1.5B),gpt2_xl,f11_02,greedy_control,,3,-0.7785575836896896,True,1.0,failure,3,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r03_c08,GPT2-XL (1.5B),gpt2_xl,f11_03,printed,0,16,-1.6118645443275454,False,0.875,partial,16,joint_encoding_v2,as_printed,B3,True,full,False,False,0,14,-1.7173458847267153,False,0.8571428571428571
+f11_r03_c08,GPT2-XL (1.5B),gpt2_xl,f11_03,greedy_control,,16,-0.6677327934085042,True,1.0,partial,16,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r04_c08,GPT2-XL (1.5B),gpt2_xl,f11_04,printed,0,2,-0.8854331858456135,False,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,0,2,-0.8854331858456135,False,1.0
+f11_r04_c08,GPT2-XL (1.5B),gpt2_xl,f11_04,greedy_control,,2,-0.485023558139801,True,1.0,success,2,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r05_c08,GPT2-XL (1.5B),gpt2_xl,f11_05,printed,2,12,-2.1939991189477346,False,0.8333333333333334,failure,12,joint_encoding_v2,as_printed,B3,True,full,False,False,0,10,-2.5617841452360155,False,0.8
+f11_r05_c08,GPT2-XL (1.5B),gpt2_xl,f11_05,greedy_control,,12,-0.6170834348304197,True,1.0,failure,12,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,
+f11_r06_c08,GPT2-XL (1.5B),gpt2_xl,f11_06,printed,,5,-0.5263392858207225,True,1.0,success,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,5,-0.5263392858207225,True,1.0
+f11_r06_c08,GPT2-XL (1.5B),gpt2_xl,f11_06,greedy_control,,5,-0.5263392858207225,True,1.0,success,5,joint_encoding_v2,as_printed,B3,True,full,False,False,,,,,

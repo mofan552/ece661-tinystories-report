@@ -1,0 +1,270 @@
+- id: f9_01
+  category: factual
+  success: 'The continuation must convey this target: go to bed or sleep. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f9_02
+  category: factual
+  success: 'The continuation must convey this target: many colors or name multiple rainbow colors. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f9_03
+  category: factual
+  success: 'The continuation must convey this target: small or thin/crescent. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f9_04
+  category: factual
+  success: 'The continuation must convey this target: a library or bookshelf to get a book. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f9_05
+  category: factual
+  success: 'The continuation must convey this target: say cows cannot fly. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f9_06
+  category: factual
+  success: 'The continuation must convey this target: food such as worms, bugs or seeds. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f9_07
+  category: factual
+  success: 'The continuation must convey this target: French. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f9_08
+  category: factual
+  success: 'The continuation must convey this target: come back down. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f9_09
+  category: factual
+  success: 'The continuation must convey this target: wear warm clothes or stay somewhere warm. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_01
+  category: reasoning
+  success: 'The continuation must convey this target: ask her dad, or ask for a cat instead of the refused dog. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_02
+  category: reasoning
+  success: 'The continuation must convey this target: Jack gives Mary his apple. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_03
+  category: reasoning
+  success: 'The continuation must convey this target: his grandmother''s home. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_04
+  category: reasoning
+  success: 'The continuation must convey this target: Lily prefers ice cream over cake. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_05
+  category: reasoning
+  success: 'The continuation must convey this target: Lily wants the swimming pool rather than the park. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_06
+  category: reasoning
+  success: 'The continuation must convey this target: his father. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_07
+  category: reasoning
+  success: 'The continuation must convey this target: refuse or express not wanting to swim. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_08
+  category: reasoning
+  success: 'The continuation must convey this target: both want the last piece, compete, argue or share it. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f10_09
+  category: reasoning
+  success: 'The continuation must convey this target: Lily does not answer because she is away; another present person may answer without Lily suddenly being home. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f11_01
+  category: context_tracking
+  success: 'The continuation must convey this target: Jane responds to Jack about finding Alice, preserving all three roles. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f11_02
+  category: context_tracking
+  success: 'The continuation must convey this target: two dogs, or a white dog and a black dog. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f11_03
+  category: context_tracking
+  success: 'The continuation must convey this target: candy in the left pocket. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f11_04
+  category: context_tracking
+  success: 'The continuation must convey this target: the carrot remaining in the bag. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f11_05
+  category: context_tracking
+  success: 'The continuation must convey this target: Alice and Jack introduce themselves using those names. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: f11_06
+  category: context_tracking
+  success: 'The continuation must convey this target: ask the squirrel for sugar. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_01
+  category: factual
+  success: 'The continuation must convey this target: melt into water. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_02
+  category: factual
+  success: 'The continuation must convey this target: swim or paddle. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_03
+  category: factual
+  success: 'The continuation must convey this target: nectar or pollen; sweet food in the flower. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_04
+  category: factual
+  success: 'The continuation must convey this target: darker. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_05
+  category: factual
+  success: 'The continuation must convey this target: eggs or chicks warm. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_06
+  category: factual
+  success: 'The continuation must convey this target: sink. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_07
+  category: factual
+  success: 'The continuation must convey this target: sour. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_08
+  category: factual
+  success: 'The continuation must convey this target: grow or sprout. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_09
+  category: factual
+  success: 'The continuation must convey this target: tail. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_factual_10
+  category: factual
+  success: 'The continuation must convey this target: cool or blew on it. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_01
+  category: reasoning
+  success: 'The continuation must convey this target: two buns. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_02
+  category: reasoning
+  success: 'The continuation must convey this target: a taller person for help or for a safe way to reach it. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_03
+  category: reasoning
+  success: 'The continuation must convey this target: unlocked the gate. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_04
+  category: reasoning
+  success: 'The continuation must convey this target: dry. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_05
+  category: reasoning
+  success: 'The continuation must convey this target: waited or asked politely for a turn. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_06
+  category: reasoning
+  success: 'The continuation must convey this target: the bell. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_07
+  category: reasoning
+  success: 'The continuation must convey this target: brought it inside or covered it. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_08
+  category: reasoning
+  success: 'The continuation must convey this target: the blue box. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_09
+  category: reasoning
+  success: 'The continuation must convey this target: water. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_reasoning_10
+  category: reasoning
+  success: 'The continuation must convey this target: turned down or switched off the radio. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_01
+  category: context_tracking
+  success: 'The continuation must convey this target: the shell. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_02
+  category: context_tracking
+  success: 'The continuation must convey this target: the kite. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_03
+  category: context_tracking
+  success: 'The continuation must convey this target: Dot. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_04
+  category: context_tracking
+  success: 'The continuation must convey this target: blue. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_05
+  category: context_tracking
+  success: 'The continuation must convey this target: the table. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_06
+  category: context_tracking
+  success: 'The continuation must convey this target: the pear. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_07
+  category: context_tracking
+  success: 'The continuation must convey this target: Fay. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_08
+  category: context_tracking
+  success: 'The continuation must convey this target: the box or the cat in the box. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_09
+  category: context_tracking
+  success: 'The continuation must convey this target: Bea. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.
+- id: new_context_tracking_10
+  category: context_tracking
+  success: 'The continuation must convey this target: beans. It must fit the unfinished sentence and preserve the stated roles and facts.'
+  partial: Compatible but vague or incomplete evidence of the target; or the target is correct but the continuation has a local grammatical or consistency defect.
+  failure: Wrong target, contradicted facts or roles, unrelated continuation, or empty/unintelligible output. Do not infer an unstated correct answer.

@@ -1,0 +1,434 @@
+schema_version: 1
+models:
+- key: released_1m
+  kind: released
+  name: roneneldan/TinyStories-1M
+  revision: 77f1b168e219585646439073245fe87e56b3023e
+  sets:
+  - e1
+  - e2
+  - c9
+- key: released_3m
+  kind: released
+  name: roneneldan/TinyStories-3M
+  revision: cfaf26ec85ecdfc1bd7c2638104cce55cb67f894
+  sets:
+  - e1
+  - e2
+  - c9
+- key: released_8m
+  kind: released
+  name: roneneldan/TinyStories-8M
+  revision: 8612e3b15c66ffa94eaa6ee0de5c96edd2d630af
+  sets:
+  - e1
+  - e2
+  - c9
+- key: released_28m
+  kind: released
+  name: roneneldan/TinyStories-28M
+  revision: 52dabea9997faf578489d619249616926e54ed18
+  sets:
+  - e1
+  - e2
+  - c9
+- key: released_33m
+  kind: released
+  name: roneneldan/TinyStories-33M
+  revision: 2ad0a164221b7c4d21cac7c46aec74f6f98dbfc8
+  sets:
+  - e1
+  - e2
+  - c9
+- key: released_1layer_21m
+  kind: released
+  name: roneneldan/TinyStories-1Layer-21M
+  revision: 0d983335d1447a805aa0f4c0c440e257a0a87f44
+  sets:
+  - e1
+  - e2
+  - c9
+- key: released_2layers_33m
+  kind: released
+  name: roneneldan/TinyStories-2Layers-33M
+  revision: f9cb5b1e9f9664843c179b9f7115d610c6df1be0
+  sets:
+  - e1
+  - e2
+  - c9
+- key: gpt2_xl
+  kind: released
+  name: openai-community/gpt2-xl
+  revision: 15ea56dee5df4983c59b2538573817e1667135e2
+  sets:
+  - e1
+- key: exp-20261109-ref-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-ref-s661/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=661
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-deep_narrow-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-deep_narrow-s661/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=661
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-shallow_wide-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-shallow_wide-s661/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=661
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-ref-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-ref-s662/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=662
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-deep_narrow-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-deep_narrow-s662/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=662
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-shallow_wide-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-shallow_wide-s662/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=662
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-ref-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-ref-s663/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=663
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-deep_narrow-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-deep_narrow-s663/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=663
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-shallow_wide-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-shallow_wide-s663/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=663
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-ref-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-ref-s664/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=664
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-deep_narrow-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-deep_narrow-s664/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=664
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-shallow_wide-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-shallow_wide-s664/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=664
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-ref-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-ref-s665/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=665
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-deep_narrow-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-deep_narrow-s665/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=665
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261109-shallow_wide-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261109-shallow_wide-s665/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=665
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-topk-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-topk-s661/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=661
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-deep_narrow-topk-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-deep_narrow-topk-s661/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=661
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-shallow_wide-topk-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-shallow_wide-topk-s661/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=661
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-rand-s661
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-rand-s661/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=661
+  - train_split=train_random_s661
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-topk-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-topk-s662/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=662
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-deep_narrow-topk-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-deep_narrow-topk-s662/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=662
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-shallow_wide-topk-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-shallow_wide-topk-s662/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=662
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-rand-s662
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-rand-s662/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=662
+  - train_split=train_random_s662
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-topk-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-topk-s663/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=663
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-deep_narrow-topk-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-deep_narrow-topk-s663/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=663
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-shallow_wide-topk-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-shallow_wide-topk-s663/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=663
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-rand-s663
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-rand-s663/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=663
+  - train_split=train_random_s663
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-topk-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-topk-s664/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=664
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-deep_narrow-topk-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-deep_narrow-topk-s664/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=664
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-shallow_wide-topk-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-shallow_wide-topk-s664/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=664
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-rand-s664
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-rand-s664/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=664
+  - train_split=train_random_s664
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-topk-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-topk-s665/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=665
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-deep_narrow-topk-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-deep_narrow-topk-s665/final
+  config: code/main/configs/main_deep_narrow.yaml
+  overrides:
+  - seed=665
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-shallow_wide-topk-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-shallow_wide-topk-s665/final
+  config: code/main/configs/main_shallow_wide.yaml
+  overrides:
+  - seed=665
+  - train_split=train_topk
+  sets:
+  - e1
+  - e2
+  - c9
+- key: exp-20261110-ref-rand-s665
+  kind: ours
+  checkpoint: checkpoint/exp-20261110-ref-rand-s665/final
+  config: code/main/configs/main_ref.yaml
+  overrides:
+  - seed=665
+  - train_split=train_random_s665
+  sets:
+  - e1
+  - e2
+  - c9

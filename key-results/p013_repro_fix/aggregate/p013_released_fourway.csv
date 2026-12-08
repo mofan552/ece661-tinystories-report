@@ -1,0 +1,1281 @@
+model,column,arm,variant,category,jointly_defined_with_full,successes_minus_full_paired,printed_reference_arm,successes,denominator,defined,refused,judge,sensitivity
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,all,24,7,pdf,8,24,24,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,all,24,0,,1,24,24,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,all,24,5,,6,24,24,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,all,24,8,,9,24,24,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,all,24,6,ascii,8,24,24,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,all,24,0,,2,24,24,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,all,24,7,,9,24,24,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,all,24,10,,12,24,24,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,context_tracking,6,2,pdf,3,6,6,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,context_tracking,6,1,,2,6,6,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,context_tracking,6,3,,4,6,6,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,context_tracking,6,2,ascii,3,6,6,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,context_tracking,6,0,,1,6,6,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,context_tracking,6,2,,3,6,6,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,context_tracking,6,4,,5,6,6,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,factual,9,3,pdf,3,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,factual,9,0,,0,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,factual,9,2,,2,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,factual,9,3,,3,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,factual,9,2,ascii,3,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,factual,9,0,,1,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,factual,9,2,,3,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,factual,9,3,,4,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,reasoning,9,2,pdf,2,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,reasoning,9,2,,2,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,reasoning,9,2,,2,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,reasoning,9,2,ascii,2,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,reasoning,9,3,,3,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,printed,all,24,5,pdf,6,24,24,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,full,all,24,0,,1,24,24,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,all,24,2,,3,24,24,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,all,24,2,,3,24,24,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,printed,all,24,5,ascii,6,24,24,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,full,all,24,0,,1,24,24,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,all,24,1,,2,24,24,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,all,24,1,,2,24,24,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,printed,factual,9,3,pdf,4,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,full,factual,9,0,,1,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,factual,9,1,,2,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,factual,9,1,,2,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,printed,factual,9,3,ascii,4,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,full,factual,9,0,,1,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,factual,9,1,,2,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,factual,9,1,,2,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,printed,reasoning,9,2,pdf,2,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,reasoning,9,1,,1,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,printed,reasoning,9,2,ascii,2,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,pdf,printed,all,24,0,pdf,0,24,24,0,final_panel,observed
+released_1m,1M 8 layers,pdf,full,all,24,0,,0,24,24,0,final_panel,observed
+released_1m,1M 8 layers,pdf,word_cut,all,24,1,,1,24,24,0,final_panel,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,all,24,1,,1,24,24,0,final_panel,observed
+released_1m,1M 8 layers,ascii,printed,all,24,0,ascii,0,24,24,0,final_panel,observed
+released_1m,1M 8 layers,ascii,full,all,24,0,,0,24,24,0,final_panel,observed
+released_1m,1M 8 layers,ascii,word_cut,all,24,1,,1,24,24,0,final_panel,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,all,24,1,,1,24,24,0,final_panel,observed
+released_1m,1M 8 layers,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,final_panel,observed
+released_1m,1M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1m,1M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1m,1M 8 layers,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,final_panel,observed
+released_1m,1M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1m,1M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_1m,1M 8 layers,pdf,printed,factual,9,0,pdf,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,pdf,full,factual,9,0,,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,pdf,word_cut,factual,9,1,,1,9,9,0,final_panel,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,factual,9,1,,1,9,9,0,final_panel,observed
+released_1m,1M 8 layers,ascii,printed,factual,9,0,ascii,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,ascii,full,factual,9,0,,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,ascii,word_cut,factual,9,1,,1,9,9,0,final_panel,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,factual,9,1,,1,9,9,0,final_panel,observed
+released_1m,1M 8 layers,pdf,printed,reasoning,9,0,pdf,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,pdf,word_cut,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,ascii,printed,reasoning,9,0,ascii,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,ascii,word_cut,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_28m,28M 8 layers,pdf,printed,all,24,6,pdf,16,24,24,0,final_panel,observed
+released_28m,28M 8 layers,pdf,full,all,24,0,,10,24,24,0,final_panel,observed
+released_28m,28M 8 layers,pdf,word_cut,all,24,1,,11,24,24,0,final_panel,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,all,24,1,,11,24,24,0,final_panel,observed
+released_28m,28M 8 layers,ascii,printed,all,24,7,ascii,16,24,24,0,final_panel,observed
+released_28m,28M 8 layers,ascii,full,all,24,0,,9,24,24,0,final_panel,observed
+released_28m,28M 8 layers,ascii,word_cut,all,24,3,,12,24,24,0,final_panel,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,all,24,4,,13,24,24,0,final_panel,observed
+released_28m,28M 8 layers,pdf,printed,context_tracking,6,3,pdf,5,6,6,0,final_panel,observed
+released_28m,28M 8 layers,pdf,full,context_tracking,6,0,,2,6,6,0,final_panel,observed
+released_28m,28M 8 layers,pdf,word_cut,context_tracking,6,1,,3,6,6,0,final_panel,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,2,6,6,0,final_panel,observed
+released_28m,28M 8 layers,ascii,printed,context_tracking,6,2,ascii,5,6,6,0,final_panel,observed
+released_28m,28M 8 layers,ascii,full,context_tracking,6,0,,3,6,6,0,final_panel,observed
+released_28m,28M 8 layers,ascii,word_cut,context_tracking,6,1,,4,6,6,0,final_panel,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,context_tracking,6,1,,4,6,6,0,final_panel,observed
+released_28m,28M 8 layers,pdf,printed,factual,9,0,pdf,5,9,9,0,final_panel,observed
+released_28m,28M 8 layers,pdf,full,factual,9,0,,5,9,9,0,final_panel,observed
+released_28m,28M 8 layers,pdf,word_cut,factual,9,-1,,4,9,9,0,final_panel,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,factual,9,0,,5,9,9,0,final_panel,observed
+released_28m,28M 8 layers,ascii,printed,factual,9,-1,ascii,5,9,9,0,final_panel,observed
+released_28m,28M 8 layers,ascii,full,factual,9,0,,6,9,9,0,final_panel,observed
+released_28m,28M 8 layers,ascii,word_cut,factual,9,-1,,5,9,9,0,final_panel,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,factual,9,0,,6,9,9,0,final_panel,observed
+released_28m,28M 8 layers,pdf,printed,reasoning,9,3,pdf,6,9,9,0,final_panel,observed
+released_28m,28M 8 layers,pdf,full,reasoning,9,0,,3,9,9,0,final_panel,observed
+released_28m,28M 8 layers,pdf,word_cut,reasoning,9,1,,4,9,9,0,final_panel,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,4,9,9,0,final_panel,observed
+released_28m,28M 8 layers,ascii,printed,reasoning,9,6,ascii,6,9,9,0,final_panel,observed
+released_28m,28M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_28m,28M 8 layers,ascii,word_cut,reasoning,9,3,,3,9,9,0,final_panel,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,printed,all,24,9,pdf,13,24,24,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,full,all,24,0,,4,24,24,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,all,24,4,,8,24,24,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,all,24,6,,10,24,24,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,printed,all,24,8,ascii,13,24,24,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,full,all,24,0,,5,24,24,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,all,24,6,,11,24,24,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,all,24,5,,10,24,24,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,printed,context_tracking,6,1,pdf,2,6,6,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,printed,context_tracking,6,1,ascii,2,6,6,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,full,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,context_tracking,6,1,,2,6,6,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,printed,factual,9,4,pdf,7,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,full,factual,9,0,,3,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,factual,9,0,,3,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,factual,9,1,,4,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,printed,factual,9,3,ascii,7,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,full,factual,9,0,,4,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,factual,9,2,,6,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,printed,reasoning,9,4,pdf,4,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,reasoning,9,4,,4,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,reasoning,9,5,,5,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,printed,reasoning,9,4,ascii,4,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,reasoning,9,3,,3,9,9,0,final_panel,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,final_panel,observed
+released_33m,33M 4 layers,pdf,printed,all,24,15,pdf,21,24,24,0,final_panel,observed
+released_33m,33M 4 layers,pdf,full,all,24,0,,6,24,24,0,final_panel,observed
+released_33m,33M 4 layers,pdf,word_cut,all,24,9,,15,24,24,0,final_panel,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,all,24,8,,14,24,24,0,final_panel,observed
+released_33m,33M 4 layers,ascii,printed,all,24,12,ascii,21,24,24,0,final_panel,observed
+released_33m,33M 4 layers,ascii,full,all,24,0,,9,24,24,0,final_panel,observed
+released_33m,33M 4 layers,ascii,word_cut,all,24,8,,17,24,24,0,final_panel,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,all,24,9,,18,24,24,0,final_panel,observed
+released_33m,33M 4 layers,pdf,printed,context_tracking,6,5,pdf,6,6,6,0,final_panel,observed
+released_33m,33M 4 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_33m,33M 4 layers,pdf,word_cut,context_tracking,6,2,,3,6,6,0,final_panel,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,context_tracking,6,2,,3,6,6,0,final_panel,observed
+released_33m,33M 4 layers,ascii,printed,context_tracking,6,4,ascii,6,6,6,0,final_panel,observed
+released_33m,33M 4 layers,ascii,full,context_tracking,6,0,,2,6,6,0,final_panel,observed
+released_33m,33M 4 layers,ascii,word_cut,context_tracking,6,2,,4,6,6,0,final_panel,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,context_tracking,6,3,,5,6,6,0,final_panel,observed
+released_33m,33M 4 layers,pdf,printed,factual,9,6,pdf,9,9,9,0,final_panel,observed
+released_33m,33M 4 layers,pdf,full,factual,9,0,,3,9,9,0,final_panel,observed
+released_33m,33M 4 layers,pdf,word_cut,factual,9,3,,6,9,9,0,final_panel,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,factual,9,2,,5,9,9,0,final_panel,observed
+released_33m,33M 4 layers,ascii,printed,factual,9,4,ascii,9,9,9,0,final_panel,observed
+released_33m,33M 4 layers,ascii,full,factual,9,0,,5,9,9,0,final_panel,observed
+released_33m,33M 4 layers,ascii,word_cut,factual,9,2,,7,9,9,0,final_panel,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,factual,9,2,,7,9,9,0,final_panel,observed
+released_33m,33M 4 layers,pdf,printed,reasoning,9,4,pdf,6,9,9,0,final_panel,observed
+released_33m,33M 4 layers,pdf,full,reasoning,9,0,,2,9,9,0,final_panel,observed
+released_33m,33M 4 layers,pdf,word_cut,reasoning,9,4,,6,9,9,0,final_panel,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,reasoning,9,4,,6,9,9,0,final_panel,observed
+released_33m,33M 4 layers,ascii,printed,reasoning,9,4,ascii,6,9,9,0,final_panel,observed
+released_33m,33M 4 layers,ascii,full,reasoning,9,0,,2,9,9,0,final_panel,observed
+released_33m,33M 4 layers,ascii,word_cut,reasoning,9,4,,6,9,9,0,final_panel,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,reasoning,9,4,,6,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,printed,all,24,3,pdf,4,24,24,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,full,all,24,0,,1,24,24,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,word_cut,all,24,1,,2,24,24,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,all,24,2,,3,24,24,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,printed,all,24,3,ascii,4,24,24,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,full,all,24,0,,1,24,24,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,word_cut,all,24,4,,5,24,24,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,all,24,4,,5,24,24,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,printed,factual,9,1,pdf,2,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,full,factual,9,0,,1,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,word_cut,factual,9,1,,2,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,factual,9,1,,2,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,printed,factual,9,1,ascii,2,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,full,factual,9,0,,1,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,word_cut,factual,9,3,,4,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,factual,9,3,,4,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,printed,reasoning,9,2,pdf,2,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,word_cut,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,printed,reasoning,9,2,ascii,2,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,word_cut,reasoning,9,1,,1,9,9,0,final_panel,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,printed,all,24,7,pdf,13,24,24,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,full,all,24,0,,6,24,24,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,word_cut,all,24,2,,8,24,24,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,all,24,2,,8,24,24,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,printed,all,24,6,ascii,13,24,24,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,full,all,24,0,,7,24,24,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,word_cut,all,24,2,,9,24,24,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,all,24,4,,11,24,24,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,printed,context_tracking,6,1,pdf,2,6,6,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,printed,context_tracking,6,0,ascii,2,6,6,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,full,context_tracking,6,0,,2,6,6,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,word_cut,context_tracking,6,0,,2,6,6,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,2,6,6,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,printed,factual,9,1,pdf,5,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,full,factual,9,0,,4,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,word_cut,factual,9,0,,4,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,factual,9,1,,5,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,printed,factual,9,1,ascii,5,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,full,factual,9,0,,4,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,word_cut,factual,9,0,,4,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,printed,reasoning,9,5,pdf,6,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,full,reasoning,9,0,,1,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,word_cut,reasoning,9,2,,3,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,2,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,printed,reasoning,9,5,ascii,6,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,full,reasoning,9,0,,1,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,word_cut,reasoning,9,2,,3,9,9,0,final_panel,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,final_panel,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,all,24,7,pdf,8,24,24,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,all,24,0,,1,24,24,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,all,24,7,,8,24,24,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,all,24,8,,9,24,24,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,all,24,5,ascii,8,24,24,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,all,24,0,,3,24,24,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,all,24,7,,10,24,24,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,all,24,9,,12,24,24,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,context_tracking,6,2,pdf,3,6,6,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,context_tracking,6,0,,1,6,6,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,context_tracking,6,1,,2,6,6,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,context_tracking,6,3,,4,6,6,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,context_tracking,6,2,ascii,3,6,6,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,context_tracking,6,0,,1,6,6,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,context_tracking,6,2,,3,6,6,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,context_tracking,6,4,,5,6,6,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,factual,9,3,pdf,3,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,factual,9,0,,0,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,factual,9,2,,2,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,factual,9,3,,3,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,factual,9,1,ascii,3,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,factual,9,0,,2,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,factual,9,1,,3,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,factual,9,2,,4,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,reasoning,9,2,pdf,2,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,reasoning,9,0,,0,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,reasoning,9,4,,4,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,reasoning,9,2,,2,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,reasoning,9,2,ascii,2,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,reasoning,9,0,,0,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,reasoning,9,4,,4,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,printed,all,24,5,pdf,6,24,24,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,full,all,24,0,,1,24,24,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,all,24,2,,3,24,24,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,all,24,3,,4,24,24,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,printed,all,24,5,ascii,6,24,24,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,full,all,24,0,,1,24,24,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,all,24,1,,2,24,24,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,all,24,2,,3,24,24,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,full,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,full,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,printed,factual,9,3,pdf,4,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,full,factual,9,0,,1,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,factual,9,1,,2,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,factual,9,1,,2,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,printed,factual,9,3,ascii,4,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,full,factual,9,0,,1,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,factual,9,1,,2,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,factual,9,1,,2,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,printed,reasoning,9,2,pdf,2,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,reasoning,9,1,,1,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,reasoning,9,2,,2,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,printed,reasoning,9,2,ascii,2,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,reasoning,9,0,,0,9,9,0,primary,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,reasoning,9,1,,1,9,9,0,primary,observed
+released_1m,1M 8 layers,pdf,printed,all,24,0,pdf,0,24,24,0,primary,observed
+released_1m,1M 8 layers,pdf,full,all,24,0,,0,24,24,0,primary,observed
+released_1m,1M 8 layers,pdf,word_cut,all,24,1,,1,24,24,0,primary,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,all,24,1,,1,24,24,0,primary,observed
+released_1m,1M 8 layers,ascii,printed,all,24,0,ascii,0,24,24,0,primary,observed
+released_1m,1M 8 layers,ascii,full,all,24,0,,0,24,24,0,primary,observed
+released_1m,1M 8 layers,ascii,word_cut,all,24,1,,1,24,24,0,primary,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,all,24,1,,1,24,24,0,primary,observed
+released_1m,1M 8 layers,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,primary,observed
+released_1m,1M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1m,1M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1m,1M 8 layers,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,primary,observed
+released_1m,1M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1m,1M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_1m,1M 8 layers,pdf,printed,factual,9,0,pdf,0,9,9,0,primary,observed
+released_1m,1M 8 layers,pdf,full,factual,9,0,,0,9,9,0,primary,observed
+released_1m,1M 8 layers,pdf,word_cut,factual,9,1,,1,9,9,0,primary,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,factual,9,1,,1,9,9,0,primary,observed
+released_1m,1M 8 layers,ascii,printed,factual,9,0,ascii,0,9,9,0,primary,observed
+released_1m,1M 8 layers,ascii,full,factual,9,0,,0,9,9,0,primary,observed
+released_1m,1M 8 layers,ascii,word_cut,factual,9,1,,1,9,9,0,primary,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,factual,9,1,,1,9,9,0,primary,observed
+released_1m,1M 8 layers,pdf,printed,reasoning,9,0,pdf,0,9,9,0,primary,observed
+released_1m,1M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_1m,1M 8 layers,pdf,word_cut,reasoning,9,0,,0,9,9,0,primary,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,0,9,9,0,primary,observed
+released_1m,1M 8 layers,ascii,printed,reasoning,9,0,ascii,0,9,9,0,primary,observed
+released_1m,1M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_1m,1M 8 layers,ascii,word_cut,reasoning,9,0,,0,9,9,0,primary,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,reasoning,9,0,,0,9,9,0,primary,observed
+released_28m,28M 8 layers,pdf,printed,all,24,6,pdf,16,24,24,0,primary,observed
+released_28m,28M 8 layers,pdf,full,all,24,0,,10,24,24,0,primary,observed
+released_28m,28M 8 layers,pdf,word_cut,all,24,2,,12,24,24,0,primary,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,all,24,1,,11,24,24,0,primary,observed
+released_28m,28M 8 layers,ascii,printed,all,24,7,ascii,16,24,24,0,primary,observed
+released_28m,28M 8 layers,ascii,full,all,24,0,,9,24,24,0,primary,observed
+released_28m,28M 8 layers,ascii,word_cut,all,24,4,,13,24,24,0,primary,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,all,24,4,,13,24,24,0,primary,observed
+released_28m,28M 8 layers,pdf,printed,context_tracking,6,3,pdf,5,6,6,0,primary,observed
+released_28m,28M 8 layers,pdf,full,context_tracking,6,0,,2,6,6,0,primary,observed
+released_28m,28M 8 layers,pdf,word_cut,context_tracking,6,1,,3,6,6,0,primary,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,2,6,6,0,primary,observed
+released_28m,28M 8 layers,ascii,printed,context_tracking,6,2,ascii,5,6,6,0,primary,observed
+released_28m,28M 8 layers,ascii,full,context_tracking,6,0,,3,6,6,0,primary,observed
+released_28m,28M 8 layers,ascii,word_cut,context_tracking,6,1,,4,6,6,0,primary,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,context_tracking,6,1,,4,6,6,0,primary,observed
+released_28m,28M 8 layers,pdf,printed,factual,9,0,pdf,5,9,9,0,primary,observed
+released_28m,28M 8 layers,pdf,full,factual,9,0,,5,9,9,0,primary,observed
+released_28m,28M 8 layers,pdf,word_cut,factual,9,0,,5,9,9,0,primary,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,factual,9,0,,5,9,9,0,primary,observed
+released_28m,28M 8 layers,ascii,printed,factual,9,-1,ascii,5,9,9,0,primary,observed
+released_28m,28M 8 layers,ascii,full,factual,9,0,,6,9,9,0,primary,observed
+released_28m,28M 8 layers,ascii,word_cut,factual,9,0,,6,9,9,0,primary,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,factual,9,0,,6,9,9,0,primary,observed
+released_28m,28M 8 layers,pdf,printed,reasoning,9,3,pdf,6,9,9,0,primary,observed
+released_28m,28M 8 layers,pdf,full,reasoning,9,0,,3,9,9,0,primary,observed
+released_28m,28M 8 layers,pdf,word_cut,reasoning,9,1,,4,9,9,0,primary,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,4,9,9,0,primary,observed
+released_28m,28M 8 layers,ascii,printed,reasoning,9,6,ascii,6,9,9,0,primary,observed
+released_28m,28M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_28m,28M 8 layers,ascii,word_cut,reasoning,9,3,,3,9,9,0,primary,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,printed,all,24,9,pdf,13,24,24,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,full,all,24,0,,4,24,24,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,all,24,6,,10,24,24,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,all,24,6,,10,24,24,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,printed,all,24,7,ascii,13,24,24,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,full,all,24,0,,6,24,24,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,all,24,7,,13,24,24,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,all,24,4,,10,24,24,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,printed,context_tracking,6,1,pdf,2,6,6,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,full,context_tracking,6,0,,1,6,6,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,printed,context_tracking,6,1,ascii,2,6,6,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,full,context_tracking,6,0,,1,6,6,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,context_tracking,6,1,,2,6,6,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,context_tracking,6,0,,1,6,6,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,printed,factual,9,4,pdf,7,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,full,factual,9,0,,3,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,factual,9,1,,4,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,factual,9,1,,4,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,printed,factual,9,2,ascii,7,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,full,factual,9,0,,5,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,factual,9,2,,7,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,factual,9,1,,6,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,printed,reasoning,9,4,pdf,4,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,reasoning,9,5,,5,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,reasoning,9,5,,5,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,printed,reasoning,9,4,ascii,4,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,reasoning,9,4,,4,9,9,0,primary,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,primary,observed
+released_33m,33M 4 layers,pdf,printed,all,24,15,pdf,21,24,24,0,primary,observed
+released_33m,33M 4 layers,pdf,full,all,24,0,,6,24,24,0,primary,observed
+released_33m,33M 4 layers,pdf,word_cut,all,24,10,,16,24,24,0,primary,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,all,24,8,,14,24,24,0,primary,observed
+released_33m,33M 4 layers,ascii,printed,all,24,12,ascii,21,24,24,0,primary,observed
+released_33m,33M 4 layers,ascii,full,all,24,0,,9,24,24,0,primary,observed
+released_33m,33M 4 layers,ascii,word_cut,all,24,8,,17,24,24,0,primary,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,all,24,9,,18,24,24,0,primary,observed
+released_33m,33M 4 layers,pdf,printed,context_tracking,6,5,pdf,6,6,6,0,primary,observed
+released_33m,33M 4 layers,pdf,full,context_tracking,6,0,,1,6,6,0,primary,observed
+released_33m,33M 4 layers,pdf,word_cut,context_tracking,6,3,,4,6,6,0,primary,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,context_tracking,6,2,,3,6,6,0,primary,observed
+released_33m,33M 4 layers,ascii,printed,context_tracking,6,4,ascii,6,6,6,0,primary,observed
+released_33m,33M 4 layers,ascii,full,context_tracking,6,0,,2,6,6,0,primary,observed
+released_33m,33M 4 layers,ascii,word_cut,context_tracking,6,2,,4,6,6,0,primary,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,context_tracking,6,3,,5,6,6,0,primary,observed
+released_33m,33M 4 layers,pdf,printed,factual,9,6,pdf,9,9,9,0,primary,observed
+released_33m,33M 4 layers,pdf,full,factual,9,0,,3,9,9,0,primary,observed
+released_33m,33M 4 layers,pdf,word_cut,factual,9,3,,6,9,9,0,primary,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,factual,9,2,,5,9,9,0,primary,observed
+released_33m,33M 4 layers,ascii,printed,factual,9,4,ascii,9,9,9,0,primary,observed
+released_33m,33M 4 layers,ascii,full,factual,9,0,,5,9,9,0,primary,observed
+released_33m,33M 4 layers,ascii,word_cut,factual,9,2,,7,9,9,0,primary,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,factual,9,2,,7,9,9,0,primary,observed
+released_33m,33M 4 layers,pdf,printed,reasoning,9,4,pdf,6,9,9,0,primary,observed
+released_33m,33M 4 layers,pdf,full,reasoning,9,0,,2,9,9,0,primary,observed
+released_33m,33M 4 layers,pdf,word_cut,reasoning,9,4,,6,9,9,0,primary,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,reasoning,9,4,,6,9,9,0,primary,observed
+released_33m,33M 4 layers,ascii,printed,reasoning,9,4,ascii,6,9,9,0,primary,observed
+released_33m,33M 4 layers,ascii,full,reasoning,9,0,,2,9,9,0,primary,observed
+released_33m,33M 4 layers,ascii,word_cut,reasoning,9,4,,6,9,9,0,primary,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,reasoning,9,4,,6,9,9,0,primary,observed
+released_3m,2.5M 8 layers,pdf,printed,all,24,3,pdf,4,24,24,0,primary,observed
+released_3m,2.5M 8 layers,pdf,full,all,24,0,,1,24,24,0,primary,observed
+released_3m,2.5M 8 layers,pdf,word_cut,all,24,1,,2,24,24,0,primary,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,all,24,2,,3,24,24,0,primary,observed
+released_3m,2.5M 8 layers,ascii,printed,all,24,3,ascii,4,24,24,0,primary,observed
+released_3m,2.5M 8 layers,ascii,full,all,24,0,,1,24,24,0,primary,observed
+released_3m,2.5M 8 layers,ascii,word_cut,all,24,4,,5,24,24,0,primary,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,all,24,4,,5,24,24,0,primary,observed
+released_3m,2.5M 8 layers,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,primary,observed
+released_3m,2.5M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,primary,observed
+released_3m,2.5M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_3m,2.5M 8 layers,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,primary,observed
+released_3m,2.5M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,primary,observed
+released_3m,2.5M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,primary,observed
+released_3m,2.5M 8 layers,pdf,printed,factual,9,1,pdf,2,9,9,0,primary,observed
+released_3m,2.5M 8 layers,pdf,full,factual,9,0,,1,9,9,0,primary,observed
+released_3m,2.5M 8 layers,pdf,word_cut,factual,9,1,,2,9,9,0,primary,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,factual,9,1,,2,9,9,0,primary,observed
+released_3m,2.5M 8 layers,ascii,printed,factual,9,1,ascii,2,9,9,0,primary,observed
+released_3m,2.5M 8 layers,ascii,full,factual,9,0,,1,9,9,0,primary,observed
+released_3m,2.5M 8 layers,ascii,word_cut,factual,9,3,,4,9,9,0,primary,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,factual,9,3,,4,9,9,0,primary,observed
+released_3m,2.5M 8 layers,pdf,printed,reasoning,9,2,pdf,2,9,9,0,primary,observed
+released_3m,2.5M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_3m,2.5M 8 layers,pdf,word_cut,reasoning,9,0,,0,9,9,0,primary,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,1,9,9,0,primary,observed
+released_3m,2.5M 8 layers,ascii,printed,reasoning,9,2,ascii,2,9,9,0,primary,observed
+released_3m,2.5M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,primary,observed
+released_3m,2.5M 8 layers,ascii,word_cut,reasoning,9,1,,1,9,9,0,primary,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,reasoning,9,1,,1,9,9,0,primary,observed
+released_8m,8.3M 8 layers,pdf,printed,all,24,7,pdf,13,24,24,0,primary,observed
+released_8m,8.3M 8 layers,pdf,full,all,24,0,,6,24,24,0,primary,observed
+released_8m,8.3M 8 layers,pdf,word_cut,all,24,3,,9,24,24,0,primary,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,all,24,2,,8,24,24,0,primary,observed
+released_8m,8.3M 8 layers,ascii,printed,all,24,6,ascii,13,24,24,0,primary,observed
+released_8m,8.3M 8 layers,ascii,full,all,24,0,,7,24,24,0,primary,observed
+released_8m,8.3M 8 layers,ascii,word_cut,all,24,3,,10,24,24,0,primary,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,all,24,5,,12,24,24,0,primary,observed
+released_8m,8.3M 8 layers,pdf,printed,context_tracking,6,1,pdf,2,6,6,0,primary,observed
+released_8m,8.3M 8 layers,pdf,full,context_tracking,6,0,,1,6,6,0,primary,observed
+released_8m,8.3M 8 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,primary,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,primary,observed
+released_8m,8.3M 8 layers,ascii,printed,context_tracking,6,0,ascii,2,6,6,0,primary,observed
+released_8m,8.3M 8 layers,ascii,full,context_tracking,6,0,,2,6,6,0,primary,observed
+released_8m,8.3M 8 layers,ascii,word_cut,context_tracking,6,0,,2,6,6,0,primary,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,context_tracking,6,1,,3,6,6,0,primary,observed
+released_8m,8.3M 8 layers,pdf,printed,factual,9,1,pdf,5,9,9,0,primary,observed
+released_8m,8.3M 8 layers,pdf,full,factual,9,0,,4,9,9,0,primary,observed
+released_8m,8.3M 8 layers,pdf,word_cut,factual,9,0,,4,9,9,0,primary,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,factual,9,1,,5,9,9,0,primary,observed
+released_8m,8.3M 8 layers,ascii,printed,factual,9,1,ascii,5,9,9,0,primary,observed
+released_8m,8.3M 8 layers,ascii,full,factual,9,0,,4,9,9,0,primary,observed
+released_8m,8.3M 8 layers,ascii,word_cut,factual,9,0,,4,9,9,0,primary,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,primary,observed
+released_8m,8.3M 8 layers,pdf,printed,reasoning,9,5,pdf,6,9,9,0,primary,observed
+released_8m,8.3M 8 layers,pdf,full,reasoning,9,0,,1,9,9,0,primary,observed
+released_8m,8.3M 8 layers,pdf,word_cut,reasoning,9,3,,4,9,9,0,primary,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,2,9,9,0,primary,observed
+released_8m,8.3M 8 layers,ascii,printed,reasoning,9,5,ascii,6,9,9,0,primary,observed
+released_8m,8.3M 8 layers,ascii,full,reasoning,9,0,,1,9,9,0,primary,observed
+released_8m,8.3M 8 layers,ascii,word_cut,reasoning,9,3,,4,9,9,0,primary,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,primary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,all,24,7,pdf,7,24,24,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,all,24,0,,0,24,24,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,all,24,6,,6,24,24,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,all,24,10,,10,24,24,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,all,24,7,ascii,8,24,24,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,all,24,0,,1,24,24,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,all,24,8,,9,24,24,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,all,24,12,,13,24,24,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,context_tracking,6,3,pdf,3,6,6,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,context_tracking,6,0,,0,6,6,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,context_tracking,6,2,,2,6,6,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,context_tracking,6,4,,4,6,6,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,context_tracking,6,3,ascii,3,6,6,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,context_tracking,6,0,,0,6,6,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,context_tracking,6,3,,3,6,6,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,context_tracking,6,5,,5,6,6,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,factual,9,2,pdf,2,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,factual,9,0,,0,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,factual,9,1,,1,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,factual,9,3,,3,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,factual,9,2,ascii,3,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,factual,9,0,,1,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,factual,9,2,,3,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,factual,9,3,,4,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,reasoning,9,2,pdf,2,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,full,reasoning,9,0,,0,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,reasoning,9,3,,3,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,reasoning,9,3,,3,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,reasoning,9,2,ascii,2,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,full,reasoning,9,0,,0,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,reasoning,9,3,,3,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,reasoning,9,4,,4,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,printed,all,24,5,pdf,7,24,24,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,full,all,24,0,,2,24,24,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,all,24,1,,3,24,24,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,all,24,1,,3,24,24,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,printed,all,24,5,ascii,7,24,24,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,full,all,24,0,,2,24,24,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,all,24,0,,2,24,24,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,all,24,0,,2,24,24,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,full,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,full,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,printed,factual,9,2,pdf,4,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,full,factual,9,0,,2,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,factual,9,0,,2,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,factual,9,0,,2,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,printed,factual,9,2,ascii,4,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,full,factual,9,0,,2,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,factual,9,0,,2,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,factual,9,0,,2,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,printed,reasoning,9,3,pdf,3,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,full,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,word_cut,reasoning,9,1,,1,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,reasoning,9,1,,1,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,printed,reasoning,9,3,ascii,3,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,full,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,word_cut,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,pdf,printed,all,24,0,pdf,0,24,24,0,secondary,observed
+released_1m,1M 8 layers,pdf,full,all,24,0,,0,24,24,0,secondary,observed
+released_1m,1M 8 layers,pdf,word_cut,all,24,1,,1,24,24,0,secondary,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,all,24,1,,1,24,24,0,secondary,observed
+released_1m,1M 8 layers,ascii,printed,all,24,1,ascii,1,24,24,0,secondary,observed
+released_1m,1M 8 layers,ascii,full,all,24,0,,0,24,24,0,secondary,observed
+released_1m,1M 8 layers,ascii,word_cut,all,24,1,,1,24,24,0,secondary,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,all,24,1,,1,24,24,0,secondary,observed
+released_1m,1M 8 layers,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,secondary,observed
+released_1m,1M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1m,1M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1m,1M 8 layers,ascii,printed,context_tracking,6,1,ascii,1,6,6,0,secondary,observed
+released_1m,1M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1m,1M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_1m,1M 8 layers,pdf,printed,factual,9,0,pdf,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,pdf,full,factual,9,0,,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,pdf,word_cut,factual,9,1,,1,9,9,0,secondary,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,factual,9,1,,1,9,9,0,secondary,observed
+released_1m,1M 8 layers,ascii,printed,factual,9,0,ascii,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,ascii,full,factual,9,0,,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,ascii,word_cut,factual,9,1,,1,9,9,0,secondary,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,factual,9,1,,1,9,9,0,secondary,observed
+released_1m,1M 8 layers,pdf,printed,reasoning,9,0,pdf,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,pdf,word_cut,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,ascii,printed,reasoning,9,0,ascii,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,ascii,word_cut,reasoning,9,0,,0,9,9,0,secondary,observed
+released_1m,1M 8 layers,ascii,punctuation-based cut,reasoning,9,0,,0,9,9,0,secondary,observed
+released_28m,28M 8 layers,pdf,printed,all,24,5,pdf,15,24,24,0,secondary,observed
+released_28m,28M 8 layers,pdf,full,all,24,0,,10,24,24,0,secondary,observed
+released_28m,28M 8 layers,pdf,word_cut,all,24,0,,10,24,24,0,secondary,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,all,24,1,,11,24,24,0,secondary,observed
+released_28m,28M 8 layers,ascii,printed,all,24,5,ascii,15,24,24,0,secondary,observed
+released_28m,28M 8 layers,ascii,full,all,24,0,,10,24,24,0,secondary,observed
+released_28m,28M 8 layers,ascii,word_cut,all,24,-2,,8,24,24,0,secondary,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,all,24,3,,13,24,24,0,secondary,observed
+released_28m,28M 8 layers,pdf,printed,context_tracking,6,3,pdf,5,6,6,0,secondary,observed
+released_28m,28M 8 layers,pdf,full,context_tracking,6,0,,2,6,6,0,secondary,observed
+released_28m,28M 8 layers,pdf,word_cut,context_tracking,6,1,,3,6,6,0,secondary,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,2,6,6,0,secondary,observed
+released_28m,28M 8 layers,ascii,printed,context_tracking,6,2,ascii,5,6,6,0,secondary,observed
+released_28m,28M 8 layers,ascii,full,context_tracking,6,0,,3,6,6,0,secondary,observed
+released_28m,28M 8 layers,ascii,word_cut,context_tracking,6,1,,4,6,6,0,secondary,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,context_tracking,6,1,,4,6,6,0,secondary,observed
+released_28m,28M 8 layers,pdf,printed,factual,9,0,pdf,4,9,9,0,secondary,observed
+released_28m,28M 8 layers,pdf,full,factual,9,0,,4,9,9,0,secondary,observed
+released_28m,28M 8 layers,pdf,word_cut,factual,9,0,,4,9,9,0,secondary,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,factual,9,1,,5,9,9,0,secondary,observed
+released_28m,28M 8 layers,ascii,printed,factual,9,-2,ascii,4,9,9,0,secondary,observed
+released_28m,28M 8 layers,ascii,full,factual,9,0,,6,9,9,0,secondary,observed
+released_28m,28M 8 layers,ascii,word_cut,factual,9,-3,,3,9,9,0,secondary,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,factual,9,0,,6,9,9,0,secondary,observed
+released_28m,28M 8 layers,pdf,printed,reasoning,9,2,pdf,6,9,9,0,secondary,observed
+released_28m,28M 8 layers,pdf,full,reasoning,9,0,,4,9,9,0,secondary,observed
+released_28m,28M 8 layers,pdf,word_cut,reasoning,9,-1,,3,9,9,0,secondary,observed
+released_28m,28M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,4,9,9,0,secondary,observed
+released_28m,28M 8 layers,ascii,printed,reasoning,9,5,ascii,6,9,9,0,secondary,observed
+released_28m,28M 8 layers,ascii,full,reasoning,9,0,,1,9,9,0,secondary,observed
+released_28m,28M 8 layers,ascii,word_cut,reasoning,9,0,,1,9,9,0,secondary,observed
+released_28m,28M 8 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,printed,all,24,7,pdf,13,24,24,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,full,all,24,0,,6,24,24,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,all,24,1,,7,24,24,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,all,24,4,,10,24,24,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,printed,all,24,6,ascii,13,24,24,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,full,all,24,0,,7,24,24,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,all,24,1,,8,24,24,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,all,24,3,,10,24,24,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,printed,context_tracking,6,1,pdf,2,6,6,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,full,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,printed,context_tracking,6,1,ascii,2,6,6,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,full,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,context_tracking,6,1,,2,6,6,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,printed,factual,9,3,pdf,7,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,full,factual,9,0,,4,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,factual,9,-1,,3,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,factual,9,0,,4,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,printed,factual,9,2,ascii,7,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,full,factual,9,0,,5,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,factual,9,-1,,4,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,factual,9,1,,6,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,printed,reasoning,9,3,pdf,4,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,full,reasoning,9,0,,1,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,word_cut,reasoning,9,2,,3,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,reasoning,9,4,,5,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,printed,reasoning,9,3,ascii,4,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,full,reasoning,9,0,,1,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,word_cut,reasoning,9,1,,2,9,9,0,secondary,observed
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,secondary,observed
+released_33m,33M 4 layers,pdf,printed,all,24,17,pdf,23,24,24,0,secondary,observed
+released_33m,33M 4 layers,pdf,full,all,24,0,,6,24,24,0,secondary,observed
+released_33m,33M 4 layers,pdf,word_cut,all,24,6,,12,24,24,0,secondary,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,all,24,7,,13,24,24,0,secondary,observed
+released_33m,33M 4 layers,ascii,printed,all,24,13,ascii,21,24,24,0,secondary,observed
+released_33m,33M 4 layers,ascii,full,all,24,0,,8,24,24,0,secondary,observed
+released_33m,33M 4 layers,ascii,word_cut,all,24,5,,13,24,24,0,secondary,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,all,24,9,,17,24,24,0,secondary,observed
+released_33m,33M 4 layers,pdf,printed,context_tracking,6,5,pdf,6,6,6,0,secondary,observed
+released_33m,33M 4 layers,pdf,full,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_33m,33M 4 layers,pdf,word_cut,context_tracking,6,1,,2,6,6,0,secondary,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,context_tracking,6,2,,3,6,6,0,secondary,observed
+released_33m,33M 4 layers,ascii,printed,context_tracking,6,4,ascii,6,6,6,0,secondary,observed
+released_33m,33M 4 layers,ascii,full,context_tracking,6,0,,2,6,6,0,secondary,observed
+released_33m,33M 4 layers,ascii,word_cut,context_tracking,6,1,,3,6,6,0,secondary,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,context_tracking,6,3,,5,6,6,0,secondary,observed
+released_33m,33M 4 layers,pdf,printed,factual,9,6,pdf,9,9,9,0,secondary,observed
+released_33m,33M 4 layers,pdf,full,factual,9,0,,3,9,9,0,secondary,observed
+released_33m,33M 4 layers,pdf,word_cut,factual,9,1,,4,9,9,0,secondary,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,factual,9,1,,4,9,9,0,secondary,observed
+released_33m,33M 4 layers,ascii,printed,factual,9,4,ascii,8,9,9,0,secondary,observed
+released_33m,33M 4 layers,ascii,full,factual,9,0,,4,9,9,0,secondary,observed
+released_33m,33M 4 layers,ascii,word_cut,factual,9,0,,4,9,9,0,secondary,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,secondary,observed
+released_33m,33M 4 layers,pdf,printed,reasoning,9,6,pdf,8,9,9,0,secondary,observed
+released_33m,33M 4 layers,pdf,full,reasoning,9,0,,2,9,9,0,secondary,observed
+released_33m,33M 4 layers,pdf,word_cut,reasoning,9,4,,6,9,9,0,secondary,observed
+released_33m,33M 4 layers,pdf,punctuation-based cut,reasoning,9,4,,6,9,9,0,secondary,observed
+released_33m,33M 4 layers,ascii,printed,reasoning,9,5,ascii,7,9,9,0,secondary,observed
+released_33m,33M 4 layers,ascii,full,reasoning,9,0,,2,9,9,0,secondary,observed
+released_33m,33M 4 layers,ascii,word_cut,reasoning,9,4,,6,9,9,0,secondary,observed
+released_33m,33M 4 layers,ascii,punctuation-based cut,reasoning,9,4,,6,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,printed,all,24,3,pdf,4,24,24,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,full,all,24,0,,1,24,24,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,word_cut,all,24,1,,2,24,24,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,all,24,2,,3,24,24,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,printed,all,24,2,ascii,3,24,24,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,full,all,24,0,,1,24,24,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,word_cut,all,24,3,,4,24,24,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,all,24,4,,5,24,24,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,printed,context_tracking,6,1,pdf,1,6,6,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,printed,factual,9,1,pdf,2,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,full,factual,9,0,,1,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,word_cut,factual,9,0,,1,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,factual,9,1,,2,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,printed,factual,9,1,ascii,2,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,full,factual,9,0,,1,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,word_cut,factual,9,2,,3,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,factual,9,3,,4,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,printed,reasoning,9,1,pdf,1,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,word_cut,reasoning,9,1,,1,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,1,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,printed,reasoning,9,1,ascii,1,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,word_cut,reasoning,9,1,,1,9,9,0,secondary,observed
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,reasoning,9,1,,1,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,printed,all,24,6,pdf,13,24,24,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,full,all,24,0,,7,24,24,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,word_cut,all,24,1,,8,24,24,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,all,24,1,,8,24,24,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,printed,all,24,6,ascii,13,24,24,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,full,all,24,0,,7,24,24,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,word_cut,all,24,2,,9,24,24,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,all,24,4,,11,24,24,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,printed,context_tracking,6,2,pdf,3,6,6,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,full,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,printed,context_tracking,6,1,ascii,3,6,6,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,full,context_tracking,6,0,,2,6,6,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,word_cut,context_tracking,6,0,,2,6,6,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,2,6,6,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,printed,factual,9,0,pdf,4,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,full,factual,9,0,,4,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,word_cut,factual,9,0,,4,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,factual,9,1,,5,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,printed,factual,9,0,ascii,4,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,full,factual,9,0,,4,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,word_cut,factual,9,0,,4,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,printed,reasoning,9,4,pdf,6,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,full,reasoning,9,0,,2,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,word_cut,reasoning,9,1,,3,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,2,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,printed,reasoning,9,5,ascii,6,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,full,reasoning,9,0,,1,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,word_cut,reasoning,9,2,,3,9,9,0,secondary,observed
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,secondary,observed
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,all,24,7,pdf,7,24,24,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,full,all,24,0,,0,24,24,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,all,24,4,,4,24,24,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,all,24,9,,9,24,24,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,all,24,7,ascii,8,24,24,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,full,all,24,0,,1,24,24,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,all,24,6,,7,24,24,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,all,24,11,,12,24,24,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,context_tracking,6,3,pdf,3,6,6,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,context_tracking,6,2,,2,6,6,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,context_tracking,6,4,,4,6,6,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,context_tracking,6,3,ascii,3,6,6,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,context_tracking,6,3,,3,6,6,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,context_tracking,6,5,,5,6,6,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,factual,9,2,pdf,2,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,full,factual,9,0,,0,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,factual,9,1,,1,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,factual,9,3,,3,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,factual,9,2,ascii,3,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,full,factual,9,0,,1,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,factual,9,2,,3,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,factual,9,3,,4,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,reasoning,9,2,pdf,2,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,reasoning,9,2,,2,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,reasoning,9,2,ascii,2,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,printed,all,24,5,pdf,6,24,24,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,full,all,24,0,,1,24,24,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,word_cut,all,24,2,,3,24,24,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,all,24,2,,3,24,24,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,printed,all,24,5,ascii,6,24,24,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,full,all,24,0,,1,24,24,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,word_cut,all,24,1,,2,24,24,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,all,24,1,,2,24,24,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,printed,factual,9,3,pdf,4,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,full,factual,9,0,,1,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,word_cut,factual,9,1,,2,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,factual,9,1,,2,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,printed,factual,9,3,ascii,4,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,full,factual,9,0,,1,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,word_cut,factual,9,1,,2,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,factual,9,1,,2,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,printed,reasoning,9,2,pdf,2,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,word_cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,printed,reasoning,9,2,ascii,2,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,word_cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,printed,all,24,0,pdf,0,24,24,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,full,all,24,0,,0,24,24,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,word_cut,all,24,1,,1,24,24,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,punctuation-based cut,all,24,1,,1,24,24,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,printed,all,24,0,ascii,0,24,24,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,full,all,24,0,,0,24,24,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,word_cut,all,24,1,,1,24,24,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,punctuation-based cut,all,24,1,,1,24,24,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,printed,factual,9,0,pdf,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,full,factual,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,word_cut,factual,9,1,,1,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,punctuation-based cut,factual,9,1,,1,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,printed,factual,9,0,ascii,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,full,factual,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,word_cut,factual,9,1,,1,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,punctuation-based cut,factual,9,1,,1,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,printed,reasoning,9,0,pdf,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,word_cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,printed,reasoning,9,0,ascii,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,word_cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_1m,1M 8 layers,ascii,punctuation-based cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,printed,all,24,6,pdf,15,24,24,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,full,all,24,0,,9,24,24,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,word_cut,all,24,1,,10,24,24,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,punctuation-based cut,all,24,2,,11,24,24,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,printed,all,24,6,ascii,15,24,24,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,full,all,24,0,,9,24,24,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,word_cut,all,24,-1,,8,24,24,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,punctuation-based cut,all,24,4,,13,24,24,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,printed,context_tracking,6,3,pdf,5,6,6,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,full,context_tracking,6,0,,2,6,6,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,word_cut,context_tracking,6,1,,3,6,6,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,2,6,6,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,printed,context_tracking,6,2,ascii,5,6,6,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,full,context_tracking,6,0,,3,6,6,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,word_cut,context_tracking,6,1,,4,6,6,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,punctuation-based cut,context_tracking,6,1,,4,6,6,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,printed,factual,9,0,pdf,4,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,full,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,word_cut,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,punctuation-based cut,factual,9,1,,5,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,printed,factual,9,-2,ascii,4,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,full,factual,9,0,,6,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,word_cut,factual,9,-3,,3,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,punctuation-based cut,factual,9,0,,6,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,printed,reasoning,9,3,pdf,6,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,full,reasoning,9,0,,3,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,word_cut,reasoning,9,0,,3,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,4,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,printed,reasoning,9,6,ascii,6,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,word_cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_lower
+released_28m,28M 8 layers,ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,printed,all,24,9,pdf,13,24,24,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,full,all,24,0,,4,24,24,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,word_cut,all,24,3,,7,24,24,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,all,24,6,,10,24,24,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,printed,all,24,8,ascii,13,24,24,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,full,all,24,0,,5,24,24,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,word_cut,all,24,3,,8,24,24,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,all,24,5,,10,24,24,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,printed,context_tracking,6,1,pdf,2,6,6,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,printed,context_tracking,6,1,ascii,2,6,6,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,word_cut,context_tracking,6,1,,2,6,6,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,printed,factual,9,4,pdf,7,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,full,factual,9,0,,3,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,word_cut,factual,9,0,,3,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,factual,9,1,,4,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,printed,factual,9,3,ascii,7,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,full,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,word_cut,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,printed,reasoning,9,4,pdf,4,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,word_cut,reasoning,9,3,,3,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,reasoning,9,5,,5,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,printed,reasoning,9,4,ascii,4,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,word_cut,reasoning,9,2,,2,9,9,0,final_panel,disputed_lower
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,reasoning,9,3,,3,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,printed,all,24,15,pdf,21,24,24,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,full,all,24,0,,6,24,24,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,word_cut,all,24,6,,12,24,24,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,punctuation-based cut,all,24,7,,13,24,24,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,printed,all,24,12,ascii,20,24,24,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,full,all,24,0,,8,24,24,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,word_cut,all,24,5,,13,24,24,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,punctuation-based cut,all,24,9,,17,24,24,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,printed,context_tracking,6,5,pdf,6,6,6,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,word_cut,context_tracking,6,1,,2,6,6,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,punctuation-based cut,context_tracking,6,2,,3,6,6,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,printed,context_tracking,6,4,ascii,6,6,6,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,full,context_tracking,6,0,,2,6,6,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,word_cut,context_tracking,6,1,,3,6,6,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,punctuation-based cut,context_tracking,6,3,,5,6,6,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,printed,factual,9,6,pdf,9,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,full,factual,9,0,,3,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,word_cut,factual,9,1,,4,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,punctuation-based cut,factual,9,1,,4,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,printed,factual,9,4,ascii,8,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,full,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,word_cut,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,printed,reasoning,9,4,pdf,6,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,full,reasoning,9,0,,2,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,word_cut,reasoning,9,4,,6,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,pdf,punctuation-based cut,reasoning,9,4,,6,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,printed,reasoning,9,4,ascii,6,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,full,reasoning,9,0,,2,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,word_cut,reasoning,9,4,,6,9,9,0,final_panel,disputed_lower
+released_33m,33M 4 layers,ascii,punctuation-based cut,reasoning,9,4,,6,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,printed,all,24,2,pdf,3,24,24,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,full,all,24,0,,1,24,24,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,word_cut,all,24,0,,1,24,24,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,all,24,2,,3,24,24,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,printed,all,24,2,ascii,3,24,24,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,full,all,24,0,,1,24,24,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,word_cut,all,24,2,,3,24,24,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,all,24,4,,5,24,24,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,printed,factual,9,1,pdf,2,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,full,factual,9,0,,1,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,word_cut,factual,9,0,,1,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,factual,9,1,,2,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,printed,factual,9,1,ascii,2,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,full,factual,9,0,,1,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,word_cut,factual,9,2,,3,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,factual,9,3,,4,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,printed,reasoning,9,1,pdf,1,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,word_cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,printed,reasoning,9,1,ascii,1,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,word_cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_lower
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,printed,all,24,6,pdf,12,24,24,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,full,all,24,0,,6,24,24,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,word_cut,all,24,2,,8,24,24,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,all,24,2,,8,24,24,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,printed,all,24,5,ascii,12,24,24,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,full,all,24,0,,7,24,24,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,word_cut,all,24,2,,9,24,24,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,all,24,4,,11,24,24,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,printed,context_tracking,6,1,pdf,2,6,6,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,printed,context_tracking,6,0,ascii,2,6,6,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,full,context_tracking,6,0,,2,6,6,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,word_cut,context_tracking,6,0,,2,6,6,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,2,6,6,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,printed,factual,9,0,pdf,4,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,full,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,word_cut,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,factual,9,1,,5,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,printed,factual,9,0,ascii,4,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,full,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,word_cut,factual,9,0,,4,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,printed,reasoning,9,5,pdf,6,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,full,reasoning,9,0,,1,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,word_cut,reasoning,9,2,,3,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,2,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,printed,reasoning,9,5,ascii,6,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,full,reasoning,9,0,,1,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,word_cut,reasoning,9,2,,3,9,9,0,final_panel,disputed_lower
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,final_panel,disputed_lower
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,all,24,7,pdf,8,24,24,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,full,all,24,0,,1,24,24,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,all,24,9,,10,24,24,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,all,24,9,,10,24,24,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,all,24,5,ascii,8,24,24,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,full,all,24,0,,3,24,24,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,all,24,9,,12,24,24,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,all,24,10,,13,24,24,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,context_tracking,6,2,pdf,3,6,6,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,context_tracking,6,1,,2,6,6,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,context_tracking,6,3,,4,6,6,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,context_tracking,6,2,ascii,3,6,6,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,context_tracking,6,2,,3,6,6,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,context_tracking,6,4,,5,6,6,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,factual,9,3,pdf,3,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,full,factual,9,0,,0,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,factual,9,2,,2,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,factual,9,3,,3,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,factual,9,1,ascii,3,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,full,factual,9,0,,2,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,factual,9,1,,3,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,factual,9,2,,4,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,printed,reasoning,9,2,pdf,2,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,word_cut,reasoning,9,6,,6,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),pdf,punctuation-based cut,reasoning,9,3,,3,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,printed,reasoning,9,2,ascii,2,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,word_cut,reasoning,9,6,,6,9,9,0,final_panel,disputed_higher
+gpt2_xl,GPT2-XL (1.5B),ascii,punctuation-based cut,reasoning,9,4,,4,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,printed,all,24,5,pdf,7,24,24,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,full,all,24,0,,2,24,24,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,word_cut,all,24,1,,3,24,24,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,all,24,2,,4,24,24,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,printed,all,24,5,ascii,7,24,24,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,full,all,24,0,,2,24,24,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,word_cut,all,24,0,,2,24,24,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,all,24,1,,3,24,24,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,printed,factual,9,2,pdf,4,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,full,factual,9,0,,2,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,word_cut,factual,9,0,,2,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,factual,9,0,,2,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,printed,factual,9,2,ascii,4,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,full,factual,9,0,,2,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,word_cut,factual,9,0,,2,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,factual,9,0,,2,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,printed,reasoning,9,3,pdf,3,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,word_cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,pdf,punctuation-based cut,reasoning,9,2,,2,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,printed,reasoning,9,3,ascii,3,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,word_cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1layer_21m,21M 1 layer,ascii,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,printed,all,24,0,pdf,0,24,24,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,full,all,24,0,,0,24,24,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,word_cut,all,24,1,,1,24,24,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,punctuation-based cut,all,24,1,,1,24,24,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,printed,all,24,1,ascii,1,24,24,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,full,all,24,0,,0,24,24,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,word_cut,all,24,1,,1,24,24,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,punctuation-based cut,all,24,1,,1,24,24,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,printed,context_tracking,6,0,pdf,0,6,6,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,printed,context_tracking,6,1,ascii,1,6,6,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,printed,factual,9,0,pdf,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,full,factual,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,word_cut,factual,9,1,,1,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,punctuation-based cut,factual,9,1,,1,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,printed,factual,9,0,ascii,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,full,factual,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,word_cut,factual,9,1,,1,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,punctuation-based cut,factual,9,1,,1,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,printed,reasoning,9,0,pdf,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,word_cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,printed,reasoning,9,0,ascii,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,word_cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_1m,1M 8 layers,ascii,punctuation-based cut,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,printed,all,24,5,pdf,16,24,24,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,full,all,24,0,,11,24,24,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,word_cut,all,24,1,,12,24,24,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,punctuation-based cut,all,24,0,,11,24,24,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,printed,all,24,6,ascii,16,24,24,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,full,all,24,0,,10,24,24,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,word_cut,all,24,3,,13,24,24,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,punctuation-based cut,all,24,3,,13,24,24,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,printed,context_tracking,6,3,pdf,5,6,6,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,full,context_tracking,6,0,,2,6,6,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,word_cut,context_tracking,6,1,,3,6,6,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,2,6,6,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,printed,context_tracking,6,2,ascii,5,6,6,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,full,context_tracking,6,0,,3,6,6,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,word_cut,context_tracking,6,1,,4,6,6,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,punctuation-based cut,context_tracking,6,1,,4,6,6,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,printed,factual,9,0,pdf,5,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,full,factual,9,0,,5,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,word_cut,factual,9,0,,5,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,punctuation-based cut,factual,9,0,,5,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,printed,factual,9,-1,ascii,5,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,full,factual,9,0,,6,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,word_cut,factual,9,0,,6,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,punctuation-based cut,factual,9,0,,6,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,printed,reasoning,9,2,pdf,6,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,full,reasoning,9,0,,4,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,word_cut,reasoning,9,0,,4,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,4,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,printed,reasoning,9,5,ascii,6,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,full,reasoning,9,0,,1,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,word_cut,reasoning,9,2,,3,9,9,0,final_panel,disputed_higher
+released_28m,28M 8 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,printed,all,24,7,pdf,13,24,24,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,full,all,24,0,,6,24,24,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,word_cut,all,24,4,,10,24,24,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,all,24,4,,10,24,24,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,printed,all,24,5,ascii,13,24,24,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,full,all,24,0,,8,24,24,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,word_cut,all,24,5,,13,24,24,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,all,24,2,,10,24,24,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,printed,context_tracking,6,1,pdf,2,6,6,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,printed,context_tracking,6,1,ascii,2,6,6,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,word_cut,context_tracking,6,1,,2,6,6,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,printed,factual,9,3,pdf,7,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,full,factual,9,0,,4,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,word_cut,factual,9,0,,4,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,factual,9,0,,4,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,printed,factual,9,1,ascii,7,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,full,factual,9,0,,6,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,word_cut,factual,9,1,,7,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,factual,9,0,,6,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,printed,reasoning,9,3,pdf,4,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,full,reasoning,9,0,,1,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,word_cut,reasoning,9,4,,5,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,pdf,punctuation-based cut,reasoning,9,4,,5,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,printed,reasoning,9,3,ascii,4,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,full,reasoning,9,0,,1,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,word_cut,reasoning,9,3,,4,9,9,0,final_panel,disputed_higher
+released_2layers_33m,33M 2 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,printed,all,24,17,pdf,23,24,24,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,full,all,24,0,,6,24,24,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,word_cut,all,24,10,,16,24,24,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,punctuation-based cut,all,24,8,,14,24,24,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,printed,all,24,13,ascii,22,24,24,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,full,all,24,0,,9,24,24,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,word_cut,all,24,8,,17,24,24,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,punctuation-based cut,all,24,9,,18,24,24,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,printed,context_tracking,6,5,pdf,6,6,6,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,word_cut,context_tracking,6,3,,4,6,6,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,punctuation-based cut,context_tracking,6,2,,3,6,6,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,printed,context_tracking,6,4,ascii,6,6,6,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,full,context_tracking,6,0,,2,6,6,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,word_cut,context_tracking,6,2,,4,6,6,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,punctuation-based cut,context_tracking,6,3,,5,6,6,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,printed,factual,9,6,pdf,9,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,full,factual,9,0,,3,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,word_cut,factual,9,3,,6,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,punctuation-based cut,factual,9,2,,5,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,printed,factual,9,4,ascii,9,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,full,factual,9,0,,5,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,word_cut,factual,9,2,,7,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,punctuation-based cut,factual,9,2,,7,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,printed,reasoning,9,6,pdf,8,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,full,reasoning,9,0,,2,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,word_cut,reasoning,9,4,,6,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,pdf,punctuation-based cut,reasoning,9,4,,6,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,printed,reasoning,9,5,ascii,7,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,full,reasoning,9,0,,2,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,word_cut,reasoning,9,4,,6,9,9,0,final_panel,disputed_higher
+released_33m,33M 4 layers,ascii,punctuation-based cut,reasoning,9,4,,6,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,printed,all,24,4,pdf,5,24,24,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,full,all,24,0,,1,24,24,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,word_cut,all,24,2,,3,24,24,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,all,24,2,,3,24,24,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,printed,all,24,3,ascii,4,24,24,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,full,all,24,0,,1,24,24,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,word_cut,all,24,5,,6,24,24,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,all,24,4,,5,24,24,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,printed,context_tracking,6,1,pdf,1,6,6,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,printed,context_tracking,6,0,ascii,0,6,6,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,full,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,word_cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,context_tracking,6,0,,0,6,6,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,printed,factual,9,1,pdf,2,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,full,factual,9,0,,1,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,word_cut,factual,9,1,,2,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,factual,9,1,,2,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,printed,factual,9,1,ascii,2,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,full,factual,9,0,,1,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,word_cut,factual,9,3,,4,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,factual,9,3,,4,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,printed,reasoning,9,2,pdf,2,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,word_cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,pdf,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,printed,reasoning,9,2,ascii,2,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,full,reasoning,9,0,,0,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,word_cut,reasoning,9,2,,2,9,9,0,final_panel,disputed_higher
+released_3m,2.5M 8 layers,ascii,punctuation-based cut,reasoning,9,1,,1,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,printed,all,24,7,pdf,14,24,24,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,full,all,24,0,,7,24,24,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,word_cut,all,24,2,,9,24,24,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,all,24,1,,8,24,24,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,printed,all,24,7,ascii,14,24,24,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,full,all,24,0,,7,24,24,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,word_cut,all,24,3,,10,24,24,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,all,24,5,,12,24,24,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,printed,context_tracking,6,2,pdf,3,6,6,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,full,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,word_cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,context_tracking,6,0,,1,6,6,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,printed,context_tracking,6,1,ascii,3,6,6,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,full,context_tracking,6,0,,2,6,6,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,word_cut,context_tracking,6,0,,2,6,6,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,context_tracking,6,1,,3,6,6,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,printed,factual,9,1,pdf,5,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,full,factual,9,0,,4,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,word_cut,factual,9,0,,4,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,factual,9,1,,5,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,printed,factual,9,1,ascii,5,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,full,factual,9,0,,4,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,word_cut,factual,9,0,,4,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,factual,9,2,,6,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,printed,reasoning,9,4,pdf,6,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,full,reasoning,9,0,,2,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,word_cut,reasoning,9,2,,4,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,pdf,punctuation-based cut,reasoning,9,0,,2,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,printed,reasoning,9,5,ascii,6,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,full,reasoning,9,0,,1,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,word_cut,reasoning,9,3,,4,9,9,0,final_panel,disputed_higher
+released_8m,8.3M 8 layers,ascii,punctuation-based cut,reasoning,9,2,,3,9,9,0,final_panel,disputed_higher

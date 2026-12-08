@@ -1,0 +1,4 @@
+val_id,train_id,jaccard,val_words,train_words,val_shingles,train_shingles,val_text,train_text
+val-00009884,train-01092699,0.6666666666666666,13,10,9,6,"Once upon a time, there was a boy named Timmy. Timmy loved to
+","Once upon a time, there was a boy named Timmy.
+"

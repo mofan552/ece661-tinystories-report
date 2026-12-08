@@ -1,0 +1,16 @@
+current released_1m
+current released_3m
+current released_8m
+current released_28m
+current released_33m
+current released_1layer_21m
+current released_2layers_33m
+current gpt2_xl
+y2023 released_1m
+y2023 released_3m
+y2023 released_8m
+y2023 released_28m
+y2023 released_33m
+y2023 released_1layer_21m
+y2023 released_2layers_33m
+y2023 gpt2_xl

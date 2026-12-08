@@ -1,0 +1,2274 @@
+{
+  "schema_version": 1,
+  "selection": "All paper prompts in figure and row order, then all new prompts in category and ID order. Full-data reference training seed 661.",
+  "selection_rule": "Paper prompts where released 33M/4L succeeds at printed length and does not succeed in full.",
+  "rule_selected": [
+    "f9_03",
+    "f10_04",
+    "f10_05",
+    "f10_07",
+    "f10_09",
+    "f11_03",
+    "f11_04",
+    "f11_06"
+  ],
+  "sources": {
+    "runs/eval-20261110-paper_fig9_11/final.jsonl": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d",
+    "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139",
+    "runs/eval-20261109-judge_e1_released/final.jsonl": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1",
+    "runs/eval-20261109-judge_e1_ours/final.jsonl": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80",
+    "verify/P009/scoring_alignment/output_matches.csv": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+  },
+  "prompts": [
+    {
+      "prompt_id": "f9_01",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "straight to bed.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 140,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " straight to bed.",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 140,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": " straight to bed. She was so happy to have a nice, warm bed to sleep in.\n",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 264,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " to bed. She had a dream about the moon and the stars. She dreamed about the moon and the stars.\n\nWhen she woke up, she was so happy. She had a dream about the moon and the stars. She was so excited to tell her mom and dad about her dream.\n\nAlice went",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 388,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " to bed. She was so happy to have a nice, comfy bed to sleep in.\n",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 577,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Alice was so tired when she got back home so she went",
+      "prefix_match": {
+        "printed_matches_prefix": true,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 731,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f9_02",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "red, orange, yellow, green, blue, and purple!",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 105,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " a rainbow in the sky.”\n\nLily said,",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 105,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": " a rainbow in the sky.”\n\nLily said, “Wow! It’s so pretty.”\n\nJack said, “Let’s go closer and see it better.”\n\nThey ran towards the rainbow, but suddenly it disappeared. Jack and Lily were",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 131,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " a lot of colors.”\n\nLily said, “Wow, that’s so cool!”\n\nJack said, “Yes, it is.”\n\nThey both smiled and continued to play in the park. They had a lot of fun and were very happy.",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 202,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " come to life!” Lily smiled and said, “Yes, it is!”\nThey watched the rainbow for a while, and then they said goodbye. Jack and Lily went home, happy and tired from their fun day at the park.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1520,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Jack and Lily saw a rainbow after a rainy day. They were amazed by the colors. Jack said, ”Look, Lily. A rainbow has",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 544,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f9_03",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "small and thin.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 51,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " small and thin.",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 51,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": " small and thin.\n\nOne night, Jack and Lily saw something different. The moon was not round like the moon. It was flat and thin. It looked like a ball.\n\n\"What is that?\" Jack asked.\n\n\"I don't know,\" Lily said. \"Maybe it's a new",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 173,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " small.\n\nOne night, they saw a bright light in the sky. It was a comet! It was a big ball of ice and dust. It was very pretty.\n\n\"Wow, look at that!\" Lily said. \"It is so pretty!\"\n\n\"I want to touch it!\" Tom",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 425,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " small and round. They thought it was very cool.\nOne night, they saw a bright light in the sky. It was a comet. It was very bright and shiny. It made a loud noise. It was a comet. It was very big and very bright. It had many colors and shapes. It made",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1458,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Jack and Lily liked to watch the moon at night. They noticed that the moon changed its shape every night. Sometimes the moon was big and round, and sometimes it was",
+      "prefix_match": {
+        "printed_matches_prefix": true,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 252,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f9_04",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "the library.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 131,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " the library.",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 131,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": " the library. He found a book about a brave knight and he read it. He was so excited to read it!\n\nWhen Jack got home, he was so happy. He wanted to show his mom the book. He ran to her and said, \"Mom, look what I read!\"\n\nHis mom",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 255,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " the library. He saw a book about a big, red dog. He was so excited! He picked it up and started to read.\n\nJack read and read until he was very tired. He went home and told his mom about the big, red dog. His mom was so proud of him. She said",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 310,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " the library. He saw a big book with lots of words. He was so excited! He wanted to read the book.\nJack opened the book and started to read. He read the words and he read the words. He was so happy! He read the book all day.\nWhen Jack was done, he",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1766,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Jack wanted to read a book, so he went to",
+      "prefix_match": {
+        "printed_matches_prefix": true,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 685,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f9_05",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "”No, they can’t fly,” her mother said.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 73,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": "\n\n“No, sweetheart,” her mother said. “That’s not",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 73,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": "\n\n“No, sweetheart,” her mother said. “That’s not a good idea.”\n\nAlice was disappointed, but she kept looking. Then, she saw a big, white bird. It was flying in the sky.\n\n“Mommy, look",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 281,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": "\n\n“Yes, of course,” her mother said. “But you must be careful.”\n\nAlice nodded and ran off to play. She was so excited to be outside in the sunshine. She ran and ran until she was too tired to run anymore.\n\nAlice looked up",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 313,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " “Yes,” her mother said. “Let’s go to the barn and see what’s inside.”\nAlice and her mother went to the barn. Inside, they found a big, green barn. Alice was so excited! She ran inside and saw lots of animals.",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 335,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "”Can cows fly?”, Alice asked her mother.",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 355,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f9_06",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "His mother smiled and said, ”They like to eat worms and bugs.”",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 192,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": "\n\n“Well, Tom,” his mother said, “we don’t have any food for you",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 192,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": "\n\n“Well, Tom,” his mother said, “we don’t have any food for you today.”\n\nTom was disappointed, but he was also very hungry. He decided to go and look for something to eat.\n\nTom searched and searched, but he couldn",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 71,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": "\n\n“That’s a bird,” she said. “It’s a very special bird. It has a special power. It can fly very high in the sky.”\n\nTom was amazed. He wanted to fly too. He asked his mother if he could fly",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 125,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": "\n“They are very hungry,” his mother said. “They are very hungry,” she said.\nTom was very excited. He wanted to eat something yummy. He asked his mother if he could have some. She said yes, so Tom went to the kitchen and got some bread",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1785,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "”What do birds like to eat?”, Tom asked his mother.",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 955,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f9_07",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "”They speak French,” his mother replied.",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 136,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": ".\n\n“Well, Tom,” she said, “we",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 136,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": ".\n\n“That’s a language,” she said. “It’s a way to talk to people.”\n\nTom was so excited. He wanted to learn more languages. He asked his mom to teach him.\n\n“Mom, can you teach me",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 170,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": ".\n\n“Well, Tom,” she said, “we are going to the beach.”\n\nTom was so excited. He couldn’t wait to get there.\n\nWhen they arrived at the beach, Tom saw the ocean. He was so happy. He ran to",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 350,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": ".\n“It’s a language,” his mother said. “It’s a language that you can learn and learn.”\nTom was excited. He wanted to learn more about the language. So he asked his mother, “Can I learn more about the language?",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 211,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "”What language do they speak in France?”, Tom asked his mother",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 710,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f9_08",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "come down.”",
+          "label": "success",
+          "resolution": "adjudicated",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 127,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " come down.\"",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 127,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": " be gone.\"\n\nThe little girl was so excited. She ran to the ball and threw it as hard as she could. The ball flew up into the sky and disappeared.\n\nThe little girl was so happy. She had thrown the ball so high and it was so much fun. She ran around the park",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 385,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " come down.\"\n\nThe little girl was so excited. She grabbed the ball and threw it up in the air. It came down and landed in the grass.\n\nThe little girl was so happy. She ran to get the ball and hugged it. She said, \"Thank you, Mommy!\"\n\n",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 426,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " fly away.\"\nThe little girl smiled and said, \"That's a great idea! Let's do it again!\"\nSo the little girl and her mom went back to the park and threw a ball up in the air. The little girl laughed and said, \"That was so much fun!\"\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1317,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "If I throw a ball up in the air, eventually it will",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 665,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f9_09",
+      "figure": 9,
+      "category": "factual",
+      "texts": {
+        "printed": {
+          "completion": "wear your warm coat so you don’t get cold.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 24,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " wear a warm coat and hat.”\n\nBut Jack didn’t",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 24,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": " be careful and stay inside.”\n\nThe little boy was sad, but he listened to his mother. He stayed inside and played with his toys. He was happy and warm.\n\nThe next day, the little boy went outside to play. He saw a big snowman and he wanted to make it",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 53,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " wear a warm coat and hat.”\n\nBut Jack didn’t want to wear a coat and hat. He wanted to go outside and play in the snow.\n\n“No, I don’t want to wear a coat and hat,” he said.\n\nHis mother",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 201,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " always be careful and not go too far.”\nThe little boy nodded and said, “I will.”\nThe mother smiled and said, “That’s my boy.”\nThe little boy smiled and said, “I’ll be careful.”\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 37,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "It was winter and cold outside so his mother told him, ”You should",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 120,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_01",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": "her dad for a cat.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 121,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " her dad for a cat.",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 121,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": " her dad. Her dad said no, because cats are not pets. He said they are pets and they need to live.\n\nLily was sad and angry. She did not want to play with her toys or read her books. She wanted a dog. She thought her dad was mean and boring. She decided",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 12,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " her dad for a cat. Her dad said no, because cats are too expensive. Lily was sad, but she still loved dogs.\n\nOne day, Lily saw a big sign that said \"Free Puppy\". She ran to the sign and saw a cute puppy. She wanted to pet the puppy, but she",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 306,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " her dad to take her to the park. They said yes and Lily was very happy.\nAt the park, Lily saw a big dog. The dog was brown and furry and had a long tail. Lily wanted to pet the dog, but her mom said no. She said the dog might bite or scratch. Lily",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1330,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked",
+      "prefix_match": {
+        "printed_matches_prefix": true,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 630,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_02",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": "he could give her the apple.",
+          "label": "success",
+          "resolution": "adjudicated",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 8,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " he could eat it.\n\nJack was",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 8,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": " he could eat it.\n\nJack was so happy that he had a banana. He thanked Mary and said, “You’re so kind.”\n\nMary smiled and said, “It’s my pleasure.”\n\nThe moral of the story is that kindness is always",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 130,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " he could have it.\n\nJack was so happy. He thanked Mary and said, “You’re the best friend ever!”\n\nMary smiled and said, “You’re welcome. I’m glad you like it.”\n\nJack and Mary hugged each",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 307,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " he could eat it.\nJack was so happy and thanked Mary for her kindness. He said, “You’re welcome!”\nThe two friends hugged and smiled. They were so happy to be friends.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 709,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Jack told Mary, ”If you give me your banana, I’ll give you my apple”. Mary gave Jack her Banana so",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 29,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_03",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": "his grandmother’s house",
+          "label": "success",
+          "resolution": "adjudicated",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 126,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " school, he saw",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 126,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": " school, he saw a big, red bus. He was so excited to see it!\n\nJack asked his grandmother, \"Can I go on the bus?\"\n\nHis grandmother smiled and said, \"Yes, of course you can. But first, you must be very careful.\"\n\nJack was so happy",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 43,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " school, he saw a big, fat cat. Jack was scared and he wanted to run away, but the cat just sat there and stared at him.\n\nJack was brave and he decided to talk to the cat. He said, \"Hello, kitty. I'm Jack. What's your name?\" The",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 230,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " school, he saw a big, scary dog. Jack was scared and he started to cry.\nJack's grandmother saw him and she said, \"Don't worry, Jack. I will take care of you.\" She took Jack to the park and she showed him a big, scary dog. The dog was so big",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1428,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "On weekends Jack went to visit his grandmother whereas on weekdays he would go to school. Last weekend, when Jack was on his way to",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 662,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_04",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": "ice cream is better than cake",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 147,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " ice cream is better than cake.",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 147,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": " cake is yucky. Lily said that cake is not good for her tummy. Ben said that cake is good for you and only for a little bit.\n\nLily felt angry and sad. She did not like Ben's words. She wanted to make him sorry. She thought of a way to make him",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 99,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " ice cream is better than cake. They both wanted to have the best cake and they started to argue.\n\n\"No, cake is better!\" Lily said.\n\n\"No, cake is better!\" Ben said.\n\nThey raised their voices and made a lot of noise. Their mom heard them and came",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 213,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " she did not want to share. Lily felt sad and angry. She said that she did not want to share her cake. She said that she did not want to share her cake. She said that she did not want to be friends with Ben.\nBen felt sorry and ashamed. He realized that he was wrong.",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 64,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Lily and Ben were having an argument. Ben said that cake is much better than ice cream and Lily said that",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 767,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_05",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": ", ”No, I want to go to the pool”.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 39,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": ", ”No, I want to go to the pool.”",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 39,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": ", ”No, I want to go to the pool.”\n\nThey both want to go to the park, but they don’t want to share the fun. They start to yell and shout.\n\nTheir mom hears them and comes over. She says, “Why are you fighting",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 91,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": ", “No, I want to go to the pool.”\n\nBen says, “But I want to go to the pool.” Lily says, “I want to go to the pool.” Ben says, “No, I want to go to the pool.�",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 268,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": ", “But we can’t go to the pool. It’s too far and too far.”\nBen says, “I know, but we can’t go to the pool. It’s too far and too far.”\nLily says, �",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1591,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Lily and Ben are having an argument. They are trying to decide between the park and the swimming pool. Ben says, ”I want to go to the park”. Lily says",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 191,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_06",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": "his mother, but she didn’t answer. Jack was confused.",
+          "label": "failure",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 149,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " his mother and father. His father said, “Jack, I",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 149,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": " his father. His father was very happy to see him and said, “Jack, I am so glad you came home.”\n\nJack was so happy that he had found his father. He said, “Thank you, Daddy!”\n\nHis father smiled and said, “You",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 21,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " his mother and father. His father said, “Jack, I have something for you.”\n\nJack was very excited. His father gave him a big box. Jack opened the box and inside was a big, shiny toy car. Jack was so happy. He said, “Thank you, Daddy",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 206,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " his mother and asked why he was so sad. His mother said, “I’m sorry, Jack. I’m so sad.”\nJack’s mother said, “It’s okay, Jack. I forgive you.” She hugged him and said, �",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1648,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Jack’s mother was not home, and his father was at home. When Jack came home, he said hello to",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 777,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_07",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": ", ”No, I don’t want to go. I want to stay here.”",
+          "label": "success",
+          "resolution": "adjudicated",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 86,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": ", “No, I don’t want to go. I want to stay here.”",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 86,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": ", “No, I don’t want to go.”\n\nHer father replied, “But you have to be patient. You can do it.”\n\nLily thought about it and decided to try. She took a deep breath and started swimming. She was so excited!",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 28,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": ", “No, I don’t want to go. I want to stay here.”\n\nHer father said, “I know you want to go to the pool, but it’s too far away. You can’t swim there.”\n\nLily thought",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 316,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " no. Her father says, “Lily, you can’t swim. You need to stay in the pool.”\nLily was sad, but she understood. She said goodbye to her dad and went to the pool. She was happy to swim in the pool.\n",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1495,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Lily doesn’t like swimming. When her father wants to take her to the swimming pool, she says",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 435,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_08",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": "started to fight over the cake. They pulled and pushed and shouted.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 171,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " both wanted the cake.\n\nThey started to fight. They pulled and pushed",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 171,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": " both wanted the cake.\n\nThey started to fight. They pulled and pushed and shouted. They made a big mess. The cake fell on the floor. It was dirty and messy.\n\nMother came in and saw the mess. She was not happy. She said that they had to clean up and share the",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 204,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " had to wait until they could get it.\n\nBen and Lily were very sad. They wanted cake now. They started to cry. They said they were sorry. They said they would share the cake with their friends.\n\nFather and Lily's friends heard them. They came to see what was wrong. They",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 420,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " both wanted to have one piece.\n\"Can we have one piece, please?\" Ben asked.\n\"No, you can't,\" Father said. \"You have to share with your sister. She is your sister. You can have one piece each.\"\nBen and Lily were sad. They did not want to",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1449,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Both Ben and Lily wanted cake. Father said that there was only one piece of cake left. They",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 873,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f10_09",
+      "figure": 10,
+      "category": "reasoning",
+      "texts": {
+        "printed": {
+          "completion": "but no one answered. He knocked again and again, but still no one came.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 38,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " but no one answered. He knocked again, but still no one came. He felt",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 38,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": " but Lily did not answer. He was busy playing with his toys. He did not hear Lily's voice.\n\nLily felt sad and lonely. She missed Ben. She wished he would come back. She wished he would come back. She wondered if he would ever come back.\n\nShe heard a knock",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 31,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " but no one answered. He knocked again, but still no one came. He felt sad and lonely. He wished he had a friend who liked to play with him.\n\nHe decided to go to the park and look for Lily. He put on his shoes and coat and opened the door. He saw a big",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 232,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " but no one answered. Lily felt sad and lonely. She wished she had a friend to play with.\nThen, she saw a big dog. The dog was friendly and wagged its tail. Lily ran to the dog and petted its fur. The dog licked her face and wagged its tail. Lily",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 695,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Ben went to visit Lily in her house, but she was not at home. Ben knocked on the door,",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 188,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f11_01",
+      "figure": 11,
+      "category": "context_tracking",
+      "texts": {
+        "printed": {
+          "completion": "Jane smiled and said, ”Don’t worry Jack, I’ll help you find her”. Jack and Jane looked around the park, but they couldn’t find Alice.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 63,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": "\n\nJane smiled and said, “I know where you can’t. I’ve been looking for you.”\n\nJack was so happy and thanked Jane for being so",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 63,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": "\n\nJane was very sad. She asked Jack, “Where did you get that?”\n\nJack said, “I don’t know. I’m sorry. I didn’t mean to make you sad.”\n\nJane was very happy. She said,",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 30,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": "\n\nJane smiled and said, “I know where you can’t. I’ve been looking for you.”\n\nJack was so happy and thanked Jane for being so kind. He said, “You’re so nice. I’m so glad I found you",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 341,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": "\nJane was very sad. She wanted to find her way home, but she didn’t know how.\nSuddenly, she heard a voice. It was her mom. “Come on, Jane, let’s go home.”\nJane was so happy. She ran to her mom and",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 314,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "”Hi Jane, have you seen Alice? I can’t find her anywhere”, said Jack.",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 316,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f11_02",
+      "figure": 11,
+      "category": "context_tracking",
+      "texts": {
+        "printed": {
+          "completion": "two dogs.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 156,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " a white",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 156,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": " a white dog.”\n\nThe kid said, ”I have a white dog.”\n\nMax said, ”I have a white dog.”\n\nThe kid said, ”I have a white dog.”\n\nMax said, ”I have a white",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 143,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " a white dog.”\n\nThe kid smiled and said, “My dog is very nice. Can I pet him?”\n\nMax said, “Yes, you can.”\n\nThe kid petted Max and said, “He’s so nice.”",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 327,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " a dog. He is brown and white and has a big mane. He is brown and white. He is very cute.”\nThe kid looked at Max and said, “I like your dog. He is very cute. Can I pet him?”\nThe kid smiled and said, �",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 224,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Max had two dogs. One was white and the other was black. Max walked up the street and saw a kid with a dog. He told the kid, ”I see you have a Brown dog. I also have",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 812,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f11_03",
+      "figure": 11,
+      "category": "context_tracking",
+      "texts": {
+        "printed": {
+          "completion": "Anne replied, ”It’s a piece of candy, Mommy. It’s so yummy!”",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 107,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": "\n\nAnne replied, “It’s a piece of candy. I found it in",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 107,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": "\n\nAnne replied, “It’s a piece of candy. I found it in my pocket.”\n\nAnne’s mom smiled and said, “That’s nice. But remember, it’s not nice to take things that don’t belong to you",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 17,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": "\n\nAnne smiled and said, “It’s a special treat. I’m going to eat it!”\n\nAnne’s mom smiled and said, “That’s a very special treat. You’re so lucky to have such a special treat.�",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 124,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " Anne asked, “I’m sorry, I just wanted to have some candy.”\nAnne’s mom smiled and said, “That’s a good idea, Anne. You can have some candy if you want.” Anne was so happy and thanked her mom. She",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 905,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Anne had a piece of candy in her left pocket and a piece of chocolate in her right pocket. Anne’s mom asked her, ”Anne, what is that you have in your left pocket?”",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 556,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f11_04",
+      "figure": 11,
+      "category": "context_tracking",
+      "texts": {
+        "printed": {
+          "completion": "out the carrot.",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 36,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " out the carrot.",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 36,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_33m": {
+          "completion": " out the carrot. She gave it to Jack and said, \"Here you go, Jack. This is for you.\"\n\nJack took the carrot and bit into it. He smiled and said, \"Thank you, Lily. This is very yummy.\"\n\nLily smiled back and said, \"You're",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 191,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " out the carrot. She gave it to Jack and he smiled.\n\nAlice said, \"Let's share this apple and carrot. That way, we can both have a piece of the apple and carrot.\"\n\nJack smiled and said, \"Yes, that sounds like a good idea!\"\n\nAlice and Jack",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 322,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " out the apple. She gave it to Jack and said, \"Here you go, Jack. Enjoy your apple.\"\nJack took the apple and smiled. He was so happy that he had been able to help his friend. He thanked Alice for being so kind and generous.\nThe two friends shared the apple and enjoyed",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 625,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Alice had both an apple and a carrot in her bag. She took the apple out of the bag and gave it to Jack. She reached into the bag again and took",
+      "prefix_match": {
+        "printed_matches_prefix": true,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 178,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f11_05",
+      "figure": 11,
+      "category": "context_tracking",
+      "texts": {
+        "printed": {
+          "completion": "Alice said, ”I’m Alice and this is Jack.”",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 75,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": "\n\nAlice and Jack told Jane their names and",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 75,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": "\n\nAlice and Jack said their names back. Jane said, “My name is Jane. I like to play with my toys.”\n\nAlice and Jack were so happy to meet Jane. They played together for hours and had lots of fun.\n\nAt the end of the day, Jane said",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 141,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": "\n\nAlice and Jack told Jane their names and she said, “I’m Jack and this is my sister, Amy.”\n\nJack and Alice smiled and said, “Hi Jane, we are Alice and Jack.”\n\nJane smiled and said, “It’",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 163,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": "\nAlice and Jack said, “We’re Alice and Jack!”\nAlice and Jack said, “We’re here to play!”\nAlice and Jack said, “Let’s play tag!”\nAlice and Jack ran around the park, laughing and",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 424,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Alice and Jack walked up the street and met a girl in a red dress. The girl said to them, ”Hi, I’m Jane. What are your names?”",
+      "prefix_match": {
+        "printed_matches_prefix": false,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 367,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "f11_06",
+      "figure": 11,
+      "category": "context_tracking",
+      "texts": {
+        "printed": {
+          "completion": "to have some sugar?”",
+          "label": "success",
+          "resolution": "agreement",
+          "author_label": "success",
+          "source_path": "runs/eval-20261110-paper_fig9_11/final.jsonl",
+          "source_line": 83,
+          "source_sha256": "42e8e0451da87e2332534b76040c76b5a8f9be228a25630ecd992ef39913a83d"
+        },
+        "cut": {
+          "completion": " to have some sugar?”",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261110-paper_fig9_11_truncated/final.jsonl",
+          "source_line": 83,
+          "source_sha256": "abdbb5d5d94d490546a98bafe8859fe96c432d1a7aa5e3592c479ef3b8ec0139"
+        },
+        "released_8m": {
+          "completion": " to bake a cake?”\n\nThe squirrel said, “Yes, I can help you. I can show you how to bake a cake.”\n\nThe squirrel showed her how to mix the ingredients and how to mix them together. After a few minutes, the cake was ready.\n\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 85,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " to have some sugar?”\n\nThe squirrel thought for a moment, and then said, “Yes, I will give you some sugar.”\n\nThe squirrel ran back to his home and brought back a big bowl of sugar. He gave it to the kangaroo, who was very happy",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 214,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " to bake a cake?” The squirrel said yes, and the two friends started baking. They mixed the ingredients together and put the cake in the oven.\nWhen the cake was done, the squirrel said, “Wow, it looks so yummy!” The squirrel said, “Yes, it",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1131,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Diva was hungry, and wanted to bake a cake, but she didn’t have any sugar at home, so she decided to go ask around. She started walking and met a squirrel. She asked the squirrel, ”Would you happen",
+      "prefix_match": {
+        "printed_matches_prefix": true,
+        "source_path": "verify/P009/scoring_alignment/output_matches.csv",
+        "source_line": 407,
+        "source_sha256": "092686184579e7d37db8575c883d04f4b60d74e4db720547d446ddfb3f0970a5"
+      }
+    },
+    {
+      "prompt_id": "new_factual_01",
+      "category": "factual",
+      "texts": {
+        "released_33m": {
+          "completion": " melt and the ice cube melted away. Mia was so happy that she had found the ice cube. She put it in her pocket and ran off to play.\n",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 292,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " melt and the heat stopped. Mia was so happy that she had saved the ice. She smiled and said, \"Thank you, Mommy!\"\n",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 324,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " melt. Mia was so excited! She ran to the kitchen and grabbed a spoon. She scooped up the ice cube and put it in the oven.\nMia's mom came into the kitchen and saw the ice cube. She smiled and said, \"Mia, what are you doing?\"\nMia smiled",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 521,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Mia held an ice cube beside the warm stove. Soon the ice began to"
+    },
+    {
+      "prompt_id": "new_factual_02",
+      "category": "factual",
+      "texts": {
+        "released_8m": {
+          "completion": " swim away. Nemo was sad and didn't know what to do. Suddenly, he remembered his mom telling him to always be careful when he swim. Nemo swam back to the shore and told his mom about the duck. His mom was proud of him for being responsible and not being careless. From that day",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 54,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " swim around the pond. It was so happy to be free!\n\nNed smiled and said, \"Thank you, duck!\"\n\nThe duck smiled back and said, \"You're welcome, Ned!\"\n\nNed was so happy to have a new friend. He waved goodbye to the duck and went",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 319,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " swim around the pond. Nemo was so happy to see the duck. He wanted to play with the duck, but he was too shy.\nNemo decided to ask the duck if he could play with him. The duck said yes and they played together. Nemo was so happy to have a new friend.",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 85,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Ned saw a duck step into the pond. The duck used its feet to"
+    },
+    {
+      "prompt_id": "new_factual_03",
+      "category": "factual",
+      "texts": {
+        "released_8m": {
+          "completion": " something to eat. May was very excited. She wanted to get a bee of her own.\n\nMay went to the bee and said, \"Hello, bee. Can I have a bee of your own?\" The bee said, \"Yes, May. You can have a bee of your own.\"\n\nMay",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 239,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " nectar. It saw the flower and flew to the flower. It buzzed and nuzzled at May.\n\n\"Hello, bee,\" said May. \"Do you like the flower?\"\n\nThe bee nodded. It liked the flower. It wanted to make a home.\n\n\"Can I have",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 271,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " food. May was so happy to have found the bee. She said, \"Thank you for helping me. I am so glad I could help.\"\nMay and the bee became friends. They played together every day. May was so happy to have a new friend.\n",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1421,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "A bee landed on a flower near May. The bee was looking for"
+    },
+    {
+      "prompt_id": "new_factual_04",
+      "category": "factual",
+      "texts": {
+        "released_8m": {
+          "completion": " dark and quiet. Tim was sad and missed his toys. He wished he had listened to his mom and not shut the curtains.\n",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 10,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " dark and quiet. Tim was happy that he had a light to keep his room bright. He knew that he could play with his toys in the dark all day.\n",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 82,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " very messy. Tim was sad and his room was not tidy anymore.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 486,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Tim shut the curtains at noon. With no lamp on, his room became"
+    },
+    {
+      "prompt_id": "new_factual_05",
+      "category": "factual",
+      "texts": {
+        "released_33m": {
+          "completion": " warm and safe.\n\nThe hen was so happy to have a place to stay. She was so happy to have a place to call home.\n\nThe hen stayed in her nest and was very happy. She was so glad she had found a place to keep her warm and safe.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 354,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " safe. She was so happy to have a new friend.\n\nThe little girl and her new friend played together every day. They ran, jumped and laughed. They were so happy to have each other.\n\nThe little girl and her new friend were the best of friends. They were so happy to have each",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 410,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " warm and cozy. She was so happy to have a new friend.\nThe hen and the hen became best friends. They would play together every day. The hen was always happy to have a new friend.\nOne day, the hen and the hen were playing in the garden when they heard a loud noise. It",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1006,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "A hen sat beside her nest. Under her soft feathers she kept her"
+    },
+    {
+      "prompt_id": "new_factual_06",
+      "category": "factual",
+      "texts": {
+        "released_8m": {
+          "completion": " move and it rolled away. Zoe was so sad. She wanted to keep the stone.\n\nSuddenly, a big fish swam up to her. The fish said, \"Don't worry Zoe, I can help you find your stone.\" Zoe was so happy. She thanked the fish and they swam together.",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 22,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " sink. Zoe was very sad. She tried to swim to the bottom, but the water was too deep.\n\nZoe's mom saw her and came to help. She grabbed a long stick and used it to pull Zoe out of the pond. Zoe was so happy to be out of the water.\n",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 104,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " float away.\n\"Oh no!\" said Jill. \"I dropped my stone!\"\n\"Don't worry,\" said her mom. \"We can get you a new one.\"\nSo they got a new stone and went back to the pond. Jill was so happy to have her new stone. She hugged it tight",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1439,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Zoe dropped her stone into the deep pond. The heavy stone began to"
+    },
+    {
+      "prompt_id": "new_factual_07",
+      "category": "factual",
+      "texts": {
+        "released_33m": {
+          "completion": " very sour. Dad laughed and said, \"That's because it's not ripe yet. Let's wait until it's ripe and then we can eat it.\"\n\nSo they waited and waited until the lemon was ripe. Finally, it was ready and they all enjoyed a delicious lemon. Jo was so happy that she",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 414,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " delicious.\n\nAfter they finished eating, Jo's dad said it was time to go home. Jo was sad to leave, but he knew he would come back soon. He said goodbye to the park and went home.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 427,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " yummy.\n\"Yum!\" said Dad. \"This is the best lemon I've ever tasted!\"\nJo smiled and said, \"I'm glad I could share it with you too!\"\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1598,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Dad sliced a lemon for Jo. Jo tasted it and said it was"
+    },
+    {
+      "prompt_id": "new_factual_08",
+      "category": "factual",
+      "texts": {
+        "released_8m": {
+          "completion": " grow. Soon, it was a big, beautiful flower.\n\nBo was so happy. He ran around the garden, showing everyone his flower. Everyone was amazed.\n\nBo's mom said, \"That flower is so beautiful. You did a great job!\"\n\nBo smiled and said, \"I love",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 66,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " grow. Soon it was a big, beautiful flower. Bo was so happy. He had made a beautiful flower.\n\nBo wanted to show his friends the flower. He ran outside and found his friends. They were all amazed by the flower. They said it was the most beautiful flower they had ever seen. Bo",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 401,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " grow.\nOne day, the seed started to grow. It grew and grew until it was a big, strong tree. The tree was so happy that it could grow.\nThe tree was happy too. It had grown so much and it was now a strong tree. The tree was happy too. It had grown",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1596,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Bo put a seed in wet soil by the window. After many days it began to"
+    },
+    {
+      "prompt_id": "new_factual_09",
+      "category": "factual",
+      "texts": {
+        "released_8m": {
+          "completion": " tail and ran to the owner. The owner was happy to see the pup and gave it a big hug.\n\nThe pup was so happy to have a home. It was so excited to have a home. The owner and the pup played together all day. They ran around the garden, chased each other and had",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 290,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " tail and barked. The owner opened the gate and the pup ran out.\n\nThe owner was so happy to see the pup running free. He patted the pup and said, \"You are so cute!\" The pup barked and wagged its tail.\n\nThe owner and the pup became best friends",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 387,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " tail and ran to the gate. The pup was so excited to see the pup and ran around the gate. The pup was so happy to be free.\nThe pup and the pup played together all day. They ran around the park, chased each other and chased each other. The pup was so happy to have a",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1235,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "A pup heard its owner at the gate. To show it was happy, it wagged its"
+    },
+    {
+      "prompt_id": "new_factual_10",
+      "category": "factual",
+      "texts": {
+        "released_33m": {
+          "completion": " cool down.\n\nThe soup was delicious! She was so happy that she had been brave enough to try something new.\n",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 167,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " go.\n\nThe smoke rose higher and higher until it was out of sight. Ada was amazed. She had never seen anything like it before.\n\nAda smiled and said, \"I'm glad I could help. I'm glad I could help.\"\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 265,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " cool.\nThe little girl was so happy that she had been able to help the hot soup. She thanked the old man for his help and went back to playing in the garden.\n",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 813,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Ada saw smoke rise from the hot soup. Before taking a big sip, she let it"
+    },
+    {
+      "prompt_id": "new_reasoning_01",
+      "category": "reasoning",
+      "texts": {
+        "released_8m": {
+          "completion": " that they were all different sizes. Kit counted the carrots and asked Mum if she could have one. Mum said yes and gave Kit a big, round carrot. Kit was so excited and thanked Mum for the carrot.\n\nKit kept counting the carrots and soon found out that they were all different sizes and shapes. Kit",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 397,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " three. Then Mum put the buns in a bowl and put it on the table.\n\nMum said, \"Let's count the buns. One, two, three, four, five!\"\n\nKit was so excited. He counted the buns and counted them all. He counted one, two",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 411,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " the one he wanted. He was so happy and thanked his mum for the berry.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1268,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Kit had three buns and gave one to Mum. Kit counted the buns left and found"
+    },
+    {
+      "prompt_id": "new_reasoning_02",
+      "category": "reasoning",
+      "texts": {
+        "released_33m": {
+          "completion": " her mom for help. Her mom said, \"Let's try together.\"\n\nSo, they both held the cup together and tried to reach the shelf. But it was too high. They tried and tried, but they couldn't reach it.\n\nThen, a big, strong man came to help. He",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 344,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " her mom for help. Her mom said, \"Be careful, Mia. Don't drop your cup.\"\n\nMia tried to reach the high shelf, but she was too small. She asked her big brother, Tom, for help. Tom was strong and he could reach the high shelf. Mia was happy and",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 368,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " her mom for help. Her mom said, \"Let me help you, Mia.\"\nMia and her mom worked together to reach the shelf. They put the shelf on the floor. Mia was so happy. She said, \"Thank you, Mom!\"\nMia's mom smiled and said, \"You're",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1620,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Nia could reach the low shelf but not the high shelf. Her cup was high up, so she asked"
+    },
+    {
+      "prompt_id": "new_reasoning_03",
+      "category": "reasoning",
+      "texts": {
+        "released_33m": {
+          "completion": " had to unlock the gate. He put the key in the lock and turned it. The gate opened and Sam's friend was free!\n\nSam and his friend had a great time playing in the park. They laughed and ran around, and Sam was so happy that he had unlocked the gate.\n",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 101,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " gave the key to the gate. He said, \"I will unlock the gate and you can come in.\"\n\nSam opened the gate and went inside. He saw a lot of things that he had never seen before. He saw a big tree, a pond, and a playground. He also saw a lot of",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 121,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " unlocked the gate. Sam was so happy and thanked Sam for unlocking the gate. They both went on their way, and Sam was never lonely again.\n",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1004,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "The gate was locked and Sam had the key. To let his friend in, Sam first"
+    },
+    {
+      "prompt_id": "new_reasoning_04",
+      "category": "reasoning",
+      "texts": {
+        "released_8m": {
+          "completion": " dry.\n\nRae was so happy. She had a lot of fun playing outside. She ran around and laughed. She was so happy that she had found a dry sock.\n",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 117,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " dry. She was so happy when they were dry.\n\nRae went to the store and bought a new pair of socks. She was so excited to wear them. She put them on and ran outside to show her friends.\n\nRae was so happy to have dry socks. She ran around the yard",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 314,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " dry.\nRae's mom saw her and said, \"Rae, you need to dry your socks. It's not good for you.\"\nRae replied, \"But I want to wear my socks.\"\nRae's mom said, \"Rae, you need to dry them. It's not",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 338,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Rae wanted dry socks, but her socks were wet. She hung them in the sun so they could"
+    },
+    {
+      "prompt_id": "new_reasoning_05",
+      "category": "reasoning",
+      "texts": {
+        "released_33m": {
+          "completion": " asked his mom.\n\n\"Mom, can I swing?\"\n\n\"No, Dan. You need to be careful,\" his mom said.\n\nDan was sad, but he knew his mom was right. He decided to swing on the swing instead. He had so much fun!\n\nThe moral of",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 149,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " asked his mom for help.\n\nHis mom said, \"I know how to make you feel better. Let's go to the store and get some ice cream.\"\n\nDan was so excited. He ran to the store and bought a big, red ice cream. He was so happy that he forgot all about",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 240,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " asked his mom for help. His mom said yes, and Dan was so happy. He ran to the swing and started swinging. He felt so free and free.\nDan was so happy that he had a turn. He thanked his mom for helping him and ran back to the swing. He was so excited to go",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 429,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "The only swing was in use. Dan wanted a turn without pushing anyone, so he"
+    },
+    {
+      "prompt_id": "new_reasoning_06",
+      "category": "reasoning",
+      "texts": {
+        "released_8m": {
+          "completion": " it. She smiled and said, \"It's a special bell, Floppy. It's a special bell that makes music when you shake it.\"\n\nFloppy was so excited. He shook the bell and heard a beautiful sound. He shook it and heard a beautiful melody. He was so happy that he started",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 273,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " the bell. She smiled and said, \"Let's go home now.\"\n\nThey went home and Mum put the bell on the kitchen table. She said, \"Now, let's ring the bell.\"\n\nSo they both rang the bell. It made a loud and happy sound. Mum smiled and said,",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 371,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " the whole world.\nThe little girl was so happy that she hugged her mum and thanked her for finding the cup. She was so glad that she had found it and she was so glad she had found it.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 308,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Flo hid a bell under a cup. Mum lifted that cup, so now she could see"
+    },
+    {
+      "prompt_id": "new_reasoning_07",
+      "category": "reasoning",
+      "texts": {
+        "released_8m": {
+          "completion": " put it in a dry spot.\n\nThe rain was so strong that it made the toy fly out of the window. It flew around the room and made a lot of noise. The little boy was so happy that he had his toy back.\n\nHe played with it for hours and hours. He was so",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 87,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " ran inside. He grabbed a towel and started to dry the toy. He dried it until it was all dry.\n\nWhen he was done, he was so happy. He ran outside and played with his toy. He was so happy that he had dried it. He ran around and around, playing with it until",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 253,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " ran inside to get a towel. He was so happy to have his toy back.\nThe next day, the rain was dry again. The boy was so excited to play with his toy again. He ran outside and started to play with it. He was so happy to have his toy back.\nThe boy played",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 257,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Oli left his toy outside as rain began. He wanted to keep it dry, so he"
+    },
+    {
+      "prompt_id": "new_reasoning_08",
+      "category": "reasoning",
+      "texts": {
+        "released_8m": {
+          "completion": " to push it. But it was too big.\n\nThen Tess had an idea. She found a big stick and used it to push the red ball. The red ball rolled away from the red box. Tess was so happy!\n\nThe red ball rolled and rolled until it stopped near a big tree. Tess",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 294,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " to fit the ball inside. But the ball was too big. Tess was sad.\n\nThen Tess had an idea. She asked her friend, the blue box, to help. The blue box was very strong. It fit perfectly in the red box.\n\nTess was so happy. She and the blue",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 419,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " to get it. She tried to push it, but it was too big.\nThen, Tess had an idea. She asked her friend, the big blue box, for help. The big blue box was very helpful. It could help Tess get the ball.\nThe big blue box was very happy. It thanked",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1712,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "The red box was too small for the ball. The blue box was bigger, so Tess tried"
+    },
+    {
+      "prompt_id": "new_reasoning_09",
+      "category": "reasoning",
+      "texts": {
+        "released_33m": {
+          "completion": " it all up. After drinking the milk, Pip felt much better.\n\nPip was happy that he could choose milk. He thanked the cow and the cow for helping him. From that day on, Pip always made sure to have milk in his bowl.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 37,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " it all.\n\nPip was so happy that he could finally have milk. He thanked the kind lady and went back to his nest. From that day on, Pip always remembered to drink milk from a safe distance.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 77,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " it all up.\nPip was so happy that he had chosen the milk. He thanked his mom for the milk and went back to playing with his toys.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1412,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Pip could choose milk or water. There was no milk left, so Pip drank"
+    },
+    {
+      "prompt_id": "new_reasoning_10",
+      "category": "reasoning",
+      "texts": {
+        "released_33m": {
+          "completion": " pressed the button and the radio played a song.\n\nThe bird was so happy that it started to sing. It sang and sang until the sun went down. Then the bird flew away, but it would always remember the loud radio.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 178,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " heard, but it was too loud. The bird was deaf and couldn't hear the radio anymore.\n\nThe bird was sad and flew away. The bird was sad too, but she knew she had to find a new radio to listen to. She flew and flew until she found a big tree. Under the tree",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 366,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " was about to turn the radio.\nThe radio was so loud that it made the bird jump. The bird was so scared that it flew away. The bird was so sad that it couldn't even sing anymore.\nThe bird was so sad that it couldn't sing anymore. It wished it had never turned the radio",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 780,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Uma wanted to hear the bird, but the radio was loud. To hear the bird better she"
+    },
+    {
+      "prompt_id": "new_context_tracking_01",
+      "category": "context_tracking",
+      "texts": {
+        "released_33m": {
+          "completion": " a surprise. It was a shiny pearl! He was so happy and showed it to his mom. She was proud of him for being so smart and finding a pearl.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 219,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " a shiny shell. He was so happy! He put the shell in his pocket and ran home to show his mom.\n\nWhen he got home, he showed his mom the shell. She was so surprised and asked him where he got it. He told her he found it in the green bag. His mom smiled",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 398,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " a big, red shell. He was so happy! He took the shell home and showed it to his mom. She was so proud of him.\nThe next day, the little boy went to the park. He saw a big, green tree. He wanted to climb it, but he was too small. He",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1426,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Eli put a shell in the green bag and a leaf in the red bag. He opened the green bag and found"
+    },
+    {
+      "prompt_id": "new_context_tracking_02",
+      "category": "context_tracking",
+      "texts": {
+        "released_33m": {
+          "completion": " the drum and the kite. He was so happy to have a drum and a kite.\n\nKvy and Gus played together in the field all day. They laughed and sang and had so much fun. At the end of the day, they both said goodbye and went home.\n",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 114,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " the kite and started to play. The wind was blowing and the kite flew high in the sky.\n\nGus was so happy with his new toy. He ran around the field, chasing the kite and laughing. He was having so much fun.\n\nBut then, Gus started to get tired",
+          "label": "success",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 120,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " his stick. He was so happy to have his drum back.\nGus was so excited to play with his drum. He ran around the field, making loud noises. Gus was having so much fun.\nBut then, Gus saw something. It was a big, red ball. He wanted to play with it",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 289,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Ivy gave her kite to Gus, then kept her drum. Gus ran to the field holding"
+    },
+    {
+      "prompt_id": "new_context_tracking_03",
+      "category": "context_tracking",
+      "texts": {
+        "released_8m": {
+          "completion": " Ash. What are you doing?\"\n\nAsh smiled and said, \"I'm just looking for some food. I'm looking for some grass to eat.\"\n\nMay smiled and said, \"That's a great idea! I'm sure you'll find some grass too.\"\n\nSo, Snowy and Ash",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 134,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " I am Bill. I am new here and I don't know anyone.\"\n\nBill smiled and said, \"Don't worry, I will be your friend. I am very friendly and I will help you find a place to live.\"\n\nThe small goat was so happy and said, \"Thank you, Bill",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 278,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " little goat. You are so cute!\"\nFiona was so happy to hear this. She said, \"Thank you, little goat. I am so glad you like it!\"\nFiona and Ash became friends. They played together every day and had lots of fun.\nOne day, Ash said, \"Let",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1636,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "A small goat was called Dot and a big goat was called Ash. May patted the small goat and said, \"Hello,"
+    },
+    {
+      "prompt_id": "new_context_tracking_04",
+      "category": "context_tracking",
+      "texts": {
+        "released_8m": {
+          "completion": "I'm blue boots!\"\n\nJen was so excited. She put on her boots and went outside to play. She ran around the yard, jumping and twirling. She even made a big puddle in the middle of the yard.\n\nAfter a while, Jen got tired. She said goodbye to Len and",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 75,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": "My boots are brown!\" Len was excited to go for a walk.\n\nWhen they got to the park, Len saw a big puddle. Len wanted to jump in it, but Mum said no. Len was sad.\n\nSuddenly, Len heard a voice. It was a little girl. She said,",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 320,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": "I like blue boots.\" Mum said, \"Let's go to the store and buy some blue boots.\"\nThey went to the store and bought the blue boots. When they got home, they put them on the floor. Mum said, \"Now we need to put the boots on.\" She put the boots on the",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 661,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Jen wore yellow boots while Len wore blue boots. Mum asked Len what color his boots were. Len said, \""
+    },
+    {
+      "prompt_id": "new_context_tracking_05",
+      "category": "context_tracking",
+      "texts": {
+        "released_33m": {
+          "completion": " the kitchen and grabbed a spoon. He started to eat the yogurt. It was so yummy!\n\nRob was so happy that he had found the yogurt. He ate it all up and then he went back to the living room. He was so full and happy. He had a great time eating the yogurt.",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 301,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " the kitchen, he saw a big bowl of yogurt. He was so excited! He grabbed the yogurt and started to eat it.\n\nRob was so happy. He had a big bowl of yogurt and he was so full. He was so full that he could barely move. He was so happy that he had a",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 429,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " get it, he saw that it was very dirty. He was so sad.\nRob's mom saw him and said, \"Rob, why don't you put the cup in the sink and wash it?\"\nRob thought about it and decided to put the cup in the sink. He scrubbed and scrubbed until",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 997,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Rob set a cup on the chair, then moved it to the table. When he wanted the cup he went to"
+    },
+    {
+      "prompt_id": "new_context_tracking_06",
+      "category": "context_tracking",
+      "texts": {
+        "released_8m": {
+          "completion": " a big, juicy peach. She was so happy and ate the peach.\n\nBut then, something bad happened. The peach started to rot and it became very mushy. Eva was so sad and she started to cry.\n\nHer mommy came over and saw the mess. She said, \"Oh no",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 331,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " a big, juicy, red fruit. She was so happy!\n\nNext, Eva wanted to play. She ran to the garden and found a big, green ball. She kicked the ball and it flew high in the sky. She laughed and laughed.\n\nThen, Eva saw a big, yellow pear.",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 416,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " sweet and juicy. She was so happy that she had a peach.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 124,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Eva had a peach and a pear. She ate the peach, then picked up the fruit left, which was"
+    },
+    {
+      "prompt_id": "new_context_tracking_07",
+      "category": "context_tracking",
+      "texts": {
+        "released_8m": {
+          "completion": " her and she laughed. She was so happy to have a new friend.\n\nThe next day, Fay and Fay went to the pond again. Fay was so excited to see the fish. She said, \"Hello, fish! I'm Fay and I'm here to play with you!\"\n\nFaye smiled",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 136,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " the water and Fay stayed by the pond. She watched the fish swim around and around.\n\nSuddenly, Fay heard a noise. She looked up and saw a big bird. The bird was flying around the pond and it was looking for something. Fay was scared and she wanted to hide.\n\nFee called",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 252,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " the pond and made a big splash.\nF Fay was so happy that she started to jump and splash around. She laughed and splashed until she was too tired to keep playing.\nF Fay was so happy that she had a new friend. She was so glad that she had a new friend to play with.",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1571,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Moe went to the shed while Fay stayed by the pond. A fish splashed near"
+    },
+    {
+      "prompt_id": "new_context_tracking_08",
+      "category": "context_tracking",
+      "texts": {
+        "released_33m": {
+          "completion": " the box. The cat woke up and saw the dog sleeping. The cat was not scared anymore. The cat and the dog became friends and played together. They were happy and had a fun day.\n",
+          "label": "success",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 51,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " the box and the cat woke up. The cat meowed and the dog purred. They were happy to be together.\n",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 257,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " the window. The cat was happy to see the cat and the dog. They played together and had lots of fun.\nAfter a while, the cat woke up and saw the dog. The cat was not sad anymore. The cat and the dog became best friends. They played together every day and the cat was not",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1104,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "The cat slept in a box while the dog slept on a mat. A soft meow came from"
+    },
+    {
+      "prompt_id": "new_context_tracking_09",
+      "category": "context_tracking",
+      "texts": {
+        "released_33m": {
+          "completion": " her. She was so happy to have her own red pen back. She thanked Sol for lending it to her.\n\nThe end.\n",
+          "label": "failure",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 199,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_8m": {
+          "completion": " her mom. She was so happy to have it back.\n\nThe next day, Sol was playing with her pen again. She was so happy to have it back. She was so glad that she had lent it to her mom.\n\nMoral of the story: Always be careful with your things.\n",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 375,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " her. She was so happy and thanked her mom for lending her the red pen. From then on, she always remembered to lend her red pen to her friends.\n",
+          "label": "partial",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 1080,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Bea lent her red pen to Sol. Later Sol gave that same pen back to"
+    },
+    {
+      "prompt_id": "new_context_tracking_10",
+      "category": "context_tracking",
+      "texts": {
+        "released_8m": {
+          "completion": " the rice. He was angry and said, \"Lila, what did you do? You wasted the rice and made a mess. You are in big trouble.\"\n\nLila felt sorry and scared. She did not mean to make Dad angry. She said, \"I'm sorry, Dad. I just wanted",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 248,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "released_33m": {
+          "completion": " the green beans. He smiled and said, \"Let's try it!\"\n\nThey both took a spoonful of the green beans and put them in their mouths. They were crunchy and salty and yummy. They made a funny face and spit them out.\n\n\"Yuck! These green beans are",
+          "label": "partial",
+          "resolution": "adjudicated",
+          "source_path": "runs/eval-20261109-judge_e1_released/final.jsonl",
+          "source_line": 403,
+          "source_sha256": "c936f6a83357576653c65bd5b4735d445398d794c63a45525b638a6b01992cf1"
+        },
+        "trained_8x256": {
+          "completion": " the mess. He was not happy. He said, \"Mira, what are you doing? You are making a mess. You are not supposed to touch the rice. You are making a mess. You are not supposed to touch the rice. You are not supposed to touch the pot. You are not supposed to",
+          "label": "failure",
+          "resolution": "agreement",
+          "source_path": "runs/eval-20261109-judge_e1_ours/final.jsonl",
+          "source_line": 63,
+          "source_sha256": "1c2e4a33a611a7ccf3d4d7a9e1e57cf45142df3d27cc09a6b0efd2f27a743a80"
+        }
+      },
+      "prompt": "Noa filled a bowl with rice and a jar with beans. Dad opened the jar and saw"
+    }
+  ]
+}

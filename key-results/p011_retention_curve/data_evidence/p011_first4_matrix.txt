@@ -1,0 +1,4 @@
+code/main/configs/main_ref.yaml exp-20261116-ref-topk_r75-s661 --set seed=661 --set train_split=train_topk_r75
+code/main/configs/main_ref.yaml exp-20261116-ref-rand_r75-s661 --set seed=661 --set train_split=train_random_r75_s661
+code/main/configs/main_ref.yaml exp-20261116-ref-topk_r90-s661 --set seed=661 --set train_split=train_topk_r90
+code/main/configs/main_ref.yaml exp-20261116-ref-rand_r90-s661 --set seed=661 --set train_split=train_random_r90_s661

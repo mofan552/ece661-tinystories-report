@@ -1,0 +1,589 @@
+{
+  "empty_policy": "Excluded rows omitted in both roles; no k-grams: undefined. Story mean, median and share use only nonempty k-gram stories. n_generations counts eligible stories; n_types is global pooled types.",
+  "file": {
+    "bytes": 11154,
+    "sha256": "4381dbd860b38420c4c20fdd2e1efb531214949dc29d622b0d05e9f900f4d152"
+  },
+  "fingerprint": "dbf8d4f01c505bb61d5a410fdcd6b43b73c6bb9f7080ba14e9ed33fcc72b4eef",
+  "group_counts": {
+    "train_original_v1/greedy": {
+      "excluded": 0,
+      "total": 100
+    },
+    "train_original_v1/temp1": {
+      "excluded": 0,
+      "total": 100
+    },
+    "val/greedy": {
+      "excluded": 0,
+      "total": 100
+    },
+    "val/temp1": {
+      "excluded": 0,
+      "total": 100
+    }
+  },
+  "included_source_train_baseline": {
+    "all_defined_zero": true,
+    "defined_estimators": 24,
+    "maximum_absent_fraction": 0.0,
+    "undefined_estimators": 0
+  },
+  "inputs": {
+    "algorithm": "absent_v1",
+    "code_sha": "b15d69e5c91ae64e26be84732eb1db8134476742",
+    "corpus": {
+      "corpus": "original_v1_train",
+      "dataset": {
+        "name": "roneneldan/TinyStories",
+        "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+      },
+      "files": {
+        "/cluster/storage/userid/ece661_tinystories/data/raw/TinyStories-train.txt": {
+          "bytes": 1924281556,
+          "sha256": "c5cf5e22ff13614e830afbe61a99fbcbe8bcb7dd72252b989fa1117a368d401f"
+        }
+      },
+      "prepared_manifest": {
+        "bytes": 33978,
+        "sha256": "c404362b4a24b4750a231a7f42cc6cfaaac650b7a3593e2bd36b4f2d225a9340"
+      },
+      "tokenizer": {
+        "package": "rouge_score",
+        "stemming": false,
+        "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+        "version": "0.1.2"
+      }
+    },
+    "generation": {
+      "corpora": {
+        "dataset": {
+          "name": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+        },
+        "manifest": {
+          "bytes": 33978,
+          "sha256": "c404362b4a24b4750a231a7f42cc6cfaaac650b7a3593e2bd36b4f2d225a9340"
+        },
+        "processed": {
+          "stories_train.jsonl": {
+            "bytes": 2188788576,
+            "sha256": "cd9d0b2a768125087d38dc327bcab03d19f78abf001b009da6a774089fde9a69"
+          },
+          "stories_val.jsonl": {
+            "bytes": 22392688,
+            "sha256": "b4b2caae05a25c6b51e697a8cc37f4c40e05c7730d254d9c6943445f68b71bcd"
+          },
+          "train_random_s661_ids.txt": {
+            "bytes": 15897690,
+            "sha256": "027b32ddc1a0f9326f7deb3a190bc6974d48f87b46086bc1e36f129f8bcc8e21"
+          },
+          "train_random_s662_ids.txt": {
+            "bytes": 15897690,
+            "sha256": "1f068057711070bb7f511fd216eef81b159032f6fd6b5d9512f40d79a3892a31"
+          },
+          "train_random_s663_ids.txt": {
+            "bytes": 15897690,
+            "sha256": "981f72380b44005806ccaba3b4df6708de56523ba0228157880d6a7d22586c48"
+          },
+          "train_random_s664_ids.txt": {
+            "bytes": 15897690,
+            "sha256": "a4e2797b4150311e9d07ef76eb4edeab10a40b036da143bf347ec708f7b83cc6"
+          },
+          "train_random_s665_ids.txt": {
+            "bytes": 15897690,
+            "sha256": "711f6678fd29efe71c6b6b12166b114204fade0d9bbca53210f0236a93c9e48e"
+          },
+          "train_topk_ids.txt": {
+            "bytes": 15897690,
+            "sha256": "7a4331bf228bd626e02b367d282958b64016ec4a8e9eaf3eaa6c4a4a343b102d"
+          }
+        },
+        "raw": {
+          "bytes": 1924281556,
+          "sha256": "c5cf5e22ff13614e830afbe61a99fbcbe8bcb7dd72252b989fa1117a368d401f"
+        }
+      },
+      "manifest": {
+        "bytes": 38047,
+        "sha256": "987280fa933903ac1a6c7deca714c5a5fab677cf17cee5db941b0be228023239"
+      },
+      "outputs": {
+        "e2_greedy": {
+          "bytes": 899624,
+          "sha256": "73dcc2d24ec784a4e883a8ea500cd2f05542fc5c13d79bcd2e0c4ab71d1da68d"
+        },
+        "e2_temp1": {
+          "bytes": 947988,
+          "sha256": "758e42e39fb321f09b1fca6302d7b5ade586e264b9a0b92186867f6d4551c597"
+        }
+      },
+      "samples": {
+        "bytes": 403738,
+        "sha256": "1e05d44a2bc4c4e443c3e51a0cbaf974e513af239813565511d3ab9575b358cf"
+      }
+    },
+    "generation_directory": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s661",
+    "models": [
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_1m",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_3m",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_8m",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_28m",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_33m",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_1layer_21m",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-v2/released_2layers_33m",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-ref-s661",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s661",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s661",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-ref-s662",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s662",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s662",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-ref-s663",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s663",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s663",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-ref-s664",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s664",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s664",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-ref-s665",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-deep_narrow-s665",
+      "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-generate-ours/exp-20261109-shallow_wide-s665"
+    ],
+    "models_file": {
+      "bytes": 1405,
+      "sha256": "cd830aad555342062df99feca043b312b0b0046e0f66cf5b8d435ed33c7d458a"
+    },
+    "overlap": {
+      "train_original_v1/greedy": {
+        "file": {
+          "bytes": 65798060,
+          "sha256": "842fb65c025aa4e94f65f8cadcd88dfd529d14078501f2a8fd6ebd8a1b4cd5cb"
+        },
+        "manifest": {
+          "bytes": 25203,
+          "sha256": "a4d8b6f8583ca06ab7a16d51a9bfd5d96c2e9ba2cb0a7e8aaa8d7673c5407469"
+        },
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-overlap-ours/exp-20261109-shallow_wide-s661/train_original_v1_greedy/metrics.csv"
+      },
+      "train_original_v1/temp1": {
+        "file": {
+          "bytes": 74944386,
+          "sha256": "fa09c6ecee3c2738ddd9288725f270e428f7906b53beea9ddce37c75fd1e1bb4"
+        },
+        "manifest": {
+          "bytes": 25241,
+          "sha256": "99348b9444a3646c52bdc93b23a40f278d37e273997dc1753124a6b32bdc0a0c"
+        },
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-overlap-ours/exp-20261109-shallow_wide-s661/train_original_v1_temp1/metrics.csv"
+      },
+      "val/greedy": {
+        "file": {
+          "bytes": 37251592,
+          "sha256": "30f4976e61f0f2590e2b2b267bb5da3c08b14da4f5e6f99fe537f8582606f38e"
+        },
+        "manifest": {
+          "bytes": 25323,
+          "sha256": "98df082b8ce376c39a695b019c338db45abea04cf3fbcbaec8cfdba84eceb929"
+        },
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-overlap-ours/exp-20261109-shallow_wide-s661/val_greedy/metrics.csv"
+      },
+      "val/temp1": {
+        "file": {
+          "bytes": 40859214,
+          "sha256": "3a52f8f42ad10e7cfc6e7cb57e23bddd315c7af7f6495105824a34a8485f79db"
+        },
+        "manifest": {
+          "bytes": 25339,
+          "sha256": "ae59b1115d6cb5d13659640f9e179adef59ce0cbdd433b147cd917c8f5faec8e"
+        },
+        "path": "/cluster/storage/userid/ece661_tinystories/runs/eval-20261109-overlap-ours/exp-20261109-shallow_wide-s661/val_temp1/metrics.csv"
+      }
+    },
+    "tables": {
+      "2": {
+        "fingerprint": "1831612f1d2331ec8331bdc511c03654e678e9ff65feb75757a71ea57848e947",
+        "identity": {
+          "algorithm": "exact_tuple_v1",
+          "source": {
+            "corpus": "original_v1_train",
+            "dataset": {
+              "name": "roneneldan/TinyStories",
+              "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+            },
+            "files": {
+              "/cluster/storage/userid/ece661_tinystories/data/raw/TinyStories-train.txt": {
+                "bytes": 1924281556,
+                "sha256": "c5cf5e22ff13614e830afbe61a99fbcbe8bcb7dd72252b989fa1117a368d401f"
+              }
+            },
+            "prepared_manifest": {
+              "bytes": 33978,
+              "sha256": "c404362b4a24b4750a231a7f42cc6cfaaac650b7a3593e2bd36b4f2d225a9340"
+            },
+            "tokenizer": {
+              "package": "rouge_score",
+              "stemming": false,
+              "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+              "version": "0.1.2"
+            }
+          },
+          "tokenizer": {
+            "package": "rouge_score",
+            "stemming": false,
+            "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+            "version": "0.1.2"
+          }
+        },
+        "outputs": {
+          "k2_counts.npy": {
+            "bytes": 27729072,
+            "sha256": "f1e6719ca16d5aa14886a19c1e30d532d773fb43a197e950bb2a9fbbe13677b4"
+          },
+          "k2_keys.npy": {
+            "bytes": 27729072,
+            "sha256": "47883a45368fcebc8deb72d36bd7da2d47354e44fc3f7707624dfd4fa832fd15"
+          },
+          "k3_counts.npy": {
+            "bytes": 207731000,
+            "sha256": "c2a3d423fb39483172b914b7c3a857453620acca27531a3f6d7e393f9e82f2fe"
+          },
+          "k3_keys.npy": {
+            "bytes": 311596500,
+            "sha256": "1a373013fdb552deabf97cd758a5a5a94fb34d9b103ed8fdb3d3d9aab97b663c"
+          },
+          "k4_counts.npy": {
+            "bytes": 607527768,
+            "sha256": "01341270e48712d7630243e6856ab2e414e6f7468962990b6b13561b72d45cc2"
+          },
+          "k4_keys.npy": {
+            "bytes": 1215055472,
+            "sha256": "d5af9112f4c6729128343613ebb66138a5accdb65712a3ef7b757f2bbc887855"
+          },
+          "k5_counts.npy": {
+            "bytes": 1090033608,
+            "sha256": "f8f621d624b7fb61cab820ce01f7bb1b5f91a2b4c035cfb72281c8eb8a523d54"
+          },
+          "k5_keys.npy": {
+            "bytes": 2725083892,
+            "sha256": "a627fa2a80d6d630ee2d30bb806c59b2f9319b1b203b0bbcb824e0ee2ed2f419"
+          },
+          "vocabulary.json": {
+            "bytes": 843780,
+            "sha256": "d4a23d4b2ae75bd6a66cb1ea73c189e2855901b4e3683f4e33bb1b9995cb4398"
+          }
+        },
+        "stories": 2119489,
+        "tables": {
+          "2": {
+            "total": 374105332,
+            "unique": 3466118
+          },
+          "3": {
+            "total": 371985843,
+            "unique": 25966359
+          },
+          "4": {
+            "total": 369866354,
+            "unique": 75940955
+          },
+          "5": {
+            "total": 367746865,
+            "unique": 136254185
+          }
+        },
+        "vocabulary_size": 42533
+      },
+      "3": {
+        "fingerprint": "1831612f1d2331ec8331bdc511c03654e678e9ff65feb75757a71ea57848e947",
+        "identity": {
+          "algorithm": "exact_tuple_v1",
+          "source": {
+            "corpus": "original_v1_train",
+            "dataset": {
+              "name": "roneneldan/TinyStories",
+              "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+            },
+            "files": {
+              "/cluster/storage/userid/ece661_tinystories/data/raw/TinyStories-train.txt": {
+                "bytes": 1924281556,
+                "sha256": "c5cf5e22ff13614e830afbe61a99fbcbe8bcb7dd72252b989fa1117a368d401f"
+              }
+            },
+            "prepared_manifest": {
+              "bytes": 33978,
+              "sha256": "c404362b4a24b4750a231a7f42cc6cfaaac650b7a3593e2bd36b4f2d225a9340"
+            },
+            "tokenizer": {
+              "package": "rouge_score",
+              "stemming": false,
+              "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+              "version": "0.1.2"
+            }
+          },
+          "tokenizer": {
+            "package": "rouge_score",
+            "stemming": false,
+            "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+            "version": "0.1.2"
+          }
+        },
+        "outputs": {
+          "k2_counts.npy": {
+            "bytes": 27729072,
+            "sha256": "f1e6719ca16d5aa14886a19c1e30d532d773fb43a197e950bb2a9fbbe13677b4"
+          },
+          "k2_keys.npy": {
+            "bytes": 27729072,
+            "sha256": "47883a45368fcebc8deb72d36bd7da2d47354e44fc3f7707624dfd4fa832fd15"
+          },
+          "k3_counts.npy": {
+            "bytes": 207731000,
+            "sha256": "c2a3d423fb39483172b914b7c3a857453620acca27531a3f6d7e393f9e82f2fe"
+          },
+          "k3_keys.npy": {
+            "bytes": 311596500,
+            "sha256": "1a373013fdb552deabf97cd758a5a5a94fb34d9b103ed8fdb3d3d9aab97b663c"
+          },
+          "k4_counts.npy": {
+            "bytes": 607527768,
+            "sha256": "01341270e48712d7630243e6856ab2e414e6f7468962990b6b13561b72d45cc2"
+          },
+          "k4_keys.npy": {
+            "bytes": 1215055472,
+            "sha256": "d5af9112f4c6729128343613ebb66138a5accdb65712a3ef7b757f2bbc887855"
+          },
+          "k5_counts.npy": {
+            "bytes": 1090033608,
+            "sha256": "f8f621d624b7fb61cab820ce01f7bb1b5f91a2b4c035cfb72281c8eb8a523d54"
+          },
+          "k5_keys.npy": {
+            "bytes": 2725083892,
+            "sha256": "a627fa2a80d6d630ee2d30bb806c59b2f9319b1b203b0bbcb824e0ee2ed2f419"
+          },
+          "vocabulary.json": {
+            "bytes": 843780,
+            "sha256": "d4a23d4b2ae75bd6a66cb1ea73c189e2855901b4e3683f4e33bb1b9995cb4398"
+          }
+        },
+        "stories": 2119489,
+        "tables": {
+          "2": {
+            "total": 374105332,
+            "unique": 3466118
+          },
+          "3": {
+            "total": 371985843,
+            "unique": 25966359
+          },
+          "4": {
+            "total": 369866354,
+            "unique": 75940955
+          },
+          "5": {
+            "total": 367746865,
+            "unique": 136254185
+          }
+        },
+        "vocabulary_size": 42533
+      },
+      "4": {
+        "fingerprint": "1831612f1d2331ec8331bdc511c03654e678e9ff65feb75757a71ea57848e947",
+        "identity": {
+          "algorithm": "exact_tuple_v1",
+          "source": {
+            "corpus": "original_v1_train",
+            "dataset": {
+              "name": "roneneldan/TinyStories",
+              "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+            },
+            "files": {
+              "/cluster/storage/userid/ece661_tinystories/data/raw/TinyStories-train.txt": {
+                "bytes": 1924281556,
+                "sha256": "c5cf5e22ff13614e830afbe61a99fbcbe8bcb7dd72252b989fa1117a368d401f"
+              }
+            },
+            "prepared_manifest": {
+              "bytes": 33978,
+              "sha256": "c404362b4a24b4750a231a7f42cc6cfaaac650b7a3593e2bd36b4f2d225a9340"
+            },
+            "tokenizer": {
+              "package": "rouge_score",
+              "stemming": false,
+              "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+              "version": "0.1.2"
+            }
+          },
+          "tokenizer": {
+            "package": "rouge_score",
+            "stemming": false,
+            "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+            "version": "0.1.2"
+          }
+        },
+        "outputs": {
+          "k2_counts.npy": {
+            "bytes": 27729072,
+            "sha256": "f1e6719ca16d5aa14886a19c1e30d532d773fb43a197e950bb2a9fbbe13677b4"
+          },
+          "k2_keys.npy": {
+            "bytes": 27729072,
+            "sha256": "47883a45368fcebc8deb72d36bd7da2d47354e44fc3f7707624dfd4fa832fd15"
+          },
+          "k3_counts.npy": {
+            "bytes": 207731000,
+            "sha256": "c2a3d423fb39483172b914b7c3a857453620acca27531a3f6d7e393f9e82f2fe"
+          },
+          "k3_keys.npy": {
+            "bytes": 311596500,
+            "sha256": "1a373013fdb552deabf97cd758a5a5a94fb34d9b103ed8fdb3d3d9aab97b663c"
+          },
+          "k4_counts.npy": {
+            "bytes": 607527768,
+            "sha256": "01341270e48712d7630243e6856ab2e414e6f7468962990b6b13561b72d45cc2"
+          },
+          "k4_keys.npy": {
+            "bytes": 1215055472,
+            "sha256": "d5af9112f4c6729128343613ebb66138a5accdb65712a3ef7b757f2bbc887855"
+          },
+          "k5_counts.npy": {
+            "bytes": 1090033608,
+            "sha256": "f8f621d624b7fb61cab820ce01f7bb1b5f91a2b4c035cfb72281c8eb8a523d54"
+          },
+          "k5_keys.npy": {
+            "bytes": 2725083892,
+            "sha256": "a627fa2a80d6d630ee2d30bb806c59b2f9319b1b203b0bbcb824e0ee2ed2f419"
+          },
+          "vocabulary.json": {
+            "bytes": 843780,
+            "sha256": "d4a23d4b2ae75bd6a66cb1ea73c189e2855901b4e3683f4e33bb1b9995cb4398"
+          }
+        },
+        "stories": 2119489,
+        "tables": {
+          "2": {
+            "total": 374105332,
+            "unique": 3466118
+          },
+          "3": {
+            "total": 371985843,
+            "unique": 25966359
+          },
+          "4": {
+            "total": 369866354,
+            "unique": 75940955
+          },
+          "5": {
+            "total": 367746865,
+            "unique": 136254185
+          }
+        },
+        "vocabulary_size": 42533
+      },
+      "5": {
+        "fingerprint": "1831612f1d2331ec8331bdc511c03654e678e9ff65feb75757a71ea57848e947",
+        "identity": {
+          "algorithm": "exact_tuple_v1",
+          "source": {
+            "corpus": "original_v1_train",
+            "dataset": {
+              "name": "roneneldan/TinyStories",
+              "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64"
+            },
+            "files": {
+              "/cluster/storage/userid/ece661_tinystories/data/raw/TinyStories-train.txt": {
+                "bytes": 1924281556,
+                "sha256": "c5cf5e22ff13614e830afbe61a99fbcbe8bcb7dd72252b989fa1117a368d401f"
+              }
+            },
+            "prepared_manifest": {
+              "bytes": 33978,
+              "sha256": "c404362b4a24b4750a231a7f42cc6cfaaac650b7a3593e2bd36b4f2d225a9340"
+            },
+            "tokenizer": {
+              "package": "rouge_score",
+              "stemming": false,
+              "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+              "version": "0.1.2"
+            }
+          },
+          "tokenizer": {
+            "package": "rouge_score",
+            "stemming": false,
+            "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+            "version": "0.1.2"
+          }
+        },
+        "outputs": {
+          "k2_counts.npy": {
+            "bytes": 27729072,
+            "sha256": "f1e6719ca16d5aa14886a19c1e30d532d773fb43a197e950bb2a9fbbe13677b4"
+          },
+          "k2_keys.npy": {
+            "bytes": 27729072,
+            "sha256": "47883a45368fcebc8deb72d36bd7da2d47354e44fc3f7707624dfd4fa832fd15"
+          },
+          "k3_counts.npy": {
+            "bytes": 207731000,
+            "sha256": "c2a3d423fb39483172b914b7c3a857453620acca27531a3f6d7e393f9e82f2fe"
+          },
+          "k3_keys.npy": {
+            "bytes": 311596500,
+            "sha256": "1a373013fdb552deabf97cd758a5a5a94fb34d9b103ed8fdb3d3d9aab97b663c"
+          },
+          "k4_counts.npy": {
+            "bytes": 607527768,
+            "sha256": "01341270e48712d7630243e6856ab2e414e6f7468962990b6b13561b72d45cc2"
+          },
+          "k4_keys.npy": {
+            "bytes": 1215055472,
+            "sha256": "d5af9112f4c6729128343613ebb66138a5accdb65712a3ef7b757f2bbc887855"
+          },
+          "k5_counts.npy": {
+            "bytes": 1090033608,
+            "sha256": "f8f621d624b7fb61cab820ce01f7bb1b5f91a2b4c035cfb72281c8eb8a523d54"
+          },
+          "k5_keys.npy": {
+            "bytes": 2725083892,
+            "sha256": "a627fa2a80d6d630ee2d30bb806c59b2f9319b1b203b0bbcb824e0ee2ed2f419"
+          },
+          "vocabulary.json": {
+            "bytes": 843780,
+            "sha256": "d4a23d4b2ae75bd6a66cb1ea73c189e2855901b4e3683f4e33bb1b9995cb4398"
+          }
+        },
+        "stories": 2119489,
+        "tables": {
+          "2": {
+            "total": 374105332,
+            "unique": 3466118
+          },
+          "3": {
+            "total": 371985843,
+            "unique": 25966359
+          },
+          "4": {
+            "total": 369866354,
+            "unique": 75940955
+          },
+          "5": {
+            "total": 367746865,
+            "unique": 136254185
+          }
+        },
+        "vocabulary_size": 42533
+      }
+    },
+    "tokenizer": {
+      "package": "rouge_score",
+      "stemming": false,
+      "tokenizer": "rouge_score.tokenizers.DefaultTokenizer",
+      "version": "0.1.2"
+    }
+  },
+  "rows": 96,
+  "sentinel_check": {
+    "compared": 32,
+    "exact_equal": true,
+    "max_absolute_difference": 0.0
+  },
+  "source_excluded_train": "unavailable: tables contain aggregate counts only; no story contributions are stored; no approximation was made"
+}

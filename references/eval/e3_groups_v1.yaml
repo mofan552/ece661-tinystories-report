@@ -1,0 +1,55 @@
+schema_version: 1
+k: 5598
+eos: 50256
+val_stories: 21990
+context_tokens: 512
+context_policy: independent stories; first 512 tokens including existing terminal EOS if within cap
+first_token_policy: excluded and counted; no invented BOS context or EOS after truncation
+ranks: P007 zero-based (-train occurrence count, token_id); EOS -1; cleaned train only
+story_groups:
+  common_only: full untruncated val story maximum non-EOS rank < K
+  rare_containing: full untruncated val story maximum non-EOS rank >= K
+target_groups:
+  common: count > 0 and rank < K, excluding EOS
+  rare_observed: count > 0 and rank >= K, excluding EOS
+  unseen_in_train: count == 0, excluding EOS
+  eos: token ID 50256, regardless of structural count zero
+length_terciles:
+  measure: full val story whitespace word count before token truncation
+  quantiles:
+  - 0.3333333333333333
+  - 0.6666666666666666
+  method: numpy quantile linear
+  ties: right; duplicate edges allowed, empty strata retained
+  labels:
+  - short
+  - middle
+  - long
+source_hashes:
+  val.bin: cf8e7d27c55a2dc49009cb8d14ec14ef26b4d6045d8387d55fe7cf10169cd211
+  val_offsets.npy: 10b14a5f83db18f93ff0048db72c9dd65af201fc5fcd3c7d83ca1082a88e0d74
+  stories_val.jsonl: b4b2caae05a25c6b51e697a8cc37f4c40e05c7730d254d9c6943445f68b71bcd
+  train.bin: c9ba72f44f699922e61d34ebb1178b2f2600090f654584cc84d26fc749b5ab5d
+  train_offsets.npy: c06de13a46fb1bf81ffcb1e468c5e2643ddd504124e32bd7da9b00184ee1994f
+  stories_train.jsonl: cd9d0b2a768125087d38dc327bcab03d19f78abf001b009da6a774089fde9a69
+source_hash_origin: local data/tinystories/manifest.json; actual Duke assets must verify before use
+runtime_freeze:
+  path: runs/e3_groups_v1.json
+  required_p007_assets:
+  - token_rank.npy
+  - token_counts.npy
+  - story_max_rank.npy
+  - filter_report.json
+  validation: actual SHA256 equals both manifest.outputs and derived_splits.p007.outputs
+  binding: freeze actual source hashes, policy hash and val tercile edges once before any model scoring
+  status: actual P007 hashes and numeric val edges unresolved locally; no data or cluster access in 5c
+cache:
+  per_target_nll: float16, natural log
+  accumulation: float32
+  sufficient_statistics: float32 per-story per-target-group sums and int64 counts
+  summary: uses sufficient statistics for exact cache round trip, not rounded float16 losses
+  new_token_groupings: use cached IDs and float16 NLL; quantization applies, no GPU pass needed
+summary:
+  cells_and_marginals: Cartesian product of story groups plus all, targets plus all, terciles plus all
+  story_count: unique stories contributing at least one target to the cell
+  empty_mean: blank; no fabricated zero NLL

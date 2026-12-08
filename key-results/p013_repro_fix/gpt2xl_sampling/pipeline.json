@@ -1,0 +1,37 @@
+{
+  "effective_config": {
+    "do_sample": true,
+    "max_length": 50,
+    "max_new_tokens": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0
+  },
+  "expected_config": {
+    "do_sample": true,
+    "max_length": 50,
+    "max_new_tokens": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0
+  },
+  "fingerprint": "22b36ff0e8282310e1914db8c5cc6d3519f34e865f70d61feee2bc04703280eb",
+  "matches_expected": true,
+  "model": {
+    "name": "openai-community/gpt2-xl",
+    "revision": "15ea56dee5df4983c59b2538573817e1667135e2"
+  },
+  "new_tokens": 38,
+  "output": [
+    {
+      "generated_text": "Alice was so tired when she got back home so she went to sleep. But when she woke up, she wasn't asleep at all. She looked behind her and realized she was right in the middle of the road.\n\nShe slowly looked up"
+    }
+  ],
+  "output_tokens": 50,
+  "prompt": "Alice was so tired when she got back home so she went",
+  "prompt_id": "f9_01",
+  "prompt_tokens": 12,
+  "seed": 0,
+  "torch": "2.0.1+cu118",
+  "transformers": "4.29.2"
+}
